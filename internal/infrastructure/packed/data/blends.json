@@ -1,0 +1,738 @@
+[
+ {
+  "ID": "garam-masala",
+  "Holds": [
+   "asafoetida",
+   "bay-leaf",
+   "black-pepper",
+   "cardamom",
+   "chilli",
+   "clove",
+   "cubeb",
+   "cumin",
+   "garlic",
+   "onion",
+   "star-anise",
+   "stone-flower"
+  ],
+  "Unsure": [
+   "cinnamon"
+  ],
+  "Others": [
+   "nuts"
+  ]
+ },
+ {
+  "ID": "panch-phoron",
+  "Holds": [
+   "black-mustard",
+   "cumin",
+   "fennel",
+   "fenugreek",
+   "nigella"
+  ],
+  "Unsure": [],
+  "Others": []
+ },
+ {
+  "ID": "chaat-masala",
+  "Holds": [
+   "amchoor",
+   "asafoetida",
+   "black-pepper",
+   "chilli",
+   "cumin",
+   "ginger"
+  ],
+  "Unsure": [
+   "coriander"
+  ],
+  "Others": []
+ },
+ {
+  "ID": "curry-powder",
+  "Holds": [
+   "chilli",
+   "cumin",
+   "saffron"
+  ],
+  "Unsure": [
+   "coriander",
+   "mustard"
+  ],
+  "Others": []
+ },
+ {
+  "ID": "vadouvan",
+  "Holds": [
+   "cumin",
+   "fenugreek",
+   "garlic",
+   "onion",
+   "shallot"
+  ],
+  "Unsure": [
+   "mustard"
+  ],
+  "Others": []
+ },
+ {
+  "ID": "idli-podi",
+  "Holds": [
+   "chilli",
+   "sesame"
+  ],
+  "Unsure": [],
+  "Others": []
+ },
+ {
+  "ID": "ras-el-hanout",
+  "Holds": [
+   "allspice",
+   "black-pepper",
+   "cardamom",
+   "chilli",
+   "clove",
+   "coriander-seed",
+   "cumin",
+   "fenugreek",
+   "ginger",
+   "mace",
+   "nutmeg",
+   "paprika",
+   "turmeric"
+  ],
+  "Unsure": [
+   "cinnamon"
+  ],
+  "Others": []
+ },
+ {
+  "ID": "tabil",
+  "Holds": [
+   "bay-leaf",
+   "caraway",
+   "chilli",
+   "clove",
+   "coriander-seed",
+   "cumin",
+   "garlic",
+   "rose",
+   "turmeric"
+  ],
+  "Unsure": [
+   "mint"
+  ],
+  "Others": []
+ },
+ {
+  "ID": "harissa",
+  "Holds": [
+   "caraway",
+   "chilli",
+   "coriander-seed",
+   "cumin",
+   "garlic"
+  ],
+  "Unsure": [],
+  "Others": []
+ },
+ {
+  "ID": "chermoula",
+  "Holds": [
+   "black-pepper",
+   "chilli",
+   "cumin",
+   "garlic",
+   "onion",
+   "saffron"
+  ],
+  "Unsure": [
+   "coriander"
+  ],
+  "Others": []
+ },
+ {
+  "ID": "duqqa",
+  "Holds": [
+   "black-pepper",
+   "cumin",
+   "sesame"
+  ],
+  "Unsure": [
+   "coriander"
+  ],
+  "Others": []
+ },
+ {
+  "ID": "zaatar",
+  "Holds": [
+   "caraway",
+   "sesame",
+   "sumac",
+   "syrian-oregano"
+  ],
+  "Unsure": [],
+  "Others": []
+ },
+ {
+  "ID": "baharat",
+  "Holds": [
+   "allspice",
+   "black-pepper",
+   "clove"
+  ],
+  "Unsure": [
+   "cinnamon"
+  ],
+  "Others": []
+ },
+ {
+  "ID": "hawaij",
+  "Holds": [
+   "anise",
+   "black-pepper",
+   "caraway",
+   "cardamom",
+   "clove",
+   "cumin",
+   "fennel",
+   "fenugreek",
+   "ginger",
+   "nutmeg",
+   "onion",
+   "saffron",
+   "turmeric"
+  ],
+  "Unsure": [
+   "coriander"
+  ],
+  "Others": []
+ },
+ {
+  "ID": "zhug",
+  "Holds": [
+   "chilli",
+   "garlic",
+   "parsley"
+  ],
+  "Unsure": [
+   "black cumin",
+   "coriander"
+  ],
+  "Others": []
+ },
+ {
+  "ID": "advieh",
+  "Holds": [
+   "black-pepper",
+   "cardamom",
+   "clove",
+   "cumin",
+   "ginger",
+   "golpar",
+   "mace",
+   "nutmeg",
+   "rose",
+   "saffron",
+   "sesame",
+   "turmeric"
+  ],
+  "Unsure": [
+   "cinnamon",
+   "coriander"
+  ],
+  "Others": []
+ },
+ {
+  "ID": "berbere",
+  "Holds": [
+   "ajwain",
+   "chilli",
+   "fenugreek",
+   "garlic",
+   "ginger",
+   "holy-basil",
+   "korarima",
+   "nigella",
+   "radhuni"
+  ],
+  "Unsure": [
+   "coriander"
+  ],
+  "Others": []
+ },
+ {
+  "ID": "mitmita",
+  "Holds": [
+   "chilli",
+   "clove",
+   "cumin",
+   "ginger",
+   "korarima"
+  ],
+  "Unsure": [
+   "cinnamon"
+  ],
+  "Others": []
+ },
+ {
+  "ID": "xawaash",
+  "Holds": [
+   "black-pepper",
+   "cardamom",
+   "clove",
+   "cumin",
+   "turmeric"
+  ],
+  "Unsure": [
+   "cinnamon",
+   "coriander"
+  ],
+  "Others": []
+ },
+ {
+  "ID": "yaji",
+  "Holds": [
+   "chilli",
+   "ginger",
+   "onion"
+  ],
+  "Unsure": [],
+  "Others": [
+   "peanut"
+  ]
+ },
+ {
+  "ID": "khmeli-suneli",
+  "Holds": [
+   "basil",
+   "bay-leaf",
+   "blue-fenugreek",
+   "celery-seed",
+   "coriander-seed",
+   "dill-leaf",
+   "parsley",
+   "summer-savory"
+  ],
+  "Unsure": [
+   "mint"
+  ],
+  "Others": []
+ },
+ {
+  "ID": "svan-salt",
+  "Holds": [
+   "blue-fenugreek",
+   "chilli",
+   "cumin",
+   "dill-leaf",
+   "garlic"
+  ],
+  "Unsure": [
+   "coriander"
+  ],
+  "Others": []
+ },
+ {
+  "ID": "ajika",
+  "Holds": [
+   "blue-fenugreek",
+   "chilli"
+  ],
+  "Unsure": [
+   "coriander"
+  ],
+  "Others": []
+ },
+ {
+  "ID": "five-spice",
+  "Holds": [
+   "anise",
+   "cassia",
+   "chenpi",
+   "clove",
+   "fennel",
+   "galangal",
+   "ginger",
+   "liquorice",
+   "nutmeg",
+   "saigon-cinnamon",
+   "siam-cardamom",
+   "sichuan-pepper",
+   "star-anise",
+   "turmeric"
+  ],
+  "Unsure": [],
+  "Others": []
+ },
+ {
+  "ID": "shichimi",
+  "Holds": [
+   "chilli"
+  ],
+  "Unsure": [],
+  "Others": []
+ },
+ {
+  "ID": "yuzu-kosho",
+  "Holds": [
+   "chilli"
+  ],
+  "Unsure": [],
+  "Others": []
+ },
+ {
+  "ID": "gomashio",
+  "Holds": [
+   "sesame"
+  ],
+  "Unsure": [],
+  "Others": []
+ },
+ {
+  "ID": "furikake",
+  "Holds": [
+   "sesame",
+   "shiso"
+  ],
+  "Unsure": [],
+  "Others": [
+   "dried fish",
+   "eggs",
+   "soy sauce"
+  ]
+ },
+ {
+  "ID": "red-curry-paste",
+  "Holds": [
+   "black-pepper",
+   "chilli",
+   "coriander-leaf",
+   "coriander-seed",
+   "cumin",
+   "galangal",
+   "garlic",
+   "lemongrass",
+   "makrut-lime-leaf",
+   "shallot"
+  ],
+  "Unsure": [],
+  "Others": [
+   "shrimp paste"
+  ]
+ },
+ {
+  "ID": "massaman-curry-paste",
+  "Holds": [
+   "black-pepper",
+   "chilli",
+   "coriander-seed",
+   "galangal",
+   "garlic",
+   "lemongrass",
+   "shallot"
+  ],
+  "Unsure": [],
+  "Others": [
+   "shrimp paste"
+  ]
+ },
+ {
+  "ID": "green-curry",
+  "Holds": [
+   "chilli"
+  ],
+  "Unsure": [],
+  "Others": []
+ },
+ {
+  "ID": "bumbu",
+  "Holds": [
+   "galangal",
+   "ginger",
+   "nutmeg",
+   "turmeric"
+  ],
+  "Unsure": [],
+  "Others": []
+ },
+ {
+  "ID": "sambal",
+  "Holds": [
+   "chilli",
+   "galangal",
+   "garlic",
+   "ginger",
+   "shallot",
+   "tamarind"
+  ],
+  "Unsure": [],
+  "Others": [
+   "shrimp paste"
+  ]
+ },
+ {
+  "ID": "herbes-de-provence",
+  "Holds": [
+   "basil",
+   "bay-leaf",
+   "black-pepper",
+   "lavender",
+   "marjoram",
+   "oregano",
+   "rosemary",
+   "tarragon",
+   "thyme"
+  ],
+  "Unsure": [
+   "savory"
+  ],
+  "Others": []
+ },
+ {
+  "ID": "bouquet-garni",
+  "Holds": [
+   "basil",
+   "bay-leaf",
+   "black-pepper",
+   "chervil",
+   "parsley",
+   "rosemary",
+   "salad-burnet",
+   "tarragon",
+   "thyme"
+  ],
+  "Unsure": [
+   "savory"
+  ],
+  "Others": []
+ },
+ {
+  "ID": "fines-herbes",
+  "Holds": [
+   "chervil",
+   "chives",
+   "parsley",
+   "tarragon"
+  ],
+  "Unsure": [],
+  "Others": []
+ },
+ {
+  "ID": "quatre-epices",
+  "Holds": [
+   "allspice",
+   "black-pepper",
+   "clove",
+   "ginger",
+   "nutmeg"
+  ],
+  "Unsure": [
+   "cinnamon"
+  ],
+  "Others": []
+ },
+ {
+  "ID": "persillade",
+  "Holds": [
+   "garlic",
+   "parsley"
+  ],
+  "Unsure": [],
+  "Others": []
+ },
+ {
+  "ID": "italian-seasoning",
+  "Holds": [
+   "basil",
+   "chilli",
+   "garlic",
+   "marjoram",
+   "oregano",
+   "parsley",
+   "rosemary",
+   "sage",
+   "thyme"
+  ],
+  "Unsure": [
+   "coriander",
+   "mint",
+   "savory"
+  ],
+  "Others": []
+ },
+ {
+  "ID": "gremolata",
+  "Holds": [
+   "garlic",
+   "parsley"
+  ],
+  "Unsure": [],
+  "Others": []
+ },
+ {
+  "ID": "pesto",
+  "Holds": [
+   "basil",
+   "garlic"
+  ],
+  "Unsure": [],
+  "Others": [
+   "Parmesan",
+   "pecorino",
+   "pine nuts"
+  ]
+ },
+ {
+  "ID": "mixed-spice",
+  "Holds": [
+   "allspice",
+   "ginger"
+  ],
+  "Unsure": [
+   "cinnamon"
+  ],
+  "Others": []
+ },
+ {
+  "ID": "speculaas-spice",
+  "Holds": [
+   "allspice",
+   "cardamom",
+   "clove",
+   "nutmeg"
+  ],
+  "Unsure": [
+   "cinnamon"
+  ],
+  "Others": []
+ },
+ {
+  "ID": "sharena-sol",
+  "Holds": [
+   "paprika",
+   "summer-savory"
+  ],
+  "Unsure": [],
+  "Others": []
+ },
+ {
+  "ID": "powder-douce",
+  "Holds": [
+   "clove",
+   "galangal",
+   "ginger",
+   "long-pepper"
+  ],
+  "Unsure": [
+   "cinnamon"
+  ],
+  "Others": []
+ },
+ {
+  "ID": "pumpkin-pie-spice",
+  "Holds": [
+   "allspice",
+   "clove",
+   "ginger",
+   "nutmeg"
+  ],
+  "Unsure": [
+   "cinnamon"
+  ],
+  "Others": []
+ },
+ {
+  "ID": "montreal-steak-seasoning",
+  "Holds": [
+   "black-pepper",
+   "chilli",
+   "dill-seed",
+   "garlic"
+  ],
+  "Unsure": [
+   "coriander"
+  ],
+  "Others": []
+ },
+ {
+  "ID": "chilli-powder-blend",
+  "Holds": [
+   "chilli"
+  ],
+  "Unsure": [],
+  "Others": []
+ },
+ {
+  "ID": "jerk",
+  "Holds": [
+   "allspice",
+   "chilli"
+  ],
+  "Unsure": [],
+  "Others": []
+ },
+ {
+  "ID": "recado-rojo",
+  "Holds": [
+   "allspice",
+   "annatto",
+   "black-pepper",
+   "clove",
+   "cumin",
+   "garlic",
+   "oregano"
+  ],
+  "Unsure": [
+   "cinnamon"
+  ],
+  "Others": []
+ },
+ {
+  "ID": "mole",
+  "Holds": [
+   "black-pepper",
+   "chilli",
+   "cumin"
+  ],
+  "Unsure": [
+   "cinnamon"
+  ],
+  "Others": [
+   "nuts"
+  ]
+ },
+ {
+  "ID": "adobo",
+  "Holds": [
+   "garlic",
+   "oregano",
+   "paprika"
+  ],
+  "Unsure": [],
+  "Others": []
+ },
+ {
+  "ID": "chimichurri",
+  "Holds": [
+   "chilli",
+   "garlic",
+   "oregano",
+   "parsley"
+  ],
+  "Unsure": [],
+  "Others": []
+ },
+ {
+  "ID": "sofrito",
+  "Holds": [
+   "garlic",
+   "onion"
+  ],
+  "Unsure": [],
+  "Others": [
+   "celery"
+  ]
+ }
+]

@@ -1,0 +1,3147 @@
+[
+ {
+  "ID": "homemade-herbes-de-provence",
+  "Name": "Homemade herbes de Provence",
+  "Group": "dry blend",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "1 tbsp basil",
+   "1 tbsp marjoram",
+   "½ tbsp rosemary",
+   "1 tbsp summer savory",
+   "1 tbsp thyme",
+   "1 bay leaf, crushed",
+   "2–3 lavender flowers, crushed",
+   "1 tsp fennel seeds (optional)",
+   "1 tsp sage (optional)"
+  ],
+  "Steps": [
+   "Combine all ingredients, and mix until blended."
+  ],
+  "Photographs": [
+   "blend-herbes-de-provence"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Homemade Herbes de Provence",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4535175",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Of": "blend/herbes-de-provence"
+ },
+ {
+  "ID": "homemade-fines-herbes",
+  "Name": "Homemade fines herbes",
+  "Group": "dry blend",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "1 tablespoon chopped tarragon",
+   "1 tablespoon chopped chervil",
+   "1 tablespoon chopped chives",
+   "1 tablespoon chopped parsley"
+  ],
+  "Steps": [
+   "Combine all ingredients together.",
+   "Use as directed in your recipe."
+  ],
+  "Photographs": [
+   "parsley"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Homemade Fines Herbes",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4516605",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Of": "blend/fines-herbes"
+ },
+ {
+  "ID": "italian-seasoning",
+  "Name": "Italian seasoning",
+  "Group": "dry blend",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "1 bunch (20 g) Basil",
+   "2 tablespoons Garlic Powder",
+   "1 bunch (20 g) Marjoram",
+   "1 bunch (20 g) Oregano",
+   "2 tablespoons Crushed red pepper flakes",
+   "1 bunch (20 g) Rosemary",
+   "1 bunch (20 g) Sage",
+   "1 bunch (20 g) Savory",
+   "1 bunch (20 g) Thyme"
+  ],
+  "Steps": [
+   "Mix together well or pulse about a minute in a food processor.",
+   "Store in an airtight container."
+  ],
+  "Photographs": [
+   "blend-italian-seasoning"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Italian Seasoning",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4516607",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Of": "blend/italian-seasoning"
+ },
+ {
+  "ID": "jamaican-jerk-spice-i",
+  "Name": "Jamaican jerk spice I",
+  "Group": "dry blend",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "2 tablespoons cayenne pepper",
+   "1 teaspoon cinnamon, ground",
+   "1 teaspoon nutmeg, ground",
+   "1 teaspoon allspice, ground",
+   "1 teaspoon dried onion powder",
+   "2 teaspoons dried thyme",
+   "1 tablespoon sugar",
+   "1 tablespoon dried minced onion",
+   "1 tablespoon salt"
+  ],
+  "Steps": [
+   "Combine all ingredients together.",
+   "Store in an airtight container."
+  ],
+  "Photographs": [
+   "blend-jerk"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Jamaican Jerk Spice I",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4516608",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Of": "blend/jerk"
+ },
+ {
+  "ID": "jamaican-jerk-spice-ii",
+  "Name": "Jamaican jerk spice II",
+  "Group": "dry blend",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "4 tablespoon ground allspice",
+   "1 tablespoon ground dried thyme",
+   "1 tablespoon paprika",
+   "1 teaspoon ground red pepper",
+   "1 teaspoon garlic powder",
+   "1 teaspoon onion powder",
+   "1 teaspoon salt",
+   "½ teaspoon black pepper"
+  ],
+  "Steps": [
+   "Combine all ingredients.",
+   "Store in an airtight container."
+  ],
+  "Photographs": [
+   "blend-jerk"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Jamaican Jerk Spice II",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4516609",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Of": "blend/jerk"
+ },
+ {
+  "ID": "homemade-five-spice-powder",
+  "Name": "Homemade five-spice powder",
+  "Group": "dry blend",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "2 teaspoons Szechuan peppercorns",
+   "8 star anise pods",
+   "½ tsp ground cloves",
+   "1 tablespoon ground cinnamon",
+   "1 tablespoon ground fennel seeds"
+  ],
+  "Steps": [
+   "Toast the Szechuan peppercorns in a dry frying pan for about 3 minutes.",
+   "Grind the peppercorns in a pepper grinder or coffee grinder together with the star anise pods.",
+   "Sift the ground spices to remove any larger bits.",
+   "Mix together the cloves, cinnamon, and fennel seeds.",
+   "Grind the completed mixture until it is a very fine powder.",
+   "Use sparingly, as it is extremely pungent."
+  ],
+  "Photographs": [
+   "blend-five-spice"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Homemade Five-Spice Powder",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4516603",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Of": "blend/five-spice"
+ },
+ {
+  "ID": "meat-masala",
+  "Name": "Meat masala",
+  "Group": "dry blend",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "50 g whole dried chillies",
+   "100 g coriander seed",
+   "2 tbsp black peppercorn",
+   "1 tsp cumin seed",
+   "1 tsp mustard seed",
+   "1 tsp turmeric powder",
+   "12 cloves",
+   "¼ tsp cardamom seed",
+   "2 short pieces of cinnamon"
+  ],
+  "Steps": [
+   "Toast the chillies, coriander, peppercorn, cumin, and mustard in a frying pan.",
+   "Grind all ingredients to a powder.",
+   "Store in a glass jar with a tight-fitting lid."
+  ],
+  "Photographs": [
+   "clove"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Meat Masala",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4615172",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "berbere",
+  "Name": "Berbere",
+  "Group": "dry blend",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "¼ tsp ground allspice",
+   "¼ tsp ground cinnamon",
+   "¼ tsp ground cloves",
+   "½ tsp ground cardamom seed",
+   "½ tsp ground coriander seed",
+   "½ tsp ground fenugreek seed",
+   "½ tsp ground nutmeg",
+   "1 tsp ground ginger",
+   "1 tsp ground black pepper",
+   "2 Tbs salt",
+   "2 cups chile flakes"
+  ],
+  "Steps": [
+   "Roast everything except the pepper, chili and salt, in a heavy saucepan or cast-iron frying pan for about 5 minutes on a low heat.",
+   "Stir in the pepper, chili and salt, and keep stirring for another 10 minutes.",
+   "Store in a glass jar, away from sunlight."
+  ],
+  "Photographs": [
+   "blend-berbere"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Berbere",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4536549",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Of": "blend/berbere"
+ },
+ {
+  "ID": "homemade-baharat",
+  "Name": "Homemade baharat",
+  "Group": "dry blend",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "6 tbsp allspice",
+   "6 tbsp black pepper",
+   "3 tbsp cinnamon",
+   "3 tbsp coriander",
+   "2 tbsp cumin",
+   "1 tbsp nutmeg",
+   "1 tbsp cloves",
+   "½ tbsp cardamom"
+  ],
+  "Steps": [
+   "Finely grind all the ingredients using a mill or spice grinder. Mix well.",
+   "To intensify the taste, fry the powder in butter before use."
+  ],
+  "Photographs": [
+   "clove"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Homemade Baharat",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4608325",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Of": "blend/baharat"
+ },
+ {
+  "ID": "homemade-garam-masala",
+  "Name": "Homemade garam masala",
+  "Group": "dry blend",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "15 grams dried bay leaves",
+   "75 grams black cardamom seeds",
+   "40 grams green cardamom seeds",
+   "20 sticks cinnamon, about 2.5 cm in length",
+   "20 grams whole cloves",
+   "35 grams coriander seeds",
+   "20 grams cumin seeds",
+   "25 grams fennel seeds",
+   "20 grams mace",
+   "70 grams black peppercorns",
+   "15 grams rose leaves",
+   "15 grams ginger powder"
+  ],
+  "Steps": [
+   "Individually toast all the whole spices and herbs in a dry skillet over low heat, shaking, until a shade darker and aromatic. Make sure not to burn.",
+   "Remove from the heat, transfer to a cool container, and let cool.",
+   "Using a grinder, blender, or mortar, grind/pound all the herbs and spices together to make an even powder."
+  ],
+  "Photographs": [
+   "blend-garam-masala"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Homemade Garam Masala",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4516602",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Of": "blend/garam-masala"
+ },
+ {
+  "ID": "chili-powder-i",
+  "Name": "Chili powder I",
+  "Group": "dry blend",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "6 ancho chiles, stemmed and finely chopped",
+   "3 dried arbol chiles, stemmed and finely chopped",
+   "2 tbsp garlic powder",
+   "1 tbsp dried oregano",
+   "2 tbsp whole toasted cumin"
+  ],
+  "Steps": [
+   "Give everything a run in a blender, food processor, or spice grinder until it's a fine powder."
+  ],
+  "Photographs": [
+   "blend-chilli-powder-blend"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Chili Powder I",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4516586",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Of": "blend/chilli-powder-blend"
+ },
+ {
+  "ID": "chili-powder-ii",
+  "Name": "Chili powder II",
+  "Group": "dry blend",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "3–8 dried chilies (mix and match depending upon availability and taste)",
+   "Ancho (mild)",
+   "Pasilla (mild)",
+   "Mulato (mild)",
+   "New Mexico/ristra (medium)",
+   "Cascabel (medium)",
+   "Chiltepin (very hot)",
+   "1 tablespoon cumin seed",
+   "1 tablespoon coriander seed",
+   "1 tablespoon ground paprika",
+   "2 teaspoons whole cloves or allspice",
+   "1 teaspoon oregano",
+   "1 teaspoon ground red cayenne pepper"
+  ],
+  "Steps": [
+   "Wearing protective gloves, break up the chilies into small pieces, and remove the seeds (or leave the seeds in for a hotter and slightly bitter flavor).",
+   "Toast the chilies, cumin, coriander, cloves, and allspice in a dry skillet over low heat, stirring continually until you can smell the peppers (about 2 minutes). Depending on the size of the skillet and the amount of peppers, you may need to do more than one batch.",
+   "When the toasted ingredients are cool, transfer them to a food-processor or blender along with the other ingredients, and grind it into a powder. Do not open the food processor lid until the powder settles.",
+   "Store in an airtight jar."
+  ],
+  "Photographs": [
+   "blend-chilli-powder-blend"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Chili Powder II",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4516587",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Of": "blend/chilli-powder-blend"
+ },
+ {
+  "ID": "montreal-steak-seasoning",
+  "Name": "Montreal steak seasoning",
+  "Group": "dry blend",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "2 teaspoons garlic powder",
+   "4 teaspoons coarsely-ground coriander seeds",
+   "2 tablespoons coarse salt (kosher or sea)",
+   "4 teaspoons dill weed",
+   "4 teaspoons paprika",
+   "4 teaspoons crushed red pepper flakes (or 3 teaspoons cayenne pepper)",
+   "4 teaspoons fresh coarsely-ground black pepper"
+  ],
+  "Steps": [
+   "Combine the ingredients, then use them to season steak. Can be stored in an airtight container for a number of months."
+  ],
+  "Photographs": [
+   "black-pepper"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Montreal Steak Seasoning",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4516613",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Of": "blend/montreal-steak-seasoning"
+ },
+ {
+  "ID": "mexican-seasoning",
+  "Name": "Mexican seasoning",
+  "Group": "dry blend",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "½ cup chili powder",
+   "1 tablespoon salt",
+   "1–2 teaspoons cumin (seed or powder)",
+   "1 teaspoon or more garlic",
+   "1 teaspoon or more of the following: Mexican oregano, Basil, Coriander, Onion (powder or granulated), Cinnamon, Crushed red pepper, Black pepper"
+  ],
+  "Steps": [
+   "Combine all ingredients.",
+   "Store in a cool, dry place."
+  ],
+  "Photographs": [
+   "basil"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Mexican Seasoning",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4516612",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "tamil-spice-mix-milagai-podi",
+  "Name": "Tamil spice mix (milagai podi)",
+  "Group": "dry blend",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "2 spoons red chile powder",
+   "1 pinch salt",
+   "1 pinch ground turmeric",
+   "3 garlic cloves, crushed",
+   "3 spoons ghee, melted"
+  ],
+  "Steps": [
+   "Mix all ingredients",
+   "Let sit 3 minutes."
+  ],
+  "Warns": [
+   "oil"
+  ],
+  "Photographs": [
+   "blend-idli-podi"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Tamil Spice Mix (Milagai Podi)",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4516627",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Of": "blend/idli-podi"
+ },
+ {
+  "ID": "spice-rub-for-chicken",
+  "Name": "Spice rub for chicken",
+  "Group": "dry blend",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "2 teaspoons black pepper",
+   "2 teaspoons cayenne pepper",
+   "2 teaspoons ground celery seed",
+   "2 tablespoons garlic powder",
+   "½ cup paprika",
+   "2 tablespoons kosher salt",
+   "1 tablespoon dried thyme"
+  ],
+  "Steps": [
+   "Mix together spices in a bowl.",
+   "Rub on chicken, inside and outside.",
+   "Let stand for a few minutes before cooking per your usual directions."
+  ],
+  "Photographs": [
+   "thyme"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Spice Rub for Chicken",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4516622",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "garlic-salt",
+  "Name": "Garlic salt",
+  "Group": "dry blend",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "1 volume of garlic powder",
+   "3 volumes of fine salt"
+  ],
+  "Steps": [
+   "Combine the garlic powder and salt. Adjusting the ratio of salt to garlic powder will alter the taste of the seasoning slightly."
+  ],
+  "Photographs": [
+   "garlic"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Garlic Salt",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4516600",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "seasoned-pepper",
+  "Name": "Seasoned pepper",
+  "Group": "dry blend",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "1 cup black peppercorns",
+   "¼ cup whole coriander seeds",
+   "¼ cup rock salt",
+   "2 tbsp granulated garlic",
+   "2 tbsp dried minced onion",
+   "4 sugar cubes"
+  ],
+  "Steps": [
+   "Combine everything, and put it in your pepper mill.",
+   "Use like you would ordinary pepper."
+  ],
+  "Photographs": [
+   "coriander-seed"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Seasoned Pepper",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4541084",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "seasoned-salt-i",
+  "Name": "Seasoned salt I",
+  "Group": "dry blend",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "1 cup (300 g/11 oz) salt",
+   "⅓ cup (50 g/1.8 oz) garlic powder",
+   "⅓ cup (50 g/1.8 oz) paprika",
+   "¼ cup (30 g/1.1 oz) celery seed",
+   "¼ cup (30 g/1.1 oz) dehydrated lemon peel",
+   "3 tbsp dried rosemary",
+   "3 tbsp dried parsley"
+  ],
+  "Steps": [
+   "Combine all ingredients in an airtight container. Stored in a cool dark place, this will keep indefinitely."
+  ],
+  "Photographs": [
+   "parsley"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Seasoned Salt I",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4516620",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "seasoned-salt-ii",
+  "Name": "Seasoned salt II",
+  "Group": "dry blend",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "¼ cup (75 g/2.6 oz) salt",
+   "1 tbsp ground black pepper",
+   "1 tbsp ground paprika",
+   "1 tsp dry mustard",
+   "1 tsp dried oregano",
+   "1 tsp dehydrated garlic (minced or powdered)",
+   "1 dehydrated onion (minced or powdered)",
+   "1 tsp celery seed",
+   "1 tsp parsley",
+   "½ tsp each of however many of the following you have on hand: Thyme, Powdered turmeric, Cumin powder, Marjoram, Ground red cayenne pepper, Crushed or ground rosemary",
+   "¼ tsp each of however many of the following you have on hand: Ground white pepper, Chili powder, Curry powder, Powdered coriander, Dill weed, Crushed or ground caraway, Asoefetida, Sugar, Powdered soup bouillon"
+  ],
+  "Steps": [
+   "Mix all ingredients and store in an airtight jar."
+  ],
+  "Photographs": [
+   "parsley"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Seasoned Salt II",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4615129",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "seafood-seasoning",
+  "Name": "Seafood seasoning",
+  "Group": "dry blend",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "6 tbsp butter-flavored salt",
+   "½ cup sweet paprika",
+   "4 bay leaves, torn",
+   "3 tbsp celery seed",
+   "3 tbsp dehydrated lemon peel",
+   "1 tbsp dehydrated lime peel",
+   "2 tbsp dried rosemary",
+   "3 tbsp dried thyme",
+   "3 tbsp dried oregano",
+   "¼ cup smoked paprika",
+   "1 tbsp freshly ground cinnamon"
+  ],
+  "Steps": [
+   "Pulse everything in a spice grinder until relatively smooth. If your spice grinder doubles as your coffee grinder, make sure you pulse some rice after.",
+   "Keep in an airtight container with a shaker lid for up to 1 year."
+  ],
+  "Photographs": [
+   "rosemary"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Seafood Seasoning",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4516619",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "salmon-seasoning",
+  "Name": "Salmon seasoning",
+  "Group": "dry blend",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "¾ cup paprika",
+   "¼ cup dehydrated lemon peel",
+   "¼ cup granulated garlic",
+   "3 tbsp granulated sugar",
+   "¼ cup black peppercorns, cracked",
+   "⅓ cup salt",
+   "3 tbsp red pepper flakes",
+   "1 tbsp cayenne pepper"
+  ],
+  "Steps": [
+   "Combine all ingredients, mixing well.",
+   "Transfer to an airtight container with a shaker lid, and store in a cool dark place."
+  ],
+  "Photographs": [
+   "paprika"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Salmon Seasoning",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4516618",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "spiced-flour",
+  "Name": "Spiced flour",
+  "Group": "dry blend",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "⅔ cup (90 g/3.2 oz) flour",
+   "1⅛ teaspoon paprika",
+   "⅔ teaspoon garlic powder",
+   "1/6 teaspoon pepper",
+   "⅛ teaspoon (or less) cayenne pepper"
+  ],
+  "Steps": [
+   "Mix together ingredients thoroughly."
+  ],
+  "Photographs": [
+   "paprika"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Spiced Flour",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4516629",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "dry-rub",
+  "Name": "Dry rub",
+  "Group": "dry blend",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "¼ cup paprika",
+   "¼ cup light brown sugar",
+   "3 tbsp salt",
+   "1 tsp dry mustard",
+   "1 tsp ground black pepper",
+   "½ tsp cayenne pepper",
+   "½ tsp ground cumin"
+  ],
+  "Steps": [
+   "Combine ingredients in a Zip-Lock bag, shaking thoroughly.",
+   "Store in airtight container."
+  ],
+  "Photographs": [
+   "black-pepper"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Dry Rub",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4615144",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "basic-mulling-spice",
+  "Name": "Basic mulling spice",
+  "Group": "mulling mix",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "6 cinnamon sticks",
+   "1 small whole nutmeg",
+   "½ cup (60 g/2.1 oz) whole cloves",
+   "½ cup (60 g/2.1 oz) whole allspice",
+   "Grated peel of 1 whole orange"
+  ],
+  "Steps": [
+   "Place whole cinnamon sticks and nutmeg in a large ziplock bag.",
+   "Use a hammer to crush the spices into rough chips.",
+   "Combine the chips with cloves and allspice.",
+   "Store in an airtight container."
+  ],
+  "Photographs": [
+   "clove"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Basic Mulling Spice",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4516583",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "mulling-spice-with-anise",
+  "Name": "Mulling spice with anise",
+  "Group": "mulling mix",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "2 cups (320 g/11 oz) dried orange peel",
+   "2 cups (250 g/8.8 oz) broken cinnamon sticks",
+   "1 cup (125 g/4.4 oz) whole allspice berries",
+   "1 cup (125 g/4.4 oz) whole cloves",
+   "4 broken star anise"
+  ],
+  "Steps": [
+   "Mix ingredients together well.",
+   "Store in closed jar."
+  ],
+  "Photographs": [
+   "clove"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Mulling Spice with Anise",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4516614",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "brown-sugar-mulling-spice-mix",
+  "Name": "Brown sugar mulling spice mix",
+  "Group": "mulling mix",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "1 cup (180 g/6.3 oz) brown sugar",
+   "2 teaspoons ground cinnamon",
+   "1 teaspoon ground cloves",
+   "1 teaspoon dried ground orange peel",
+   "1 teaspoon ground allspice",
+   "½ teaspoons ground nutmeg"
+  ],
+  "Steps": [
+   "Combine all ingredients in a medium bowl.",
+   "Stir with wire whisk until well blended.",
+   "Store in an airtight container in a cool place."
+  ],
+  "Photographs": [
+   "clove"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Brown Sugar Mulling Spice Mix",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4516585",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "sweetened-mulling-spice-mix",
+  "Name": "Sweetened mulling spice mix",
+  "Group": "mulling mix",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "2 cups (450 g/16 oz) sugar",
+   "2 teaspoons ground cinnamon",
+   "1 teaspoon ground cloves",
+   "1½ teaspoons ground allspice",
+   "½ teaspoons ground mace",
+   "¼ teaspoons ground nutmeg"
+  ],
+  "Steps": [
+   "Combine all ingredients together.",
+   "Store in an airtight container."
+  ],
+  "Photographs": [
+   "clove"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Sweetened Mulling Spice Mix",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4516625",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "pesto-i",
+  "Name": "Pesto",
+  "Group": "paste or sauce",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "4 oz (100 g) fresh basil",
+   "About 8 oz (200 g) extra virgin olive oil",
+   "⅓ cup freshly grated Pecorino Romano or Parmigiano-Reggiano cheese or a 1:1 mixture.",
+   "¼ cup pine nuts or nut of choice (optional)",
+   "4 cloves garlic",
+   "Freshly ground salt and pepper (to taste)"
+  ],
+  "Steps": [
+   "Preheat the oven to 425 °F (220 °C).",
+   "If using, toast the pine nuts in an ovenproof pan for 10–15 minutes, checking every 5 minutes to prevent excessive browning or burning.",
+   "In a small frying pan (skillet), heat 2 tbsp of the olive oil on medium heat.",
+   "Crush the garlic and sauté in the oil until soft, about 2–3 minutes.",
+   "Combine the basil, garlic, cheese, pine nuts and oil in a mortar and pestle until it forms a smooth paste, or use a food processor or blender and chop finely, slowly adding the oil to reach the paste-like consistency."
+  ],
+  "Warns": [
+   "oil"
+  ],
+  "Photographs": [
+   "blend-pesto"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Pesto I",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4518820",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Of": "blend/pesto"
+ },
+ {
+  "ID": "chimichurri",
+  "Name": "Chimichurri",
+  "Group": "paste or sauce",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "100 ml olive oil",
+   "50 ml white wine vinegar",
+   "50 ml water",
+   "1 bunch flat-leaf parsley, chopped",
+   "1 medium onion, finely chopped",
+   "4 cloves garlic, finely minced",
+   "Red chile flakes, to taste",
+   "1 tbsp oregano",
+   "1 tbsp paprika",
+   "1 tbsp sea salt flakes",
+   "1 tsp ground black pepper",
+   "1 tbsp thyme, finely chopped",
+   "1 tsp lemon juice",
+   "1 tsp bay leaf, small flakes",
+   "1 tbsp coriander, finely chopped",
+   "½ green bell pepper, seeded and finely chopped"
+  ],
+  "Steps": [
+   "Combine all the ingredients except the oil, vinegar and water in a large bowl and mix together well, ensuring all the herbs and spices (especially the salt) are distributed evenly.",
+   "Allow to rest for 30 minutes.",
+   "Bring the vinegar and water to the boil, add to the other ingredients and mix well. This helps to soften the taste of the onion and garlic.",
+   "Allow to rest for 30 minutes.",
+   "Add the oil and mix well. If the liquid part doesn't cover the ingredients add oil water and vinegar in a 2:1:1 ratio to cover them.",
+   "Transfer to an air-tight container and refrigerate overnight at least, or better, for a few days.",
+   "When needed, remove from refrigerator about 30 minutes ahead of time to allow the oil to thin out again. Stir well and serve."
+  ],
+  "Warns": [
+   "oil"
+  ],
+  "Photographs": [
+   "blend-chimichurri"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Chimichurri",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4510054",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Of": "blend/chimichurri"
+ },
+ {
+  "ID": "coriander-chutney",
+  "Name": "Coriander chutney",
+  "Group": "paste or sauce",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "1 bunch of coriander leaf (cilantro)",
+   "2 or so green chillies",
+   "1 tsp cumin seeds or ground cumin (optional)",
+   "1 small onion",
+   "1 pinch salt",
+   "juice of ½ lemon or lime"
+  ],
+  "Steps": [
+   "Wash the coriander.",
+   "Finely chop the onion, chillies, and coriander.",
+   "Add the salt, juice, and cumin.",
+   "Blend to a fine paste."
+  ],
+  "Photographs": [
+   "coriander-leaf"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Coriander Chutney",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4510061",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "zhug-i",
+  "Name": "Zhug I",
+  "Group": "paste or sauce",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "1 tbsp cumin",
+   "1 tsp ground black pepper",
+   "1 tsp caraway seed",
+   "3–4 pods of cardamom",
+   "4 red, very hot dried cayenne peppers, stems removed",
+   "1 head of fresh garlic, peeled",
+   "1 bunch of fresh coriander (cilantro)",
+   "Salt"
+  ],
+  "Steps": [
+   "Grind and blend all the above ingredients together.",
+   "Store in a sealed jar."
+  ],
+  "Photographs": [
+   "blend-zhug"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Zhug I",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4525783",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Of": "blend/zhug"
+ },
+ {
+  "ID": "anchovy-herb-salsa-verde",
+  "Name": "Anchovy herb salsa verde",
+  "Group": "paste or sauce",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "½ cup extra-virgin olive oil",
+   "9 cured anchovy fillets, drained, patted dry, and minced",
+   "6 tablespoons finely-chopped fresh flat-leaf curly parsley",
+   "3 tablespoons finely-chopped fresh rosemary",
+   "3 tablespoons finely-chopped fresh thyme",
+   "3 tablespoons finely-chopped fresh mint",
+   "⅛ teaspoon freshly-ground black pepper"
+  ],
+  "Steps": [
+   "In a small bowl, mix together all ingredients.",
+   "Serve with chips or grilled meat."
+  ],
+  "Warns": [
+   "oil"
+  ],
+  "Photographs": [
+   "parsley"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Anchovy Herb Salsa Verde",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4630230",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "reca-to-puerto-rican-culantro-sauce",
+  "Name": "Recaíto (Puerto Rican culantro sauce)",
+  "Group": "paste or sauce",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "1 head of garlic",
+   "Olive oil",
+   "20 culantro leaves—find this at local Latin or Asian markets",
+   "1 small bunch of cilantro",
+   "1 large green bell pepper, seeded, diced and with the white pith from the inside of the pepper removed.",
+   "13–15 large sweet aji peppers, seeded",
+   "2 small Spanish onions, diced"
+  ],
+  "Steps": [
+   "Slice off the top of the head of garlic to expose some of the cloves inside. Place the head on a piece of foil. Drizzle with olive oil and wrap in the foil. Roast until cloves are lightly browned and tender, about 30 minutes.",
+   "Remove the roasted garlic from the oven and simply pop the individual cloves out of the roasted paper outers. They should come out easily.",
+   "Combine 2 tbsp roasted garlic, culantro, cilantro, bell pepper, aji pepper, and onion in a food processor or blender.",
+   "Pulse 15 times or until consistency is almost smooth."
+  ],
+  "Warns": [
+   "oil"
+  ],
+  "Photographs": [
+   "blend-sofrito"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Recaíto (Puerto Rican Culantro Sauce)",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4519001",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Of": "blend/sofrito"
+ },
+ {
+  "ID": "puerto-rican-sofrito",
+  "Name": "Puerto Rican sofrito",
+  "Group": "paste or sauce",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "5 stems of fresh recao leaves (culantro), chopped",
+   "1 small bunch of fresh cilantro, chopped",
+   "3 large plum tomatoes, seeded and chopped",
+   "1 head of garlic",
+   "2 large Spanish yellow onions, chopped",
+   "15 ají dulce, seeded",
+   "1 large red bell peppers, seeded",
+   "3 large cubanelle peppers, seeded"
+  ],
+  "Steps": [
+   "Grind the ingredients in a mortar and pestle or food processor, and store in the refrigerator. You can also pour into ice cube trays to store in the freezer—two or three frozen sofrito cubes can be used in recipes that serve 6 to 8 people that require sofrito."
+  ],
+  "Photographs": [
+   "blend-sofrito"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Puerto Rican Sofrito",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4514000",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Of": "blend/sofrito"
+ },
+ {
+  "ID": "churri-indian-yogurt-herb-sauce",
+  "Name": "Churri (Indian yogurt herb sauce)",
+  "Group": "paste or sauce",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "1 teaspoon cumin seed",
+   "10 grams fresh mint, chopped",
+   "15 grams fresh coriander leaves, chopped",
+   "2 cm fresh ginger root, chopped",
+   "2 fresh green chile peppers, chopped",
+   "3 deciliters natural (plain) yoghurt",
+   "3 deciliters cultured buttermilk",
+   "1 pinch of salt",
+   "1 onion, chopped"
+  ],
+  "Steps": [
+   "Add cumin seed to a skillet over medium heat, and toast until fragrant. Don't let burn.",
+   "Grind the toasted cumin seeds with a mortar.",
+   "Grind the mint, coriander leaves, ginger, and chili peppers into a paste.",
+   "Add the yoghurt, buttermilk and salt and make sure everything gets mixed up well.",
+   "Add the onion and the ground cumin."
+  ],
+  "Photographs": [
+   "cumin"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Churri (Indian Yogurt Herb Sauce)",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4531773",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "tzatziki",
+  "Name": "Tzatziki",
+  "Group": "paste or sauce",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "1½ cups yogurt",
+   "4 cloves garlic, minced",
+   "1 tablespoon dill (sub. ¼ tablespoon of tarragon if no dill is available)",
+   "2 tablespoons olive oil",
+   "4 tablespoons lemon juice (optional)",
+   "2 small cucumbers, diced",
+   "Salt",
+   "White pepper, to taste (optional)"
+  ],
+  "Steps": [
+   "Drain yogurt in a sieve or a cheesecloth for about 3 hours prior to using it.",
+   "Drain the cucumber and salt it to further remove moisture.",
+   "Combine yogurt, garlic, olive oil, and lemon juice in a bowl and cover and refrigerate for 1 hour or more.",
+   "After refrigerating, add dill and cucumber into bowl and mix with a whisk until smooth.",
+   "Add pepper and salt to taste."
+  ],
+  "Warns": [
+   "oil"
+  ],
+  "Photographs": [
+   "tarragon"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Tzatziki",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4519035",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "raita",
+  "Name": "Raita",
+  "Group": "paste or sauce",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "⅛ cup grated cucumber (about 1 inch of cucumber)",
+   "½ cup plain yogurt",
+   "2–3 mint leaves, chopped",
+   "2 cilantro leaves, chopped",
+   "1–2 tbsp finely chopped or minced onions (optional)",
+   "Salt (coarse salt preferred)",
+   "Chile powder",
+   "Ground cumin"
+  ],
+  "Steps": [
+   "Squeeze the grated cucumber to remove and discard excess liquid.",
+   "Stir the cucumber into the yogurt.",
+   "Add chopped mint, cilantro, and onion.",
+   "Add salt to taste.",
+   "Sprinkle a little ground cumin on top.",
+   "Sprinkle with chili powder if desired.",
+   "Refrigerate and serve cold."
+  ],
+  "Photographs": [
+   "cumin"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Raita",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4518927",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "sour-cream-dip",
+  "Name": "Sour cream dip",
+  "Group": "paste or sauce",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "2 cups (480 ml) sour cream",
+   "¼ cup (60 ml) mayonnaise",
+   "2 tbsp chopped fresh dill, or 1 tbsp dried and crumbled dill",
+   "2 tbsp grated onion",
+   "2 tbsp chopped chives",
+   "1 tbsp chopped parsley",
+   "Salt",
+   "Ground pepper"
+  ],
+  "Steps": [
+   "Mix the sour cream, mayonnaise, dill, onion, chives, and parsley.",
+   "Season to taste with salt and pepper, then chill."
+  ],
+  "Photographs": [
+   "parsley"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Sour Cream Dip",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4517655",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "yogurt-dip",
+  "Name": "Yogurt dip",
+  "Group": "paste or sauce",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "2 cups (480 ml) plain yogurt",
+   "½ cucumber, seeded and chopped very fine",
+   "¼ tsp dried mint, crumbled, or 1 tsp fresh, chopped"
+  ],
+  "Steps": [
+   "Mix all the ingredients, and chill thoroughly to let the flavors develop."
+  ],
+  "Photographs": [
+   "spearmint"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Yogurt Dip",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4531789",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "arjoli-maltese-herbed-bread-dip",
+  "Name": "Arjoli (Maltese herbed bread dip)",
+  "Group": "paste or sauce",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "2 packets Maltese galletti (round hard Ship's Biscuit)",
+   "Fresh Basil, minced",
+   "Fresh mint, minced",
+   "Fresh parsley, minced",
+   "4 cloves garlic, diced",
+   "Olives (black and green), diced",
+   "Capers, chopped",
+   "Anchovy paste",
+   "1 tsp tomato paste (kunserva)"
+  ],
+  "Steps": [
+   "Let the galletti soak in water overnight to soften.",
+   "Combine soaked galletti and all remaining ingredients in a mortar and pestle. Crush to a paste consistency."
+  ],
+  "Photographs": [
+   "basil"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Arjoli (Maltese Herbed Bread Dip)",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4531806",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "potatoes-with-green-sauce",
+  "Name": "Potatoes with green sauce",
+  "Group": "paste or sauce",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "3–4 cups (200 g / 7 oz per cup) sour cream",
+   "Milk",
+   "1 tbsp sunflower oil (or other oil of neutral taste)",
+   "2 tsp lemon juice",
+   "4 hard-boiled eggs",
+   "10–15 large potatoes",
+   "1–1½ empty sour cream cups filled with dill",
+   "1–1½ empty sour cream cups filled with other mixed herbs (e.g. chives, parsley, onion leaves, lemon balm, burnet, a small amount of sorrel if available)"
+  ],
+  "Steps": [
+   "Combine sour cream, oil, and lemon juice. Add milk until the mixture takes the consistency of a thick sauce.",
+   "Mix herbs well, and mix them into the sauce.",
+   "Cut hard-boiled eggs to small pieces and add them to the sauce along with some salt and pepper.",
+   "Leave the sauce in the fridge for about 1–1½.",
+   "Boil potatoes and serve hot with the cold sauce. More hard-boiled eggs can also be served along with this."
+  ],
+  "Warns": [
+   "oil"
+  ],
+  "Photographs": [
+   "parsley"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Potatoes with Green Sauce",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4522763",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "yellow-curry-paste",
+  "Name": "Yellow curry paste",
+  "Group": "paste or sauce",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "2 tablespoons coriander seed",
+   "2 tablespoons cumin seed",
+   "3 branches lemongrass, chopped",
+   "1 tablespoon grated ginger root",
+   "6 red chilli peppers, seeded and chopped",
+   "1 tablespoon salt",
+   "3 cloves garlic, smashed",
+   "1 shallot, chopped",
+   "1 tablespoon turmeric",
+   "1 tablespoon trassi"
+  ],
+  "Steps": [
+   "Toast the cumin and coriander seeds in a pan for 3–4 minutes. Set aside.",
+   "Grind lemongrass and ginger in a mortar, add chilli-peppers and salt, and grind for 4 minutes.",
+   "Add garlic and shallot and keep grinding.",
+   "Add the roasted cumin and coriander seeds and turmeric.",
+   "Add the trassi and grind to a fluid paste.",
+   "Store in an airtight container in the refrigerator for storage (lasts 1 month)."
+  ],
+  "Photographs": [
+   "lemongrass"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Yellow Curry Paste",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4517579",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "adobo-sauce",
+  "Name": "Adobo sauce",
+  "Group": "paste or sauce",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "12 chipotle peppers or smoked, dried jalapeño peppers (most co-ops can get these for you, or try the specialty produce section of your grocery store)",
+   "4 cups (0.95 L) water",
+   "½ cup (120 ml) onion, diced",
+   "⅓ cup (80 ml) apple cider vinegar",
+   "¼ cup (60 ml) ketchup",
+   "3 cloves garlic, crushed or sliced",
+   "1 pinch of cumin, oregano",
+   "Salt to taste"
+  ],
+  "Steps": [
+   "Combine all ingredients in a heavy saucepan. Cook over a very low heat for 1–2 hours until the chiles are very soft and the liquid has been reduced to about 1 cup. Alternatively, cook in a slow cooker overnight.",
+   "Beat with a mortar and pestle, or put in blender to puree for a thick sauce."
+  ],
+  "Photographs": [
+   "blend-adobo"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Adobo Sauce",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4518845",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Of": "blend/adobo"
+ },
+ {
+  "ID": "tandoori-masala",
+  "Name": "Tandoori masala",
+  "Group": "paste or sauce",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "1 tablespoon fenugreek seeds or methi",
+   "½ teaspoon onion seeds",
+   "½ teaspoon salt",
+   "1 teaspoon hot masala or garam masala",
+   "½ teaspoon turmeric powder or haldi",
+   "½ teaspoon curry powder",
+   "½ teaspoon coriander powder",
+   "½ teaspoon cumin powder",
+   "¼ teaspoon chile powder or mirchi",
+   "1½ teaspoons paprika",
+   "4 garlic cloves, peeled and cleaned",
+   "2 tablespoons vegetable oil",
+   "1 thumb-sized piece fresh ginger",
+   "2 jalapeño peppers (seeds and all)",
+   "1 bunch fresh cilantro, washed, long stems cut off",
+   "¼ cup lemon juice",
+   "1 cup plain yogurt (yogurt hung in cheesecloth to remove excess liquid works best)"
+  ],
+  "Steps": [
+   "Toast the fenugreek and onion seeds first by heating and tossing in a sauté pan for several minutes. Grind them together using a mortar and pestle or spice grinder.",
+   "In a food processor, blend fenugreek and onion seeds with the salt, garam masala, turmeric, curry powder, coriander powder, cumin, chili powder, paprika, garlic, vegetable oil, ginger, jalapeños, cilantro and lemon juice until all the ingredients become a smooth paste.",
+   "Spoon the mixture into a large mixing bowl and stir in the yogurt.",
+   "Marinate meat or fish for 8 hours (or bathe first in white distilled vinegar for shorter marination time). Tofu, vegetables or paneer can be tossed into the marinade just before grilling. Use the marinade to baste over the grill."
+  ],
+  "Warns": [
+   "oil"
+  ],
+  "Photographs": [
+   "paprika"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Tandoori Masala",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4516628",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "filfel-chuma-libyan-spicy-tomato-sauce",
+  "Name": "Filfel chuma (Libyan spicy tomato sauce)",
+  "Group": "paste or sauce",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "2 tablespoons olive oil",
+   "4–5 cloves of garlic, minced",
+   "2–3 hot chile peppers (such as cayenne pepper or serrano pepper), finely chopped",
+   "4–5 ripe tomatoes, finely chopped",
+   "1 teaspoon ground cumin",
+   "1 teaspoon ground paprika",
+   "½ teaspoon ground cayenne pepper (adjust according to spice preference)",
+   "½ teaspoon ground coriander",
+   "Salt and pepper, to taste",
+   "1 tablespoon tomato paste",
+   "1 tablespoon fresh lemon juice",
+   "Fresh parsley or cilantro, chopped, for garnish"
+  ],
+  "Steps": [
+   "Heat the olive oil in a saucepan over medium heat.",
+   "Add the minced garlic and finely chopped chili peppers. Sauté for a minute until fragrant.",
+   "Add the chopped tomatoes to the saucepan and stir well.",
+   "Sprinkle the ground cumin, paprika, cayenne pepper, coriander, salt, and pepper over the tomatoes. Mix the spices into the sauce.",
+   "Stir in the tomato paste. Reduce the heat to low and simmer the sauce for about 20–25 minutes, stirring occasionally, until the tomatoes break down and the sauce thickens.",
+   "Remove the saucepan from the heat and let the sauce cool slightly.",
+   "Transfer the sauce to a blender or use an immersion blender to puree the mixture until smooth. Alternatively, if you prefer a chunky texture, you can skip this step.",
+   "Stir in the fresh lemon juice to brighten the flavors.",
+   "Taste and adjust the seasoning according to your preference.",
+   "Garnish with chopped parsley or cilantro before serving."
+  ],
+  "Warns": [
+   "oil"
+  ],
+  "Photographs": [
+   "parsley"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Filfel Chuma (Libyan Spicy Tomato Sauce)",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4518914",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "salsa-fresca",
+  "Name": "Salsa fresca",
+  "Group": "paste or sauce",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "2 garlic cloves",
+   "4 jalapeño chilis, sliced in half, seeded, and veined",
+   "1 medium onion",
+   "¼ cup cilantro leaves",
+   "2 large, or 6 small tomatoes, cored"
+  ],
+  "Steps": [
+   "Chop the ingredients in order listed.",
+   "If using food processor or blender, drop in with the blades running, but avoid liquefying the tomatoes."
+  ],
+  "Photographs": [
+   "garlic"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Salsa Fresca",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4525168",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "coconut-chutney-south-indian",
+  "Name": "Coconut chutney (South Indian)",
+  "Group": "paste or sauce",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "1½ Tbsp channa dal",
+   "1 cup finely-grated fresh coconut",
+   "6–8 green hot chile peppers",
+   "½ tsp tamarind paste",
+   "1 Tbsp chopped cilantro",
+   "1 tsp ginger paste",
+   "Salt to taste",
+   "½ tsp oil",
+   "½ tsp mustard seed",
+   "3-4 curry leaves, chopped",
+   "¼ tsp asafoetida"
+  ],
+  "Steps": [
+   "Dry roast the channa dal until browned. Allow it to cool.",
+   "Grind the roasated dal, coconut, chiles, tamarind paste, cilantro, ginger paste, and salt in a blender with as little water as possible. For best results the final consistency must be somewhere between a coarse and smooth paste.",
+   "For seasoning, heat the oil in a small ladle. Add the mustard seeds to hot oil, and allow them to crackle. When the crackling starts subsiding, add the asafoetida and the curry leaves, and stir for a few seconds.",
+   "Add the seasoning mixture to the chutney, and mix well."
+  ],
+  "Warns": [
+   "oil"
+  ],
+  "Photographs": [
+   "asafoetida"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Coconut Chutney (South Indian)",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4615206",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "coconut-chutney-north-indian",
+  "Name": "Coconut chutney (North Indian)",
+  "Group": "paste or sauce",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "2 cups shredded fresh coconut",
+   "1–2 split green chillies",
+   "5 cloves garlic",
+   "½ cup chopped cilantro",
+   "½ teaspoon salt",
+   "½ cup water"
+  ],
+  "Steps": [
+   "Grind all ingredients well in a blender.",
+   "Serve within 2 days."
+  ],
+  "Photographs": [
+   "garlic"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Coconut Chutney (North Indian)",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4510791",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "mango-and-coconut-chutney-am-ki-chatni",
+  "Name": "Mango and coconut chutney (am ki chatni)",
+  "Group": "paste or sauce",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "2 almost-ripe mangoes",
+   "1 Tbsp fresh or canned coconut, finely chopped",
+   "1 tsp cilantro or mint, chopped",
+   "1 Tbsp fresh ginger, scraped and finely chopped",
+   "1 tsp salt",
+   "½ tsp cayenne pepper",
+   "2–3 Tbsp fresh orange juice, or a mixture of orange and lime juice"
+  ],
+  "Steps": [
+   "Place the mango on one side on a work surface and make a slit in the tip across its width with a sharp knife. Then hold the mango upright on its stem end, on the work surface, and carefully slice the flesh, with the skin attached, off one side of the stone, as close to it as possible. Then turn it the other way and cut off the flesh from the other side of the stone.",
+   "Place each mango half, skin-side down, on the work surface, and cut lines through the flesh down to the skin in a lattice pattern so that you end up with a checker-board pattern with ½-inch squares.",
+   "Grasp the mango half with both your hands, skin down and your two thumbs on the flesh and your four fingers of each hand underneath on the skin. Now, turn the skin inside out by pushing the skin inwards with your four fingers of each hand while pushing the two sides downward with your two thumbs. You will now have the skin of the mango with cubes of flesh attached which can be easily cut off with a sharp knife.",
+   "Place the mango cubes in a small bowl.",
+   "Add the coconut, cilantro, ginger, cayenne, orange/lime juice, and salt and mix gently with a tablespoon.",
+   "Leave to marinate in the refrigerator for 1–2 hours before serving."
+  ],
+  "Photographs": [
+   "ginger"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Mango and Coconut Chutney (Am ki Chatni)",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4531810",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "garlic-and-mustard-vinaigrette",
+  "Name": "Garlic and mustard vinaigrette",
+  "Group": "paste or sauce",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "1 clove of garlic, smashed",
+   "2 tablespoons vinegar",
+   "1 teaspoon prepared mustard",
+   "6 tablespoons oil (vegetable, extra-virgin olive, almond, hazelnut, etc.)",
+   "Salt to taste",
+   "Freshly-ground pepper to taste",
+   "Herbs to taste"
+  ],
+  "Steps": [
+   "Mix garlic, salt, mustard, and vinegar until smooth.",
+   "Add oil and mix until smooth.",
+   "Add pepper and herbs to taste.",
+   "Let stand; the longer the herbs and mustard soak in the oil, the better-blended the flavor will be. You may need to quickly remix the vinaigrette just before dressing the salad if the oil and vinegar have separated while standing."
+  ],
+  "Warns": [
+   "oil"
+  ],
+  "Photographs": [
+   "garlic"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Garlic and Mustard Vinaigrette",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4613379",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "creamy-aioli-salsa",
+  "Name": "Creamy aioli salsa",
+  "Group": "paste or sauce",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "1 lime",
+   "Several tomatoes, chopped",
+   "Olive oil",
+   "1 pinch salt",
+   "5 cloves garlic",
+   "1 or more jalapeño chiles or serrano chiles, chopped",
+   "1 bunch cilantro (optional), chopped"
+  ],
+  "Steps": [
+   "Squeeze the lime juice into a blender-safe bowl.",
+   "Add 2 teaspoons of olive oil and all other ingredients.",
+   "Use an immersion blender to blend everything to a purée.",
+   "Gradually blend in more olive oil, tasting, until the mixture reaches your desired creaminess."
+  ],
+  "Warns": [
+   "oil"
+  ],
+  "Photographs": [
+   "garlic"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Creamy Aioli Salsa",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4516466",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "beurre-la-bourguignonne-garlic-scallion-butter",
+  "Name": "Beurre à la bourguignonne",
+  "Group": "butter",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "½ cup butter",
+   "2 tbsp chopped shallots",
+   "1–3 cloves garlic, mashed or grated with a microplane",
+   "2 tbsp parsley, chopped",
+   "Salt",
+   "Pepper"
+  ],
+  "Steps": [
+   "Cream the butter until it is very soft.",
+   "Beat the shallots, garlic and parsley into the butter.",
+   "Season to taste with salt and pepper."
+  ],
+  "Photographs": [
+   "parsley"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Beurre à la Bourguignonne (Garlic Scallion Butter)",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4518855",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "mint-tea",
+  "Name": "Mint tea",
+  "Group": "drink",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "Dried or fresh mint leaves",
+   "Water"
+  ],
+  "Steps": [
+   "Boil the water in a kettle.",
+   "Pour the boiling water into the teapot.",
+   "Put the mint leaves in the teapot. Let steep for several minutes.",
+   "Pour some hot tea in a cup and dilute with additional water. Even if it starts to look transparent, the taste is still there."
+  ],
+  "Photographs": [
+   "spearmint"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Mint Tea",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4506091",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "algerian-mint-tea",
+  "Name": "Algerian mint tea",
+  "Group": "drink",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "2 tsp of dried green tea (optional)",
+   "1 bunch of fresh mint leaves",
+   "10 sugar cubes (optional)",
+   "Water"
+  ],
+  "Steps": [
+   "Boil water in a saucepan.",
+   "Put 2 tsp of dried green tea in the teapot.",
+   "Pour half a glass of boiling water into the teapot, stir and then empty the water to rinse the tea and get rid of its sour aftertaste.",
+   "Fill the teapot with boiling water and then add the fresh mint leaves, which should have been rinsed carefully beforehand.",
+   "Add the sugar cubes to the teapot then leave it on low to medium heat for a few minutes.",
+   "The tea is ready when the water comes to a boil."
+  ],
+  "Photographs": [
+   "spearmint"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Algerian Mint Tea",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4540880",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "sparkling-lemonade-with-fresh-herbs",
+  "Name": "Sparkling lemonade with fresh herbs",
+  "Group": "drink",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "4 lemons",
+   "4 tablespoons sugar",
+   "1 liter carbonated water",
+   "A few leaves of fresh mint and/or lemon balm (Melissa officinalis)"
+  ],
+  "Steps": [
+   "Juice the lemons, and dissolve the sugar in the juice.",
+   "Add carbonated water and the fresh herb leaves.",
+   "Serve cold."
+  ],
+  "Photographs": [
+   "lemon-balm"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Sparkling Lemonade with Fresh Herbs",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4510252",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "masala-chai-i",
+  "Name": "Masala chai",
+  "Group": "drink",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "100 grams powdered ginger",
+   "25 grams cloves",
+   "100 grams whole black peppercorns",
+   "60 grams whole cinnamon, broken small, or 40 grams ground cinnamon",
+   "½ seed of nutmeg, crushed",
+   "35 grams green cardamom pods",
+   "½ cup water",
+   "1 ½ teaspoon sugar",
+   "¾ teaspoon dried tea leaves—to be traditional, a strong Indian tea such as an Assam is best.",
+   "1 pinch of masala mixture",
+   "½ cup milk"
+  ],
+  "Steps": [
+   "Combine all of the spices, and blend well in an electric grinder.",
+   "Store the powder in a clean container at room temperature; you only need a small quantity for each cup of chai, and a full recipe will keep you stocked full of chai for months.",
+   "Boil water and milk together in a saucepan.",
+   "Add sugar, tea leaves, and masala. Boil until the mixture becomes dark (about 5–10 minutes); the longer you boil, the stronger the chai.",
+   "Strain into teacups to serve."
+  ],
+  "Photographs": [
+   "clove"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Masala Chai I",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4599073",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "ginger-tea",
+  "Name": "Ginger tea",
+  "Group": "drink",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "Fresh ginger",
+   "Water",
+   "Sweetener (optional)"
+  ],
+  "Steps": [
+   "Cut ginger into small pieces, and rinse to remove dirt.",
+   "Add water to the sliced ginger and bring to a boil.",
+   "Allow to simmer for a few minutes, then strain the drink to remove ginger particles.",
+   "Add sweetener to taste, and serve."
+  ],
+  "Photographs": [
+   "ginger"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Ginger Tea",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4507050",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "jal-jeera-cumin-mango-lemonade",
+  "Name": "Jal-jeera (cumin mango lemonade)",
+  "Group": "drink",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "1 tsp cumin powder",
+   "⅛ tsp green mango powder",
+   "1 pinch Himalayan black salt",
+   "¼ tsp ground mint leaves (grind to paste)",
+   "1 tsp lemon juice",
+   "1 cup plain soda water"
+  ],
+  "Steps": [
+   "Combine all the ingredients in a glass.",
+   "Serve."
+  ],
+  "Photographs": [
+   "cumin"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Jal-jeera (Cumin Mango Lemonade)",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4531793",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "mild-salty-lassi",
+  "Name": "Mild salty lassi",
+  "Group": "drink",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "1 teaspoon (4 g) cumin seeds",
+   "250 ml (1 cup) full-fat yogurt",
+   "250 ml (1 cup) chilled milk",
+   "2 teaspoons lime or lemon juice",
+   "½–1 teaspoon (2–4 g) salt",
+   "100 ml (½ cup) ice cubes",
+   "¼ teaspoon mint (finely crumbled, dried; optional)",
+   "1 small pinch of cayenne pepper (optional)"
+  ],
+  "Steps": [
+   "Dry-roast cumin seeds by cooking them over low heat in a small pan until you can smell the seasoning (about 2–3 minutes). Cool and grind.",
+   "In blender, blend cumin seed powder with yoghurt, milk, lemon juice, salt, and ice cubes.",
+   "Serve chilled, optionally garnished with crumbled mint and a small pinch of cayenne."
+  ],
+  "Photographs": [
+   "cumin"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Mild Salty Lassi",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4531786",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "borhani-spiced-yogurt-drink",
+  "Name": "Borhani (spiced yogurt drink)",
+  "Group": "drink",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "3 tsp cumin seeds",
+   "500 mL (2 cups) full-fat plain yoghurt",
+   "1 cup (200 mL) cold water",
+   "½ tsp fresh green chile peppers",
+   "½ tsp mint",
+   "½ tsp coriander",
+   "¾ tsp white mustard seeds",
+   "¾ tsp ground white pepper",
+   "½ tsp ground black pepper",
+   "3 tsp sugar",
+   "½ tsp rock salt",
+   "½ tsp salt"
+  ],
+  "Steps": [
+   "Dry-roast cumin seeds by cooking them over low heat in small pan until you can smell the seasoning, about 2 minutes. Cool and grind to a powder.",
+   "Beat yoghurt with water until it becomes smooth. Strain green chili, mint, leaf and coriander pastes with some water blend into the yoghurt. Combine all other ingredients and mix well.",
+   "Serve cold."
+  ],
+  "Photographs": [
+   "black-pepper"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Borhani (Spiced Yogurt Drink)",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4615143",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "green-mango-and-cumin-drink-aam-panna",
+  "Name": "Green mango and cumin drink (aam panna)",
+  "Group": "drink",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "4 medium-sized green mangoes",
+   "½ cup (120 ml) sugar",
+   "2 level tablespoons (30 ml) rock salt",
+   "1 level teaspoon (5 ml) roasted cumin seeds",
+   "1 roasted chile (optional)",
+   "1 handful of fresh mint leaves"
+  ],
+  "Steps": [
+   "Cut mangoes into 3 slices each—2 from either side of the seed and 1 with the seed in it.",
+   "Pressure cook mangoes with one small cup of water. Turn off heat as soon as the pressure cooker whistles once.",
+   "Open cooker after 5–7 minutes and leave to cool.",
+   "Grind sugar and roasted cumin seeds using a food processor. If using chilli, grind that too.",
+   "Mince mint leaves in a food processor.",
+   "When cool, squeeze pulp of mangoes into a blender using hands. Discard skin and seeds.",
+   "Purée mango pulp until smooth.",
+   "Add ground sugar, rock salt, roasted cumin seeds, chilli powder, and minced mint leaves. Blend well.",
+   "Store in clean plastic or glass bottle. Refrigerate.",
+   "To serve, add 4–5 teaspoons of the mango mixture to a glass of water. Enjoy!"
+  ],
+  "Photographs": [
+   "cumin"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Green Mango and Cumin Drink (Aam Panna)",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4640699",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "tabbouleh-i",
+  "Name": "Tabbouleh",
+  "Group": "salad or dish",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "1 cup (240 ml) bulgur wheat (medium grind)",
+   "½ cup (120 ml) olive oil",
+   "½ cup (120 ml) lemon juice",
+   "1 tbsp salt",
+   "Ground black pepper",
+   "1 bunch parsley (Italian or curly)",
+   "½ green bell pepper (optional)",
+   "½ red bell pepper (optional)",
+   "Sliced ripe olives (optional)",
+   "1 dash of ground nutmeg (optional)",
+   "2–3 ripe tomatoes (optionally peeled)"
+  ],
+  "Steps": [
+   "Cover the wheat in boiling water and let stand for 5 minutes; drain.",
+   "Stir in lemon juice, oil, salt, and pepper to wheat. Refrigerate while the rest of the vegetables are being chopped.",
+   "Core and finely chop the bell peppers.",
+   "Remove the larger stems from the parsley and finely chop.",
+   "Drop the tomatoes in boiling water for 20 seconds, then run under cold water, and the skins peel off easily.",
+   "Quarter the tomatoes and discard seeds. Chop finely.",
+   "Mix all vegetables along with olives and nutmeg into the wheat.",
+   "Refrigerate at least 4 hours."
+  ],
+  "Warns": [
+   "oil"
+  ],
+  "Photographs": [
+   "parsley"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Tabbouleh I",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4518079",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "tabbouleh-ii",
+  "Name": "Tabbouleh II",
+  "Group": "salad or dish",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "¼ cup bulgur",
+   "Juice of 1 lemon",
+   "1 bunch fresh parsley (preferably flat leaf), very finely chopped",
+   "½ bunch fresh mint leaves, finely chopped",
+   "1 large tomato, diced",
+   "1 small onion, chopped",
+   "½ tsp salt, or to taste",
+   "½ tsp pepper, or to taste",
+   "¼ cup olive oil"
+  ],
+  "Steps": [
+   "Place the bulgur in the lemon juice and set aside for 15 minutes.",
+   "When the bulgur is soft, mix all the ingredients together, adding the olive oil last.",
+   "Toss well, and adjust the lemon juice as desired."
+  ],
+  "Warns": [
+   "oil"
+  ],
+  "Photographs": [
+   "parsley"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Tabbouleh II",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4518078",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "tabbouleh-iii",
+  "Name": "Tabbouleh III",
+  "Group": "salad or dish",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "½ cup bulghur wheat (fine grind is best, medium grind acceptable)",
+   "2 bunches parsley (flat leaf or curly Italian)",
+   "1 bunch green onion",
+   "At least 2 cups chopped tomatoes",
+   "5–6 stalks fresh mint",
+   "2–3 lemons, or to taste",
+   "Olive oil",
+   "Salt",
+   "Cucumbers (optional)",
+   "Romaine lettuce leaves (garnish and scoopers, optional)",
+   "Fresh grape leaves (optional)"
+  ],
+  "Steps": [
+   "Soak the bulghur wheat in at least three times its volume of cold water. Fine grind only needs a half hour of soaking. Medium grind needs longer. Bulghur wheat has already been parboiled before cracking or grinding, so it doesn’t need further cooking to be edible in tabbouli.",
+   "Drain bulghur.",
+   "Chop the parsley leaves, green onions, mint, tomatoes and cucumbers.",
+   "Chop the parsley quite fine, using a knife, not food processor.",
+   "Mix veggies and bulghur together. Douse with strained lemon juice. If you are not ready to serve immediately, then cover and hold in a cool place. Do NOT add salt and olive oil until immediately before serving."
+  ],
+  "Warns": [
+   "oil"
+  ],
+  "Photographs": [
+   "parsley"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Tabbouleh III",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4531767",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "tabbouleh-iv",
+  "Name": "Tabbouleh IV",
+  "Group": "salad or dish",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "1 cup (240 ml) bulgur wheat (#2, medium grind)",
+   "1 cup (240 ml) fresh parsley, finely chopped",
+   "½ cup (120 ml) fresh mint, finely chopped (do not use dried mint)",
+   "1 large tomato, peeled, seeded, and diced",
+   "1 cup (240 ml) green onions",
+   "1 medium onion, grated on the large side of a box grater",
+   "scant ½ cup (100 ml) extra virgin olive oil",
+   "½ cup (120 ml) fresh lemon juice",
+   "1 pinch of salt",
+   "Fresh-ground black pepper"
+  ],
+  "Steps": [
+   "Soak bulgur in water for 15 minutes. Drain and squeeze out as much water as possible.",
+   "Chop the green onions, the white portion finely, the tops around medium.",
+   "Mix the bulgur, tomato, green onions, grated onion, parsley, and mint in a large bowl.",
+   "Whisk the olive oil and lemon juice together and pour over the salad. Season to taste with salt and pepper.",
+   "Refrigerate for an hour or so to allow the flavors to meld."
+  ],
+  "Warns": [
+   "oil"
+  ],
+  "Photographs": [
+   "parsley"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Tabbouleh IV",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4518081",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "kanachi-armenian-herb-salad",
+  "Name": "Kanachi (Armenian herb salad)",
+  "Group": "salad or dish",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "Purple basil",
+   "Lemon basil",
+   "Cress",
+   "Tarragon",
+   "Radishes",
+   "Green onions",
+   "Mint"
+  ],
+  "Steps": [
+   "Remove extra stem endings, yellow leaves, and damaged parts from all herbs and wash them thoroughly. Drain.",
+   "Remove roots from green onions and radishes and majority of radish leaves (leaving only the younger ones). Wash them thoroughly and drain.",
+   "Mix them up or arrange them on a plate.",
+   "Eat raw and enjoy!"
+  ],
+  "Photographs": [
+   "basil"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Kanachi (Armenian Herb Salad)",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4518146",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "fattoush",
+  "Name": "Fattoush",
+  "Group": "salad or dish",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "½ cup water",
+   "1 teaspoon cornstarch",
+   "⅓ cup lemon juice",
+   "2 cloves garlic, minced",
+   "2 teaspoons sumac powder",
+   "Salt to taste",
+   "Ground black pepper to taste",
+   "1 head romaine lettuce, torn into bite-size pieces",
+   "1 medium cucumber, diced",
+   "2 large tomatoes, diced",
+   "4 green onions, chopped",
+   "¼ cup chopped fresh flat-leaf parsley",
+   "¼ cup chopped fresh mint",
+   "1 green bell pepper, seeded and chopped",
+   "1 cup chopped purslane",
+   "½ package (5 ounces) arugula (rocket)",
+   "4 pita rounds, toasted and torn into pieces"
+  ],
+  "Steps": [
+   "Mix the water and cornstarch in a small saucepan over medium-high heat until thickened.",
+   "Remove from heat, and mix in lemon juice, garlic, sumac, salt, and pepper.",
+   "Refrigerate until ready to use.",
+   "In a large bowl, toss together the lettuce, cucumber, tomatoes, green onions, parsley, mint, bell pepper, purslane, and arugula.",
+   "Toss with the dressing, and serve with pita."
+  ],
+  "Photographs": [
+   "parsley"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Fattoush",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4687607",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "dill-cucumber-salad",
+  "Name": "Dill cucumber salad",
+  "Group": "salad or dish",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "½ cup reduced-fat sour cream",
+   "2 Tbsp cider vinegar",
+   "1 tsp sugar",
+   "¾ tsp garlic powder",
+   "¾ tsp dill weed",
+   "½ tsp salt",
+   "3 medium cucumber, sliced",
+   "½ cup sliced onion"
+  ],
+  "Steps": [
+   "Combine sour cream, vinegar, sugar, garlic powder, dill, and salt.",
+   "Add cucumbers and onion, and toss to coat.",
+   "Cover and refrigerate for at least 1 hour.",
+   "Serve with slotted spoon."
+  ],
+  "Photographs": [
+   "garlic"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Dill Cucumber Salad",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4518127",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "snezhanka-bulgarian-cucumber-and-yogurt-salad",
+  "Name": "Snezhanka",
+  "Group": "salad or dish",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "1 liter of plain yogurt (two regular containers in Bulgaria)",
+   "½ kg pickles or cucumbers or mixed",
+   "1–2 tbsp of oil",
+   "1 tbsp vinegar or lemon juice",
+   "1 tsp seasoned salt (like \"Vegeta\") or salt (use no salt if you are using salty pickles)",
+   "2–3 tbsp chopped dill",
+   "2–3 cloves crushed garlic",
+   "2–3 spoonfuls ground walnuts"
+  ],
+  "Steps": [
+   "Strain the yogurt, and cut the pickles/cucumbers into tiny cubes.",
+   "Mix all the ingredients except for the walnuts.",
+   "Sprinkle the walnuts on top of the salad. Enjoy!"
+  ],
+  "Warns": [
+   "oil"
+  ],
+  "Photographs": [
+   "clove"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Snezhanka (Bulgarian Cucumber and Yogurt Salad)",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4518170",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "tarator-bulgarian-cucumber-soup",
+  "Name": "Tarator (Bulgarian cucumber soup)",
+  "Group": "salad or dish",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "500 g plain yogurt",
+   "1 cup (240 ml) water",
+   "1–2 cucumbers, diced (diced is far better than grated, although at many restaurants they grate them)",
+   "A couple of spoonfuls chopped dill",
+   "Salt, to taste",
+   "Vinegar, to taste",
+   "Oil, to taste",
+   "A couple of spoonfuls chopped walnuts (optional)"
+  ],
+  "Steps": [
+   "Mix all the ingredients, using enough water so the soup is about the consistency of milk",
+   "Serve cold in a soup dish, adding a couple ice cubes if it's not cold."
+  ],
+  "Warns": [
+   "oil"
+  ],
+  "Photographs": [
+   "dill-leaf"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Tarator (Bulgarian Cucumber Soup)",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4510891",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "egyptian-tomato-salad",
+  "Name": "Egyptian tomato salad",
+  "Group": "salad or dish",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "4–5 ripe tomatoes, sliced",
+   "1 small red onion, thinly sliced",
+   "1 cucumber, peeled and diced",
+   "¼ cup fresh parsley, chopped",
+   "¼ cup fresh mint, chopped",
+   "2 tablespoons lemon juice",
+   "2 tablespoons olive oil",
+   "Salt to taste",
+   "Pepper to taste"
+  ],
+  "Steps": [
+   "In a mixing bowl, combine the sliced tomatoes, thinly sliced red onion, diced cucumber, fresh parsley, and fresh mint. Toss gently to combine.",
+   "In a separate small bowl, whisk together the lemon juice, olive oil, salt, and pepper to create the dressing.",
+   "Pour the dressing over the tomato salad and toss gently to coat the ingredients evenly.",
+   "Taste the salad and adjust the seasoning according to your preference, adding more salt, pepper, or lemon juice if desired.",
+   "Allow the salad to sit at room temperature for about 15–20 minutes to allow the flavors to meld together.",
+   "Serve the salad as a refreshing side dish to complement a variety of main courses or as part of a mezze spread."
+  ],
+  "Warns": [
+   "oil"
+  ],
+  "Photographs": [
+   "parsley"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Egyptian Tomato Salad",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4531796",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "caprese-salad",
+  "Name": "Caprese salad",
+  "Group": "salad or dish",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "1 medium tomato",
+   "A few basil leaves",
+   "about ¾ the weight of Mozzarella cheese as the tomato, sliced",
+   "Olive oil",
+   "Balsamic vinegar",
+   "Italian seasoning or oregano and pepper (optional)"
+  ],
+  "Steps": [
+   "Cut the tomato into about 5 slices.",
+   "Put a slice of mozzarella cheese on top of each tomato slice.",
+   "Cut a horizontal slit halfway through each slice.",
+   "Put a basil leaf on top of each one.",
+   "Sprinkle herbs over each slice.",
+   "Drizzle some vinegar and olive oil on top. Do not mix the vinegar and olive oil.",
+   "Eat fresh."
+  ],
+  "Warns": [
+   "oil"
+  ],
+  "Photographs": [
+   "basil"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Caprese Salad",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4605277",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "salad-shirazi",
+  "Name": "Salad Shirazi",
+  "Group": "salad or dish",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "Cucumber",
+   "Onions",
+   "Tomatoes",
+   "Lemon juice or vinegar",
+   "Salt",
+   "Pepper",
+   "Dried mint"
+  ],
+  "Steps": [
+   "Chop the cucumbers, tomatoes, and onions finely.",
+   "Marinate them in lemon juice or vinegar.",
+   "Add salt and pepper. Sprinkle with the dried mint."
+  ],
+  "Photographs": [
+   "onion"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Salad Shirazi",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4531774",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "tuna-and-herb-salad",
+  "Name": "Tuna and herb salad",
+  "Group": "salad or dish",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "1 can (12 oz) water-pack albacore tuna, drained",
+   "Salt to taste",
+   "Freshly-ground black pepper to taste",
+   "2 tsp Dijon mustard",
+   "2 tbsp freshly-squeezed lemon juice",
+   "2 tsp grated lemon zest",
+   "6 tbsp extra-virgin olive oil",
+   "¼ cup fresh basil",
+   "2 tbsp fresh rosemary, finely chopped",
+   "¼ cup fresh oregano",
+   "¼ cup flat-leaf parsley",
+   "¼ cup fresh marjoram",
+   "Hot sauce, to taste",
+   "1 tbsp Worcestershire sauce",
+   "½ cup crumbled feta cheese"
+  ],
+  "Steps": [
+   "Combine juice, zest, mustard, hot sauce, and Worcestershire sauce. Slowly stream in olive oil while whisking continuously until oil has been integrated.",
+   "Season to taste with salt and freshly ground black pepper.",
+   "Combine remaining ingredients except for cheese. Add dressing and toss to coat. Sprinkle with feta before serving."
+  ],
+  "Warns": [
+   "oil"
+  ],
+  "Photographs": [
+   "basil"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Tuna and Herb Salad",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4613375",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "fresh-herb-and-cheese-ravioli-filling",
+  "Name": "Fresh herb and cheese ravioli filling",
+  "Group": "salad or dish",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "4 oz (½ cup) ricotta or cottage cheese",
+   "2 oz (¼ cup) blue cheese",
+   "2 oz (¼ cup) mozzarella",
+   "2 eggs",
+   "4 tbsp fresh finely-chopped herbs (basil, chives, parsley, thyme)",
+   "Salt",
+   "Pepper"
+  ],
+  "Steps": [
+   "Beat eggs and place in a bowl.",
+   "Beat in the cheeses with a fork until well blended.",
+   "Mix in the herbs and seasoning.",
+   "Refrigerate until the pasta dough is rolled out."
+  ],
+  "Photographs": [
+   "basil"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Fresh Herb and Cheese Ravioli Filling",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4516646",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "leek-parsley-and-cheddar-mash",
+  "Name": "Leek, parsley and cheddar mash",
+  "Group": "salad or dish",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "600 g (1.3 lb) Maris Piper potatoes, peeled and cut into chunks",
+   "4 teaspoons olive oil",
+   "1 large leek, trimmed, halved and sliced",
+   "1½ cups (125 g/4.4 oz) grated Cheddar cheese",
+   "¼ cup (20 g/0.71 oz) parsley leaves, chopped",
+   "¼ stick (30 g/1.1 oz) butter, diced",
+   "3–4 tablespoons milk (optional)"
+  ],
+  "Steps": [
+   "Boil the potatoes in a medium pot filled with water for 15–20 minutes until tender.",
+   "Meanwhile, heat 3 teaspoons oil in a lidded frying pan over a low-medium heat.",
+   "In the frying pan, cook the leeks for 10 minutes, covering with the lid, until softened.",
+   "Drain the potatoes and leave for 5 minutes to steam-dry.",
+   "Transfer the potatoes to a large bowl and mash them with leeks, cheese, butter and most of the parsley.",
+   "Set aside for 5 minutes to allow the butter and cheese to melt. Stir briefly to combine. For a creamier mash, stir in the milk.",
+   "Serve with the remaining parsley."
+  ],
+  "Photographs": [
+   "parsley"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Leek, Parsley, and Cheddar Mash",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4524830",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "rosemary-garlic-baked-potatoes",
+  "Name": "Rosemary garlic baked potatoes",
+  "Group": "salad or dish",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "4 baking potatoes",
+   "4 tbsp olive oil",
+   "2–4 cloves garlic, chopped",
+   "1 tsp dried, crushed rosemary",
+   "¼ tsp salt",
+   "⅛ tsp fresh ground pepper"
+  ],
+  "Steps": [
+   "Heat oven to 400ºF (205°C).",
+   "Wash potatoes and pierce all over with fork.",
+   "Lay each potato on an individual 9-inch (23 cm) square piece of aluminum foil (or sized to fit potato).",
+   "Pour 1 tablespoon of olive oil on each potato. Make sure the entire potato skin is coated in oil.",
+   "Sprinkle ¼ of the chopped garlic, rosemary, salt and pepper over the entire skin of each potato.",
+   "Wrap each potato in aluminum foil.",
+   "Place foil-wrapped potatoes on baking sheet (to catch any leaking olive oil).",
+   "Bake in oven for 1 hour."
+  ],
+  "Warns": [
+   "oil"
+  ],
+  "Photographs": [
+   "rosemary"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Rosemary Garlic Baked Potatoes",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4523492",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "kuku-sabzi-with-potato-slices",
+  "Name": "Kuku sabzi with potato slices",
+  "Group": "salad or dish",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "4 large eggs",
+   "Salt to taste",
+   "Ground pepper to taste",
+   "1 pinch ground nutmeg",
+   "2 tbsp milk",
+   "1 russet potato, sliced",
+   "2 tbsp butter or olive oil",
+   "¼ tsp paprika",
+   "½ large onion, thinly sliced",
+   "½ bunch fresh cilantro, finely chopped",
+   "1 stalk fresh leek, finely chopped",
+   "½ bunch fresh dill, finely chopped",
+   "1 tbsp finely chopped dried fenugreek leaves"
+  ],
+  "Steps": [
+   "In a large bowl, whisk the eggs, salt, pepper, nutmeg and milk, until glossy and even.",
+   "Rinse the potato slices and transfer to a bowl. Cover with hot water and soak for 10 minutes to remove excess starch. Drain away the excess water.",
+   "Fry the potato slices in a skillet with the paprika and half of the butter until the potatoes are soft, tender and brown. Tilt the pan in a circular motion to coat potatoes evenly.",
+   "Add the onions and herbs and stir thoroughly, then sauté until onions are soft and translucent.",
+   "Add the remaining half of the butter to the skillet. Stir contents thoroughly to evenly coat with the fat, then lower the heat.",
+   "Pour the beaten eggs into the skillet, tilting the skillet in a circular motion until vegetables are bound with the eggs. Heat until the eggs have set on the sides.",
+   "Using the spatulas and taking care not to break it, fold the edges of the kuku sabzi a centimeter toward the center, forming a large disk with a brown crust on the bottom. Turn the heat off and let skillet cool slightly.",
+   "Place a plate on the skillet and carefully flip the skillet over to unmold the disk of eggs.",
+   "Return the egg disk to the skillet, with the uncooked side on the bottom and the crust on top. Turn the heat to high, cook until the crust forms on the bottom, and remove from the heat.",
+   "Using the spatula, pull and lift the browned kuku sabzi off the skillet, onto plate, and serve."
+  ],
+  "Photographs": [
+   "paprika"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Kuku Sabzi with Potato Slices",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4608918",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "summer-rolls",
+  "Name": "Summer rolls",
+  "Group": "salad or dish",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "4 rice wafers (rice paper, tapioca sheet)",
+   "4–8 prawns",
+   "50 g cooked pork or chicken meat",
+   "50 g cooked rice vermicelli",
+   "1 cucumber, sliced into fingers",
+   "4 leaves of leafy lettuce (e.g. romaine/cos, mignonette, etc.)",
+   "2 leaves of Chinese cabbage, halved lengthways",
+   "Fresh herbs, to taste (e.g. coriander, basil, mint)",
+   "Warm water"
+  ],
+  "Steps": [
+   "Dip a rice wafer into the warm water and remove immediately when it is completely wet—it only needs to be in the water for a few seconds.",
+   "Lay the rice wafer on a board or plate.",
+   "Arrange a portion of the ingredients near the edge of the rice wafer in a neat pile, with the fingers of cucumber roughly parallel to the edge of the wafer.",
+   "Fold the edge of the wafer over the pile of ingredients, and roll it over once.",
+   "Fold the sides of the wafer inwards, to close of the ends of the roll you just made.",
+   "Roll the wafer up the rest of the way, to enclose the roll completely.",
+   "Set aside for 5 minutes to dry a little before eating.",
+   "The above process for each summer roll."
+  ],
+  "Photographs": [
+   "basil"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Summer Rolls",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4630369",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "stuffed-grape-leaves",
+  "Name": "Stuffed grape leaves",
+  "Group": "salad or dish",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "Batch of thin, freshly-picked grape leaves (choose only the thinnest leaves)",
+   "1 kg uncooked rice, rinsed",
+   "Turmeric",
+   "Black pepper",
+   "2 tsp salt",
+   "Dried mint leaves",
+   "1 cup raisins",
+   "Fresh dill, finely chopped",
+   "Parsley",
+   "Green onions (scallions)",
+   "Cooking oil",
+   "2 lemon"
+  ],
+  "Steps": [
+   "Soak leaves in boiling hot water to soften, about 15 minutes.",
+   "Combine the rice, turmeric, pepper, salt, mint, raisins, dill, parsley and green onions.",
+   "Place some of the rice mixture on a leaf, close to one end. Fold the three smaller ends of the leaf over the filling, then roll up the remainder like a sleeping bag or mat. Repeat with remaining rice and leaves.",
+   "Place stuffed leaves in pot with a little water, oil, and lemon juice—the liquid should just barely cover the stuffed leaves.",
+   "Cover pot with lid. First bring to a boil, then lower heat.",
+   "Cook over low heat until the rice is cooked.",
+   "Place sliced lemon on top of stuffed grape leaves for added flavour, and serve."
+  ],
+  "Photographs": [
+   "parsley"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Stuffed Grape Leaves",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4630130",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "adobo-chicken-philippine",
+  "Name": "Adobo chicken (Philippine)",
+  "Group": "salad or dish",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "6–8 chicken pieces, preferably legs and wings",
+   "⅓ cup (80 ml) vinegar made from coconut juice (as a variant, try balsamic vinegar)",
+   "¼ cup (60 ml) soy sauce",
+   "4 cloves of garlic, crushed",
+   "1–2 bay leaves",
+   "½ tsp (2.5 ml) freshly cracked (not ground) black peppercorns"
+  ],
+  "Steps": [
+   "Put chicken, garlic, peppercorn, soy sauce and vinegar in a pan and bring to a boil.",
+   "When chicken is cooked, put chicken pieces in a colander and drain. Put aside the pot with soy sauce and vinegar.",
+   "When chicken pieces are no longer draining, fry them in hot oil at medium heat. Have a cover ready for splatters.",
+   "Sear the chicken, browning on all sides.",
+   "Put chicken pieces back in the pot with soy sauce and vinegar and bring to simmer. Add 1–2 pieces of bay leaf.",
+   "Cook until the sauce has largely evaporated; some take this to an extreme and cook until the sauce has thickened and adhered to the chicken, which begins to make a popping noise due to the high, direct heat.",
+   "Serve over hot steamed rice. May be eaten with tomato slices in fish sauce, tapsilog, soy sauce, vinegar, hotdog, etc."
+  ],
+  "Photographs": [
+   "garlic"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Adobo Chicken (Philippine)",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4630209",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "crispy-roast-potatoes",
+  "Name": "Crispy roast potatoes",
+  "Group": "salad or dish",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "5 large red-skinned or small Russet potatoes, cut into 1 ½-inch cubes",
+   "Salt",
+   "Freshly-ground black pepper",
+   "¾ cup olive oil",
+   "2 tbsp Italian seasoning",
+   "1 tbsp garlic powder",
+   "Flour"
+  ],
+  "Steps": [
+   "Combine olive oil, Italian seasoning, and garlic. Set aside.",
+   "Cook potatoes in a large pot of boiling salted water until slightly tougher than tender.",
+   "Drain potatoes, then dredge in flour. Set out on a cooling rack and let dry for 1 hour.",
+   "Add potatoes to oil mixture and toss to coat. Spread out in a single layer on a greased sheet pan.",
+   "Season potatoes with a small handful of salt and a lot of freshly-ground black pepper.",
+   "Place in the bottom third of a 500°F oven until well browned and crispy on the outside (15–20 minutes), stirring halfway through.",
+   "Serve warm."
+  ],
+  "Warns": [
+   "oil"
+  ],
+  "Photographs": [
+   "black-pepper"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Crispy Roast Potatoes",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4506004",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "salza-criolla-south-american-onion-relish",
+  "Name": "Salza criolla (South American onion relish)",
+  "Group": "salad or dish",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "1 onion",
+   "1 lime",
+   "Chopped cilantro (optional)",
+   "Chopped boiled potatoes (optional)",
+   "Chopped boiled or pickled beets (optional)",
+   "Chopped (not mashed) avocado (optional)"
+  ],
+  "Steps": [
+   "Cleave the onion from top to bottom, along the grain, then slice it fine across the grain, forming half-rings.",
+   "Rinse in cold water, soak in cold water for around 5 minutes, and rinse again. This procedure washes away the contents of the plant cells destroyed by the knife, taking the sting out of the onion's flavor.",
+   "Squeeze over it the juice of the lime.",
+   "Optionally toss in the cilantro, potatoes, beets, or avocado."
+  ],
+  "Photographs": [
+   "onion"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Salza Criolla (South American Onion Relish)",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4519006",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "rosemary-bread",
+  "Name": "Rosemary bread",
+  "Group": "bake",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "1 tbsp active dry yeast",
+   "1 cup lukewarm water (105–115°F)",
+   "1 tbsp granulated sugar",
+   "2 ½ cups unbleached all-purpose flour",
+   "1 tsp salt",
+   "1 tbsp olive oil",
+   "2 tbsp fresh rosemary, chopped",
+   "2 tbsp butter"
+  ],
+  "Steps": [
+   "Place yeast, sugar and water in large bowl and allow to become bubbly.",
+   "Mix in 2 cups of flour in yeast mixture with salt and 1 tablespoon of the rosemary. Remove to breadboard and knead for 10 minutes. Add the rest of the flour as necessary until dough ball is smooth and elastic.",
+   "Oil a bowl with olive oil and place dough in it covering with a towel.",
+   "Let dough rise in a warm place for 1 hour until doubled.",
+   "Punch down dough and divide in half. Let dough rest for 5–10 minutes.",
+   "Melt butter and brush over tops of loaves. Sprinkle remaining rosemary over loaves and gently press into surface. Sprinkle lightly with salt.",
+   "Spray baking pan or cookie sheet with cooking spray. Shape the dough into 2 small oval loaves.",
+   "Place in preheated 400°F oven for approximately 13–15 minutes until golden brown."
+  ],
+  "Photographs": [
+   "rosemary"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Rosemary Bread",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4633931",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "herb-biscuits",
+  "Name": "Herb biscuits",
+  "Group": "bake",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "All-purpose flour: ¾ cup, 94 g",
+   "Whole wheat flour: ¾ cup, 90 g",
+   "Baking powder: 1 tablespoon, 13.8 g",
+   "Salt: ¼ teaspoon, 1.5 g",
+   "Dried marjoram: ½ teaspoon, 0.3 g",
+   "Dill weed: ½ teaspoon, 0.5 g",
+   "Dried thyme: ¼ teaspoon, 0.35 g",
+   "Garlic powder: ⅛ teaspoon, 0.39 g",
+   "Margarine: 3 tablespoons, 42 g",
+   "Skim milk: ½ cup plus 2 tablespoons, 153 g",
+   "Total: 396 g"
+  ],
+  "Steps": [
+   "Preheat oven to 450 °F. Have an ungreased baking sheet ready.",
+   "In a large bowl, combine both flours, baking powder, salt, and spices. Mix well.",
+   "Add margarine, and mix with a fork or pastry blender until mixture resembles coarse crumbs.",
+   "Add milk. Stir until dry ingredients are moistened.",
+   "Place dough on a floured surface and knead a few times just until dough holds together in a ball. Add a small amount of flour if dough is sticky.",
+   "Roll dough or press with your hands to ½-inch thickness. Using a 3-inch biscuit cutter or a glass, cut out 8 biscuits. Scraps can be put together and rolled again.",
+   "Place biscuits on baking sheet. Bake 10 minutes, or until lightly browned.",
+   "Remove to a wire rack. Serve hot."
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Herb Biscuits",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4658412",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "slow-cooker-soda-bread-with-spring-herbs",
+  "Name": "Slow cooker soda bread with spring herbs",
+  "Group": "bake",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "Self-rising flour: 1¾ cups, 250 g",
+   "Whole wheat flour: 1¾ cups, 250 g",
+   "Cold butter, diced: 1 tablespoon, 15 g",
+   "Salt: ¾ teaspoon, 5 g",
+   "White granulated sugar: 1 teaspoon, 4 g",
+   "Baking soda: 1½ teaspoons, 6 g",
+   "Chives, finely snipped: ¼ cup, 20 g",
+   "Finely chopped parsley or dill: ¼ cup, 20 g",
+   "Buttermilk: 1 cup plus 2 tablespoons, 280 g",
+   "Milk: ½ cup, 125 g",
+   "Total: 975 g"
+  ],
+  "Steps": [
+   "Line the sides and base of a slow cooker pot with baking parchment.",
+   "Combine the flours in a bowl. Rub in the butter until the mixture resembles breadcrumbs.",
+   "Stir in the salt, sugar, soda, and herbs.",
+   "Make a well in the center of the bowl and add the buttermilk and milk.",
+   "Mix to form a soft dough.",
+   "Turn the dough onto a floured surface.",
+   "Knead briefly, then shape into a round shape to fit the slow cooker pot.",
+   "Transfer to the slow cooker pot. Using a sharp, floured knife, score a cross in the top.",
+   "Cover the pot with a towel, then cover with the lid.",
+   "Cook on high for 2 hours. Check that the bread is soft but set at top and crusty on the bottom and sides. If not, cook for 10 more minutes and check.",
+   "Remove the bread from the slow cooker and let it cool for 20 minutes.",
+   "Serve warm or at room temperature."
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Slow Cooker Soda Bread with Spring Herbs",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4658385",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "gingerbread",
+  "Name": "Gingerbread",
+  "Group": "bake",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "110 g (4 oz) butter",
+   "110 g (4 oz) brown sugar",
+   "220 g (8 oz) golden syrup",
+   "220 g (8 oz) all-purpose flour",
+   "5 ml (1 level teaspoon) baking powder",
+   "5 ml (1 level teaspoon) mixed spice",
+   "10 ml (2 level teaspoon) ground ginger",
+   "2 eggs",
+   "120 ml (4 fluid oz) milk"
+  ],
+  "Steps": [
+   "Put the butter, sugar, and syrup in a saucepan. Heat gently until the butter melts.",
+   "Place the dry ingredients in a bowl. Pour the melted butter mixture into the bowl, and beat thoroughly.",
+   "Warm the milk in a saucepan (so it will dissolve the syrup).",
+   "Add the milk to the bowl, and beat thoroughly.",
+   "Beat the eggs, and then stir them in to the mixture.",
+   "Pour the mixture into an 8-inch (20 cm) greased square cake tin.",
+   "Bake at 170°C (325°F) for 1 hour.",
+   "Cool in the tin for 15 minutes, then remove.",
+   "Leave at least 1 day before cutting into squares. Serve."
+  ],
+  "Photographs": [
+   "ginger"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Gingerbread",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4523436",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "herb-bubble-bread",
+  "Name": "Herb bubble bread",
+  "Group": "bake",
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "4 ounces water",
+   "4 ounces milk",
+   "1 teaspoon salt",
+   "1 standard egg, beaten",
+   "2 tablespoons softened butter or margarine",
+   "1 tablespoon white granulated sugar",
+   "2 ½ cups bread flour",
+   "2 ¼ teaspoons active dry yeast",
+   "¼ cup butter or margarine",
+   "1 teaspoon paprika",
+   "¼ cup grated Parmesan cheese",
+   "½ teaspoon garlic powder",
+   "½ teaspoon dried minced onion",
+   "⅛ teaspoon ground savory"
+  ],
+  "Steps": [
+   "Measure all ingredients for the dough into the bread pan. Set your bread machine to the dough setting.",
+   "Remove dough after it's finished mixing in the bread machine.",
+   "In a small bowl, combine the herb mixture in the order listed.",
+   "Preheat oven to 350°F (180°C).",
+   "Divide the dough into 12–16 equal parts and shape into balls.",
+   "Roll each ball into the herb mixture and arrange in greased loaf pan.",
+   "Cover with a cloth and let rise in a draft-free place until doubled (about 30 minutes).",
+   "Bake for 25–30 minutes or until brown."
+  ],
+  "Photographs": [
+   "paprika"
+  ],
+  "From": {
+   "Name": "Wikibooks Cookbook: Herb Bubble Bread",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4523250",
+   "Licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "ID": "acton-mint-sauce",
+  "Name": "Common mint-sauce",
+  "Group": "paste or sauce",
+  "Book": "Eliza Acton, Modern Cookery for Private Families",
+  "Year": 1845,
+  "Old": true,
+  "Amounts": [
+   "Two tablespoonsful of mint",
+   "one large tablespoonful of pale brown sugar",
+   "a quarter of a pint of vinegar"
+  ],
+  "Steps": [
+   "Two tablespoonsful of mint, one large tablespoonful of pale brown sugar, well mixed together, and a quarter of a pint of vinegar, stirred until the sugar is entirely dissolved."
+  ],
+  "Photographs": [
+   "spearmint"
+  ],
+  "From": {
+   "Name": "Eliza Acton, Modern Cookery for Private Families, 1845",
+   "Address": "https://www.gutenberg.org/ebooks/72482",
+   "Licence": "public domain in the United States"
+  }
+ },
+ {
+  "ID": "acton-tarragon-vinegar",
+  "Name": "Tarragon vinegar",
+  "Group": "vinegar",
+  "Book": "Eliza Acton, Modern Cookery for Private Families",
+  "Year": 1845,
+  "Old": true,
+  "Amounts": [
+   "tarragon",
+   "sufficient distilled or very pale vinegar to cover the tarragon"
+  ],
+  "Steps": [
+   "Gather the tarragon just before it blossoms, which will be late in July, or early in August; strip it from the larger stalks, and put it into small stone jars or wide-necked bottles, and in doing this twist some of the branches so as to bruise the leaves and wring them asunder; then pour in sufficient distilled or very pale vinegar to cover the tarragon; let it infuse for two months, or more: it will take no harm even by standing all the winter.",
+   "When it is poured off, strain it very clear, put it into small dry bottles, and cork them well.",
+   "Sweet basil vinegar is made in exactly the same way, but it should not be left on the leaves more than three weeks."
+  ],
+  "Photographs": [
+   "tarragon"
+  ],
+  "From": {
+   "Name": "Eliza Acton, Modern Cookery for Private Families, 1845",
+   "Address": "https://www.gutenberg.org/ebooks/72482",
+   "Licence": "public domain in the United States"
+  }
+ },
+ {
+  "ID": "acton-mint-vinegar",
+  "Name": "Green mint vinegar",
+  "Group": "vinegar",
+  "Book": "Eliza Acton, Modern Cookery for Private Families",
+  "Year": 1845,
+  "Old": true,
+  "Amounts": [
+   "freshly-gathered mint",
+   "vinegar"
+  ],
+  "Steps": [
+   "Slightly chop, or bruise, freshly-gathered mint, and put it into bottles; fill them nearly to the necks, and add vinegar as for tarragon: in forty days, strain it off, and bottle it for use.",
+   "The young leaves stripped from the stems, should be used for this preparation."
+  ],
+  "Photographs": [
+   "spearmint"
+  ],
+  "From": {
+   "Name": "Eliza Acton, Modern Cookery for Private Families, 1845",
+   "Address": "https://www.gutenberg.org/ebooks/72482",
+   "Licence": "public domain in the United States"
+  }
+ },
+ {
+  "ID": "acton-horseradish-vinegar",
+  "Name": "Horseradish vinegar",
+  "Group": "vinegar",
+  "Book": "Eliza Acton, Modern Cookery for Private Families",
+  "Year": 1845,
+  "Old": true,
+  "Amounts": [
+   "four ounces of young and freshly-scraped horseradish",
+   "a quart of boiling vinegar"
+  ],
+  "Steps": [
+   "On four ounces of young and freshly-scraped horseradish pour a quart of boiling vinegar, and cover it down closely: it will be ready for use in three or four days, but may remain for weeks, or months, before the vinegar is poured off."
+  ],
+  "Photographs": [
+   "horseradish"
+  ],
+  "From": {
+   "Name": "Eliza Acton, Modern Cookery for Private Families, 1845",
+   "Address": "https://www.gutenberg.org/ebooks/72482",
+   "Licence": "public domain in the United States"
+  }
+ },
+ {
+  "ID": "acton-arnott-curry-powder",
+  "Name": "Mr. Arnott's currie-powder",
+  "Group": "dry blend",
+  "Book": "Eliza Acton, Modern Cookery for Private Families",
+  "Year": 1845,
+  "Old": true,
+  "Amounts": [
+   "Turmeric, eight ounces.",
+   "Coriander seed, four ounces.",
+   "Cummin seed, two ounces.",
+   "Fœnugreek seed, two ounces.",
+   "Cayenne, half an ounce."
+  ],
+  "Steps": [
+   "Let the seeds be of the finest quality.",
+   "Dry them well, pound, and sift them separately through a lawn sieve, then weigh, and mix them in the above proportions."
+  ],
+  "Photographs": [
+   "blend-curry-powder"
+  ],
+  "From": {
+   "Name": "Eliza Acton, Modern Cookery for Private Families, 1845",
+   "Address": "https://www.gutenberg.org/ebooks/72482",
+   "Licence": "public domain in the United States"
+  },
+  "Of": "blend/curry-powder"
+ },
+ {
+  "ID": "acton-bengal-1",
+  "Name": "Bengal currie powder, no. 1",
+  "Group": "dry blend",
+  "Book": "Eliza Acton, Modern Cookery for Private Families",
+  "Year": 1845,
+  "Old": true,
+  "Amounts": [
+   "6 oz. coriander seed.",
+   "3 oz. black pepper.",
+   "1 oz. cummin-seed.",
+   "1-1/2 oz. fenugreek-seed.",
+   "3/4 oz. cayenne pepper.",
+   "3 oz. best pale turmeric."
+  ],
+  "Steps": [
+   "Mix thoroughly the following ingredients after they have been separately reduced to the finest powder and passed through a fine hair or lawn sieve:",
+   "Set the powder before the fire to dry, and turn it often; then withdraw it, let it become cold, and bottle it immediately.",
+   "Keep it closely corked."
+  ],
+  "Photographs": [
+   "blend-curry-powder"
+  ],
+  "From": {
+   "Name": "Eliza Acton, Modern Cookery for Private Families, 1845",
+   "Address": "https://www.gutenberg.org/ebooks/72482",
+   "Licence": "public domain in the United States"
+  },
+  "Of": "blend/curry-powder"
+ },
+ {
+  "ID": "acton-bengal-2",
+  "Name": "Bengal currie powder, no. 2",
+  "Group": "dry blend",
+  "Book": "Eliza Acton, Modern Cookery for Private Families",
+  "Year": 1845,
+  "Old": true,
+  "Amounts": [
+   "Coriander-seed 8 oz.",
+   "Chinese turmeric 4 oz.",
+   "Black pepper 2 oz.",
+   "Cassia 1/2 oz.",
+   "White ginger 1 oz.",
+   "Cayenne pepper 1/2 oz."
+  ],
+  "Steps": [
+   "We cannot think a large proportion of black pepper a desirable addition to currie powder, as it gives a strong coarse flavour: but as it may be liked by persons who are accustomed to it, we give the preceding and the following receipt without varying either: the second appears to us the best."
+  ],
+  "Photographs": [
+   "blend-curry-powder"
+  ],
+  "From": {
+   "Name": "Eliza Acton, Modern Cookery for Private Families, 1845",
+   "Address": "https://www.gutenberg.org/ebooks/72482",
+   "Licence": "public domain in the United States"
+  },
+  "Of": "blend/curry-powder"
+ },
+ {
+  "ID": "beeton-herb-powder",
+  "Name": "Herb powder",
+  "Group": "dry blend",
+  "Book": "Isabella Beeton, The Book of Household Management",
+  "Year": 1861,
+  "Old": true,
+  "Amounts": [
+   "1 oz. of dried lemon-thyme",
+   "1 oz. of dried winter savory",
+   "1 oz. of dried sweet marjoram and basil",
+   "2 oz. of dried parsley",
+   "1 oz. of dried lemon-peel"
+  ],
+  "Steps": [
+   "Prepare and dry the herbs by recipe No. 445; pick the leaves from the stalks, pound them, and sift them through a hair-sieve; mix in the above proportions, and keep in glass bottles, carefully excluding the air."
+  ],
+  "Photographs": [
+   "basil"
+  ],
+  "From": {
+   "Name": "Isabella Beeton, The Book of Household Management, 1861",
+   "Address": "https://www.gutenberg.org/ebooks/10136",
+   "Licence": "public domain in the United States"
+  }
+ },
+ {
+  "ID": "beeton-curry-powder",
+  "Name": "Mrs Beeton's curry powder",
+  "Group": "dry blend",
+  "Book": "Isabella Beeton, The Book of Household Management",
+  "Year": 1861,
+  "Old": true,
+  "Amounts": [
+   "1/4 lb. of coriander-seed",
+   "1/4 lb. of turmeric",
+   "2 oz. of cinnamon-seed",
+   "1/2 oz. of cayenne",
+   "1 oz. of mustard",
+   "1 oz. of ground ginger",
+   "1/2 ounce of allspice",
+   "2 oz. of fenugreek-seed"
+  ],
+  "Steps": [
+   "Put all the ingredients in a cool oven, where they should remain one night; then pound them in a mortar, rub them through a sieve, and mix thoroughly together; keep the powder in a bottle, from which the air should be completely excluded."
+  ],
+  "Photographs": [
+   "blend-curry-powder"
+  ],
+  "From": {
+   "Name": "Isabella Beeton, The Book of Household Management, 1861",
+   "Address": "https://www.gutenberg.org/ebooks/10136",
+   "Licence": "public domain in the United States"
+  },
+  "Of": "blend/curry-powder"
+ },
+ {
+  "ID": "beeton-mint-sauce",
+  "Name": "Mint sauce, to serve with roast lamb",
+  "Group": "paste or sauce",
+  "Book": "Isabella Beeton, The Book of Household Management",
+  "Year": 1861,
+  "Old": true,
+  "Amounts": [
+   "4 dessertspoonfuls of chopped mint",
+   "2 dessertspoonfuls of pounded white sugar",
+   "1/4 pint of vinegar"
+  ],
+  "Steps": [
+   "Wash the mint, which should be young and fresh-gathered, free from grit; pick the leaves from the stalks, mince them very fine, and put them into a tureen; add the sugar and vinegar, and stir till the former is dissolved.",
+   "This sauce is better by being made 2 or 3 hours before wanted for table, as the vinegar then becomes impregnated with the flavour of the mint."
+  ],
+  "Photographs": [
+   "spearmint"
+  ],
+  "From": {
+   "Name": "Isabella Beeton, The Book of Household Management, 1861",
+   "Address": "https://www.gutenberg.org/ebooks/10136",
+   "Licence": "public domain in the United States"
+  }
+ },
+ {
+  "ID": "beeton-sage-onion-stuffing",
+  "Name": "Sage-and-onion stuffing",
+  "Group": "salad or dish",
+  "Book": "Isabella Beeton, The Book of Household Management",
+  "Year": 1861,
+  "Old": true,
+  "Amounts": [
+   "4 large onions",
+   "10 sage-leaves",
+   "1/4 lb. of bread crumbs",
+   "1-1/2 oz. of butter",
+   "salt and pepper to taste",
+   "1 egg"
+  ],
+  "Steps": [
+   "Peel the onions, put them into boiling water, let them simmer for 5 minutes or rather longer, and, just before they are taken out, put in the sage-leaves for a minute or two to take off their rawness.",
+   "Chop both these very fine, add the bread, seasoning, and butter, and work the whole together with the yolk of an egg, when the stuffing will be ready for use."
+  ],
+  "Photographs": [
+   "sage"
+  ],
+  "From": {
+   "Name": "Isabella Beeton, The Book of Household Management, 1861",
+   "Address": "https://www.gutenberg.org/ebooks/10136",
+   "Licence": "public domain in the United States"
+  }
+ },
+ {
+  "ID": "santiagoe-55",
+  "Name": "Curry powder no. 55",
+  "Group": "dry blend",
+  "Book": "Daniel Santiagoe, The Curry Cook's Assistant",
+  "Year": 1889,
+  "Old": true,
+  "Amounts": [
+   "2 lbs. Coriander Seed.",
+   "1/2 oz. Chillies.",
+   "4 oz. Pepper.",
+   "7 oz. Cumin Seed.",
+   "7 oz. Mustard Seed.",
+   "1 oz. Bay Leaves.",
+   "8 oz. Carum Seed.",
+   "2 oz. Saffron."
+  ],
+  "Steps": [
+   "Make all the above into powder, and calculate the weight--ought to equal.",
+   "Use one and a-half tablespoonful for brown Curries only."
+  ],
+  "Photographs": [
+   "blend-curry-powder"
+  ],
+  "From": {
+   "Name": "Daniel Santiagoe, The Curry Cook's Assistant, 1889",
+   "Address": "https://www.gutenberg.org/ebooks/34107",
+   "Licence": "public domain in the United States"
+  },
+  "Of": "blend/curry-powder"
+ },
+ {
+  "ID": "santiagoe-56",
+  "Name": "Curry powder no. 56",
+  "Group": "dry blend",
+  "Book": "Daniel Santiagoe, The Curry Cook's Assistant",
+  "Year": 1889,
+  "Old": true,
+  "Amounts": [
+   "1 lb. Coriander Seed.",
+   "1/4 lb. Cumin Seed.",
+   "6 oz. Saffron.",
+   "10 oz. Dry Chillies.",
+   "2 1/2 oz. Vantheyam (Tamil name) Fenugreek.",
+   "4 oz. Ginger.",
+   "1 Handful chopped-up Bay Leaves."
+  ],
+  "Steps": [
+   "Pound smooth all these, and bottle it in, well corked, and use as above."
+  ],
+  "Photographs": [
+   "blend-curry-powder"
+  ],
+  "From": {
+   "Name": "Daniel Santiagoe, The Curry Cook's Assistant, 1889",
+   "Address": "https://www.gutenberg.org/ebooks/34107",
+   "Licence": "public domain in the United States"
+  },
+  "Of": "blend/curry-powder"
+ },
+ {
+  "ID": "usda-herb-butter",
+  "Name": "Herb butter",
+  "Group": "butter",
+  "Book": "M. S. Lowman and Miriam Birdseye, Savory Herbs",
+  "Year": 1946,
+  "Old": true,
+  "Amounts": [
+   "1 well-packed level tablespoon of fresh green herbs or 1/2 teaspoon of dried herbs",
+   "4 tablespoons (2 oz.) of butter",
+   "a dash of lemon juice"
+  ],
+  "Steps": [
+   "Fresh herbs should be cut finely and blended with the butter.",
+   "Dried herbs may be allowed to stand for a few minutes with a little lemon juice before mixing with the butter.",
+   "Herb butter may be stored for several days in small covered jars in the refrigerator.",
+   "Good combinations for herb butter are made with parsley or chive, singly, together, or combined with one or more other herbs."
+  ],
+  "From": {
+   "Name": "M. S. Lowman and Miriam Birdseye, Savory Herbs, USDA, 1946",
+   "Address": "https://archive.org/details/CAT87204893",
+   "Licence": "public domain in the United States"
+  }
+ }
+]

@@ -1,0 +1,58 @@
+[
+ {
+  "Kind": "Basil",
+  "Fresh": 92.06,
+  "Dried": 10.35,
+  "FreshName": "Basil, fresh",
+  "DriedName": "Spices, basil, dried"
+ },
+ {
+  "Kind": "Coriander leaf",
+  "Fresh": 92.21,
+  "Dried": 7.3,
+  "FreshName": "Coriander (cilantro) leaves, raw",
+  "DriedName": "Spices, coriander leaf, dried"
+ },
+ {
+  "Kind": "Dill leaf",
+  "Fresh": 85.95,
+  "Dried": 7.3,
+  "FreshName": "Dill weed, fresh",
+  "DriedName": "Spices, dill weed, dried"
+ },
+ {
+  "Kind": "Ginger",
+  "Fresh": 78.89,
+  "Dried": 9.94,
+  "FreshName": "Ginger root, raw",
+  "DriedName": "Spices, ginger, ground"
+ },
+ {
+  "Kind": "Parsley",
+  "Fresh": 87.71,
+  "Dried": 5.89,
+  "FreshName": "Parsley, fresh",
+  "DriedName": "Spices, parsley, dried"
+ },
+ {
+  "Kind": "Rosemary",
+  "Fresh": 67.77,
+  "Dried": 9.31,
+  "FreshName": "Rosemary, fresh",
+  "DriedName": "Spices, rosemary, dried"
+ },
+ {
+  "Kind": "Spearmint",
+  "Fresh": 85.55,
+  "Dried": 11.3,
+  "FreshName": "Spearmint, fresh",
+  "DriedName": "Spearmint, dried"
+ },
+ {
+  "Kind": "Thyme",
+  "Fresh": 65.11,
+  "Dried": 7.79,
+  "FreshName": "Thyme, fresh",
+  "DriedName": "Spices, thyme, dried"
+ }
+]

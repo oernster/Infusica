@@ -1,0 +1,394 @@
+[
+ {
+  "ID": "maluku-islands",
+  "Kind": "origin",
+  "Lon": 129,
+  "Lat": -3,
+  "Country": "Indonesia"
+ },
+ {
+  "ID": "banda-islands",
+  "Kind": "origin",
+  "Lon": 129.91666667,
+  "Lat": -4.58333333,
+  "Country": "Indonesia"
+ },
+ {
+  "ID": "run-island",
+  "Kind": "trade",
+  "Lon": 129.68378611,
+  "Lat": -4.55718611,
+  "Country": "Indonesia"
+ },
+ {
+  "ID": "ternate",
+  "Kind": "origin",
+  "Lon": 127.38194444,
+  "Lat": 0.78,
+  "Country": "Indonesia"
+ },
+ {
+  "ID": "tidore",
+  "Kind": "origin",
+  "Lon": 127.4,
+  "Lat": 0.68333333,
+  "Country": "Indonesia"
+ },
+ {
+  "ID": "ambon-island",
+  "Kind": "growing",
+  "Lon": 128.11722222,
+  "Lat": -3.63805556,
+  "Country": "Indonesia"
+ },
+ {
+  "ID": "banten",
+  "Kind": "trade",
+  "Lon": 106.25,
+  "Lat": -6.5,
+  "Country": "Indonesia"
+ },
+ {
+  "ID": "bengkulu-city",
+  "Kind": "trade",
+  "Lon": 102.25916667,
+  "Lat": -3.79555556,
+  "Country": "Indonesia"
+ },
+ {
+  "ID": "malacca-city",
+  "Kind": "trade",
+  "Lon": 102.24861111,
+  "Lat": 2.19444444,
+  "Country": "Malaysia"
+ },
+ {
+  "ID": "penang",
+  "Kind": "growing",
+  "Lon": 100.32916667,
+  "Lat": 5.41444444,
+  "Country": "Malaysia"
+ },
+ {
+  "ID": "kampot",
+  "Kind": "growing",
+  "Lon": 104.16666667,
+  "Lat": 10.6,
+  "Country": "Cambodia"
+ },
+ {
+  "ID": "kerala",
+  "Kind": "growing",
+  "Lon": 76.3,
+  "Lat": 10,
+  "Country": "India"
+ },
+ {
+  "ID": "kozhikode",
+  "Kind": "trade",
+  "Lon": 75.78388889,
+  "Lat": 11.24888889,
+  "Country": "India"
+ },
+ {
+  "ID": "kochi",
+  "Kind": "trade",
+  "Lon": 76.26730556,
+  "Lat": 9.93119444,
+  "Country": "India"
+ },
+ {
+  "ID": "muziris",
+  "Kind": "trade",
+  "Lon": 76.194634,
+  "Lat": 10.233761,
+  "Country": "India"
+ },
+ {
+  "ID": "thalassery",
+  "Kind": "trade",
+  "Lon": 75.489,
+  "Lat": 11.74911111,
+  "Country": "India"
+ },
+ {
+  "ID": "cardamom-hills",
+  "Kind": "growing",
+  "Lon": 77.15,
+  "Lat": 9.86666667,
+  "Country": "India"
+ },
+ {
+  "ID": "pampore",
+  "Kind": "growing",
+  "Lon": 74.93,
+  "Lat": 34.02,
+  "Country": "India"
+ },
+ {
+  "ID": "guntur",
+  "Kind": "trade",
+  "Lon": 80.4428,
+  "Lat": 16.3008,
+  "Country": "India"
+ },
+ {
+  "ID": "byadgi",
+  "Kind": "growing",
+  "Lon": 75.48860556,
+  "Lat": 14.68831389,
+  "Country": "India"
+ },
+ {
+  "ID": "erode",
+  "Kind": "growing",
+  "Lon": 77.71711111,
+  "Lat": 11.34088889,
+  "Country": "India"
+ },
+ {
+  "ID": "unjha",
+  "Kind": "trade",
+  "Lon": 72.4,
+  "Lat": 23.8,
+  "Country": "India"
+ },
+ {
+  "ID": "khari-baoli",
+  "Kind": "trade",
+  "Lon": 77.2211152,
+  "Lat": 28.6588423,
+  "Country": "India"
+ },
+ {
+  "ID": "sri-lanka",
+  "Kind": "growing",
+  "Lon": 81,
+  "Lat": 7,
+  "Country": "Sri Lanka"
+ },
+ {
+  "ID": "pemba-island",
+  "Kind": "growing",
+  "Lon": 39.78333333,
+  "Lat": -5.16666667,
+  "Country": "Tanzania"
+ },
+ {
+  "ID": "zanzibar",
+  "Kind": "growing",
+  "Lon": 39.3,
+  "Lat": -5.9,
+  "Country": "Tanzania"
+ },
+ {
+  "ID": "sava-region",
+  "Kind": "growing",
+  "Lon": 50.17,
+  "Lat": -14.27,
+  "Country": "Madagascar"
+ },
+ {
+  "ID": "r-union",
+  "Kind": "growing",
+  "Lon": 55.5325,
+  "Lat": -21.11444444,
+  "Country": "France"
+ },
+ {
+  "ID": "mauritius",
+  "Kind": "growing",
+  "Lon": 57.5,
+  "Lat": -20.2,
+  "Country": "Mauritius"
+ },
+ {
+  "ID": "papantla",
+  "Kind": "origin",
+  "Lon": -97.32,
+  "Lat": 20.44777778,
+  "Country": "Mexico"
+ },
+ {
+  "ID": "xalapa",
+  "Kind": "name",
+  "Lon": -96.9275,
+  "Lat": 19.54,
+  "Country": "Mexico"
+ },
+ {
+  "ID": "puebla-city",
+  "Kind": "name",
+  "Lon": -98.18333333,
+  "Lat": 19.03333333,
+  "Country": "Mexico"
+ },
+ {
+  "ID": "grenada",
+  "Kind": "growing",
+  "Lon": -61.7,
+  "Lat": 12.1,
+  "Country": "Grenada"
+ },
+ {
+  "ID": "jamaica",
+  "Kind": "growing",
+  "Lon": -77.4,
+  "Lat": 18.18,
+  "Country": "Jamaica"
+ },
+ {
+  "ID": "alta-verapaz-department",
+  "Kind": "growing",
+  "Lon": -90.33333333,
+  "Lat": 15.5,
+  "Country": "Guatemala"
+ },
+ {
+  "ID": "salem-massachusetts",
+  "Kind": "trade",
+  "Lon": -70.89722222,
+  "Lat": 42.51944444,
+  "Country": "United States"
+ },
+ {
+  "ID": "hatch-new-mexico",
+  "Kind": "growing",
+  "Lon": -107.20861111,
+  "Lat": 32.64833333,
+  "Country": "United States"
+ },
+ {
+  "ID": "terqa",
+  "Kind": "find",
+  "Lon": 40.56944444,
+  "Lat": 34.92333333,
+  "Country": "Syria"
+ },
+ {
+  "ID": "akrotiri-prehistoric-city",
+  "Kind": "find",
+  "Lon": 25.40361111,
+  "Lat": 36.35138889,
+  "Country": "Greece"
+ },
+ {
+  "ID": "chios",
+  "Kind": "growing",
+  "Lon": 26.065,
+  "Lat": 38.3775,
+  "Country": "Greece"
+ },
+ {
+  "ID": "berenice-troglodytica",
+  "Kind": "find",
+  "Lon": 35.4725,
+  "Lat": 23.90861111,
+  "Country": "Egypt"
+ },
+ {
+  "ID": "venice",
+  "Kind": "trade",
+  "Lon": 12.33583333,
+  "Lat": 45.4375,
+  "Country": "Italy"
+ },
+ {
+  "ID": "genoa",
+  "Kind": "name",
+  "Lon": 8.93388889,
+  "Lat": 44.40722222,
+  "Country": "Italy"
+ },
+ {
+  "ID": "dijon",
+  "Kind": "making",
+  "Lon": 5.016667,
+  "Lat": 47.316667,
+  "Country": "France"
+ },
+ {
+  "ID": "espelette",
+  "Kind": "growing",
+  "Lon": -1.4464,
+  "Lat": 43.3414,
+  "Country": "France"
+ },
+ {
+  "ID": "pontefract",
+  "Kind": "making",
+  "Lon": -1.312,
+  "Lat": 53.691,
+  "Country": "United Kingdom"
+ },
+ {
+  "ID": "saffron-walden",
+  "Kind": "name",
+  "Lon": 0.243,
+  "Lat": 52.022,
+  "Country": "United Kingdom"
+ },
+ {
+  "ID": "consuegra",
+  "Kind": "growing",
+  "Lon": -3.60638889,
+  "Lat": 39.46194444,
+  "Country": "Spain"
+ },
+ {
+  "ID": "kalocsa",
+  "Kind": "growing",
+  "Lon": 18.98579,
+  "Lat": 46.53347,
+  "Country": "Hungary"
+ },
+ {
+  "ID": "szeged",
+  "Kind": "growing",
+  "Lon": 20.145,
+  "Lat": 46.255,
+  "Country": "Hungary"
+ },
+ {
+  "ID": "spice-bazaar",
+  "Kind": "trade",
+  "Lon": 28.97055556,
+  "Lat": 41.01638889,
+  "Country": "Turkey"
+ },
+ {
+  "ID": "anl-urfa",
+  "Kind": "growing",
+  "Lon": 38.79166667,
+  "Lat": 37.15833333,
+  "Country": "Turkey"
+ },
+ {
+  "ID": "aleppo",
+  "Kind": "growing",
+  "Lon": 37.16,
+  "Lat": 36.2,
+  "Country": "Syria"
+ },
+ {
+  "ID": "svaneti",
+  "Kind": "making",
+  "Lon": 43.01138889,
+  "Lat": 42.91638889,
+  "Country": "Georgia"
+ },
+ {
+  "ID": "nabeul",
+  "Kind": "making",
+  "Lon": 10.73472222,
+  "Lat": 36.45416667,
+  "Country": "Tunisia"
+ },
+ {
+  "ID": "cyrene-libya",
+  "Kind": "origin",
+  "Lon": 21.8625,
+  "Lat": 32.8225,
+  "Country": "Libya"
+ }
+]

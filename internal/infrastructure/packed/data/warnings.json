@@ -1,0 +1,76 @@
+[
+ {
+  "ID": "oil",
+  "Title": "Garlic and herbs in oil",
+  "Words": [
+   "Refrigerate homemade oils made with garlic or herbs.",
+   "Throw the oils away after 4 days."
+  ],
+  "Must": "",
+  "Seen": "read on 29 December 2026",
+  "From": {
+   "Name": "U.S. Centers for Disease Control and Prevention, Botulism Prevention",
+   "Address": "https://www.cdc.gov/botulism/prevention/index.html",
+   "Licence": "public domain, a work of the United States government"
+  }
+ },
+ {
+  "ID": "fridge",
+  "Title": "In the fridge",
+  "Words": [
+   "your fridge should be between 0 and 5°C and your freezer should be around -18°C"
+  ],
+  "Must": "Contains public sector information licensed under the Open Government Licence v3.0.",
+  "Seen": "read on 29 December 2026",
+  "From": {
+   "Name": "Food Standards Agency, How to chill, freeze and defrost food safely",
+   "Address": "https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely",
+   "Licence": "Open Government Licence v3.0"
+  }
+ },
+ {
+  "ID": "freezer",
+  "Title": "In the freezer",
+  "Words": [
+   "A freezer acts as a pause button - food in a freezer won’t go bad and most bacteria cannot grow in it.",
+   "It’s OK to freeze most foods as long as you check packet instructions to ensure that foods are suitable for freezing."
+  ],
+  "Must": "Contains public sector information licensed under the Open Government Licence v3.0.",
+  "Seen": "read on 29 December 2026",
+  "From": {
+   "Name": "Food Standards Agency, How to chill, freeze and defrost food safely",
+   "Address": "https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely",
+   "Licence": "Open Government Licence v3.0"
+  }
+ },
+ {
+  "ID": "germs",
+  "Title": "Germs on spices",
+  "Words": [
+   "The FDA is not recommending that consumers change their consumption or use of spices.",
+   "Moreover, in many cuisines, spices are added during cooking rather than at the table, and this heat treatment can reduce pathogen contamination depending on the length of cooking and temperature."
+  ],
+  "Must": "",
+  "Seen": "read on 29 December 2026",
+  "From": {
+   "Name": "U.S. Food and Drug Administration, Questions & Answers on Improving the Safety of Spices",
+   "Address": "https://www.fda.gov/food/cfsan-risk-safety-assessments/questions-answers-improving-safety-spices",
+   "Licence": "public domain, a work of the United States government"
+  }
+ },
+ {
+  "ID": "lead",
+  "Title": "Lead in ground cinnamon",
+  "Words": [
+   "Through product testing by state programs and confirmed by the FDA, the FDA has determined that the ground cinnamon products listed in the table below contain elevated levels of lead and that exposure to these products may be unsafe.",
+   "The FDA is advising consumers to throw away and not to buy these ground cinnamon products."
+  ],
+  "Must": "",
+  "Seen": "read on 29 December 2026",
+  "From": {
+   "Name": "U.S. Food and Drug Administration, More Ground Cinnamon Products Added to FDA Public Health Alert Due to Presence of Elevated Levels of Lead",
+   "Address": "https://www.fda.gov/food/alerts-advisories-safety-information/more-ground-cinnamon-products-added-fda-public-health-alert-due-presence-elevated-levels-lead",
+   "Licence": "public domain, a work of the United States government"
+  }
+ }
+]

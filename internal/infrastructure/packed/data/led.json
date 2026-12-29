@@ -1,0 +1,1566 @@
+[
+ {
+  "ID": "homemade-herbes-de-provence",
+  "Led": "herbs",
+  "Uses": [
+   "basil",
+   "rosemary",
+   "sage",
+   "thyme",
+   "marjoram",
+   "summer-savory",
+   "bay-leaf",
+   "lavender",
+   "fennel"
+  ],
+  "Note": "",
+  "Facts": [],
+  "Alcohol": false
+ },
+ {
+  "ID": "homemade-fines-herbes",
+  "Led": "herbs",
+  "Uses": [
+   "parsley",
+   "tarragon",
+   "chives",
+   "chervil"
+  ],
+  "Note": "",
+  "Facts": [],
+  "Alcohol": false
+ },
+ {
+  "ID": "italian-seasoning",
+  "Led": "herbs",
+  "Uses": [
+   "basil",
+   "rosemary",
+   "sage",
+   "thyme",
+   "oregano",
+   "marjoram",
+   "garlic"
+  ],
+  "Note": "",
+  "Facts": [
+   [
+    "yield",
+    "¾ cup (180 g)"
+   ]
+  ],
+  "Alcohol": false
+ },
+ {
+  "ID": "jamaican-jerk-spice-i",
+  "Led": "spices",
+  "Uses": [
+   "thyme",
+   "allspice",
+   "nutmeg",
+   "onion",
+   "chilli",
+   "ceylon-cinnamon"
+  ],
+  "Note": "",
+  "Facts": [],
+  "Alcohol": false
+ },
+ {
+  "ID": "jamaican-jerk-spice-ii",
+  "Led": "spices",
+  "Uses": [
+   "thyme",
+   "black-pepper",
+   "allspice",
+   "paprika",
+   "garlic",
+   "onion"
+  ],
+  "Note": "",
+  "Facts": [],
+  "Alcohol": false
+ },
+ {
+  "ID": "homemade-five-spice-powder",
+  "Led": "spices",
+  "Uses": [
+   "clove",
+   "star-anise",
+   "fennel",
+   "anise",
+   "ceylon-cinnamon",
+   "black-pepper"
+  ],
+  "Note": "",
+  "Facts": [],
+  "Alcohol": false
+ },
+ {
+  "ID": "meat-masala",
+  "Led": "spices",
+  "Uses": [
+   "clove",
+   "coriander-seed",
+   "cumin",
+   "turmeric",
+   "chilli",
+   "ceylon-cinnamon",
+   "black-pepper",
+   "cardamom",
+   "white-mustard"
+  ],
+  "Note": "",
+  "Facts": [],
+  "Alcohol": false
+ },
+ {
+  "ID": "berbere",
+  "Led": "spices",
+  "Uses": [
+   "clove",
+   "black-pepper",
+   "allspice",
+   "coriander-seed",
+   "fenugreek",
+   "nutmeg",
+   "ginger",
+   "chilli",
+   "ceylon-cinnamon",
+   "cardamom"
+  ],
+  "Note": "",
+  "Facts": [],
+  "Alcohol": false
+ },
+ {
+  "ID": "homemade-baharat",
+  "Led": "spices",
+  "Uses": [
+   "clove",
+   "black-pepper",
+   "allspice",
+   "cumin",
+   "nutmeg",
+   "ceylon-cinnamon",
+   "cardamom"
+  ],
+  "Note": "",
+  "Facts": [],
+  "Alcohol": false
+ },
+ {
+  "ID": "homemade-garam-masala",
+  "Led": "spices",
+  "Uses": [
+   "clove",
+   "cardamom",
+   "black-cardamom",
+   "coriander-seed",
+   "cumin",
+   "fennel",
+   "mace",
+   "ginger",
+   "ceylon-cinnamon",
+   "black-pepper",
+   "bay-leaf"
+  ],
+  "Note": "",
+  "Facts": [
+   [
+    "yield",
+    "460 grams (~1 pound)"
+   ]
+  ],
+  "Alcohol": false
+ },
+ {
+  "ID": "chili-powder-i",
+  "Led": "spices",
+  "Uses": [
+   "oregano",
+   "cumin",
+   "garlic",
+   "chilli"
+  ],
+  "Note": "",
+  "Facts": [
+   [
+    "yield",
+    "½ cup (110 g)"
+   ]
+  ],
+  "Alcohol": false
+ },
+ {
+  "ID": "chili-powder-ii",
+  "Led": "spices",
+  "Uses": [
+   "oregano",
+   "clove",
+   "allspice",
+   "paprika",
+   "coriander-seed",
+   "cumin",
+   "chilli"
+  ],
+  "Note": "",
+  "Facts": [],
+  "Alcohol": false
+ },
+ {
+  "ID": "montreal-steak-seasoning",
+  "Led": "spices",
+  "Uses": [
+   "black-pepper",
+   "paprika",
+   "coriander-seed",
+   "garlic",
+   "chilli",
+   "dill-leaf"
+  ],
+  "Note": "",
+  "Facts": [],
+  "Alcohol": false
+ },
+ {
+  "ID": "mexican-seasoning",
+  "Led": "spices",
+  "Uses": [
+   "basil",
+   "oregano",
+   "mexican-oregano",
+   "black-pepper",
+   "cumin",
+   "garlic",
+   "onion",
+   "chilli",
+   "ceylon-cinnamon"
+  ],
+  "Note": "",
+  "Facts": [],
+  "Alcohol": false
+ },
+ {
+  "ID": "tamil-spice-mix-milagai-podi",
+  "Led": "spices",
+  "Uses": [
+   "turmeric",
+   "garlic",
+   "chilli"
+  ],
+  "Note": "'Spoons' without a size; mixed with garlic and ghee to eat at once.",
+  "Facts": [],
+  "Alcohol": false
+ },
+ {
+  "ID": "spice-rub-for-chicken",
+  "Led": "spices",
+  "Uses": [
+   "thyme",
+   "black-pepper",
+   "paprika",
+   "celery-seed",
+   "garlic",
+   "chilli"
+  ],
+  "Note": "",
+  "Facts": [],
+  "Alcohol": false
+ },
+ {
+  "ID": "garlic-salt",
+  "Led": "spices",
+  "Uses": [
+   "garlic"
+  ],
+  "Note": "Parts by volume.",
+  "Facts": [],
+  "Alcohol": false
+ },
+ {
+  "ID": "seasoned-pepper",
+  "Led": "spices",
+  "Uses": [
+   "coriander-seed",
+   "garlic",
+   "onion",
+   "black-pepper"
+  ],
+  "Note": "",
+  "Facts": [],
+  "Alcohol": false
+ },
+ {
+  "ID": "seasoned-salt-i",
+  "Led": "spices",
+  "Uses": [
+   "parsley",
+   "rosemary",
+   "paprika",
+   "celery-seed",
+   "garlic"
+  ],
+  "Note": "",
+  "Facts": [
+   [
+    "yield",
+    "2½ cups (520 g)"
+   ]
+  ],
+  "Alcohol": false
+ },
+ {
+  "ID": "seasoned-salt-ii",
+  "Led": "spices",
+  "Uses": [
+   "parsley",
+   "rosemary",
+   "thyme",
+   "oregano",
+   "marjoram",
+   "black-pepper",
+   "paprika",
+   "cumin",
+   "caraway",
+   "celery-seed",
+   "turmeric",
+   "garlic",
+   "onion",
+   "chilli",
+   "dill-leaf"
+  ],
+  "Note": "Two lists of choices; no shares can be worked out.",
+  "Facts": [
+   [
+    "yield",
+    "¾ cup (150 g)"
+   ],
+   [
+    "time",
+    "2 minutes"
+   ]
+  ],
+  "Alcohol": false
+ },
+ {
+  "ID": "seafood-seasoning",
+  "Led": "spices",
+  "Uses": [
+   "rosemary",
+   "thyme",
+   "oregano",
+   "paprika",
+   "celery-seed",
+   "ceylon-cinnamon",
+   "bay-leaf"
+  ],
+  "Note": "",
+  "Facts": [],
+  "Alcohol": false
+ },
+ {
+  "ID": "salmon-seasoning",
+  "Led": "spices",
+  "Uses": [
+   "paprika",
+   "garlic",
+   "chilli",
+   "black-pepper"
+  ],
+  "Note": "",
+  "Facts": [],
+  "Alcohol": false
+ },
+ {
+  "ID": "spiced-flour",
+  "Led": "spices",
+  "Uses": [
+   "paprika",
+   "garlic",
+   "chilli"
+  ],
+  "Note": "",
+  "Facts": [
+   [
+    "yield",
+    "¾ cup (100 g)"
+   ]
+  ],
+  "Alcohol": false
+ },
+ {
+  "ID": "dry-rub",
+  "Led": "spices",
+  "Uses": [
+   "black-pepper",
+   "paprika",
+   "cumin",
+   "chilli"
+  ],
+  "Note": "",
+  "Facts": [
+   [
+    "time",
+    "5 minutes"
+   ],
+   [
+    "yield",
+    "¾ cup (150 g)"
+   ]
+  ],
+  "Alcohol": false
+ },
+ {
+  "ID": "basic-mulling-spice",
+  "Led": "spices",
+  "Uses": [
+   "clove",
+   "allspice",
+   "nutmeg",
+   "ceylon-cinnamon"
+  ],
+  "Note": "",
+  "Facts": [
+   [
+    "yield",
+    "1½ cups (160 g)"
+   ]
+  ],
+  "Alcohol": false
+ },
+ {
+  "ID": "mulling-spice-with-anise",
+  "Led": "spices",
+  "Uses": [
+   "clove",
+   "allspice",
+   "star-anise",
+   "anise",
+   "ceylon-cinnamon"
+  ],
+  "Note": "",
+  "Facts": [
+   [
+    "yield",
+    "6 cups (900 g)"
+   ]
+  ],
+  "Alcohol": false
+ },
+ {
+  "ID": "brown-sugar-mulling-spice-mix",
+  "Led": "spices",
+  "Uses": [
+   "clove",
+   "allspice",
+   "nutmeg",
+   "ceylon-cinnamon"
+  ],
+  "Note": "",
+  "Facts": [
+   [
+    "yield",
+    "1¼ cups (210 g)"
+   ]
+  ],
+  "Alcohol": false
+ },
+ {
+  "ID": "sweetened-mulling-spice-mix",
+  "Led": "spices",
+  "Uses": [
+   "clove",
+   "allspice",
+   "nutmeg",
+   "mace",
+   "ceylon-cinnamon"
+  ],
+  "Note": "",
+  "Facts": [
+   [
+    "yield",
+    "2¼ cups (475 g)"
+   ]
+  ],
+  "Alcohol": false
+ },
+ {
+  "ID": "pesto-i",
+  "Led": "herbs",
+  "Uses": [
+   "basil",
+   "garlic"
+  ],
+  "Note": "",
+  "Facts": [
+   [
+    "time",
+    "45 minutes"
+   ]
+  ],
+  "Alcohol": false
+ },
+ {
+  "ID": "chimichurri",
+  "Led": "herbs",
+  "Uses": [
+   "parsley",
+   "thyme",
+   "oregano",
+   "bay-leaf",
+   "black-pepper",
+   "paprika",
+   "garlic",
+   "onion",
+   "chilli"
+  ],
+  "Note": "",
+  "Facts": [
+   [
+    "servings",
+    "2"
+   ],
+   [
+    "time",
+    "Cooking: 1 hour 15 minutes Resting: Overnight to 3 days"
+   ]
+  ],
+  "Alcohol": false
+ },
+ {
+  "ID": "coriander-chutney",
+  "Led": "herbs",
+  "Uses": [
+   "coriander-leaf",
+   "cumin",
+   "onion",
+   "chilli"
+  ],
+  "Note": "",
+  "Facts": [],
+  "Alcohol": false
+ },
+ {
+  "ID": "zhug-i",
+  "Led": "herbs",
+  "Uses": [
+   "black-pepper",
+   "cumin",
+   "caraway",
+   "garlic",
+   "coriander-leaf",
+   "chilli",
+   "cardamom"
+  ],
+  "Note": "",
+  "Facts": [
+   [
+    "time",
+    "15 minutes"
+   ]
+  ],
+  "Alcohol": false
+ },
+ {
+  "ID": "anchovy-herb-salsa-verde",
+  "Led": "herbs",
+  "Uses": [
+   "parsley",
+   "rosemary",
+   "thyme",
+   "black-pepper",
+   "spearmint"
+  ],
+  "Note": "",
+  "Facts": [],
+  "Alcohol": false
+ },
+ {
+  "ID": "reca-to-puerto-rican-culantro-sauce",
+  "Led": "herbs",
+  "Uses": [
+   "culantro",
+   "garlic",
+   "onion",
+   "coriander-leaf"
+  ],
+  "Note": "",
+  "Facts": [],
+  "Alcohol": false
+ },
+ {
+  "ID": "puerto-rican-sofrito",
+  "Led": "herbs",
+  "Uses": [
+   "culantro",
+   "garlic",
+   "onion",
+   "coriander-leaf"
+  ],
+  "Note": "",
+  "Facts": [
+   [
+    "yield",
+    "1 quart"
+   ]
+  ],
+  "Alcohol": false
+ },
+ {
+  "ID": "churri-indian-yogurt-herb-sauce",
+  "Led": "herbs",
+  "Uses": [
+   "cumin",
+   "ginger",
+   "onion",
+   "coriander-leaf",
+   "chilli",
+   "spearmint"
+  ],
+  "Note": "",
+  "Facts": [
+   [
+    "servings",
+    "4"
+   ]
+  ],
+  "Alcohol": false
+ },
+ {
+  "ID": "tzatziki",
+  "Led": "herbs",
+  "Uses": [
+   "tarragon",
+   "garlic",
+   "dill-leaf"
+  ],
+  "Note": "",
+  "Facts": [],
+  "Alcohol": false
+ },
+ {
+  "ID": "raita",
+  "Led": "herbs",
+  "Uses": [
+   "cumin",
+   "onion",
+   "coriander-leaf",
+   "chilli",
+   "spearmint"
+  ],
+  "Note": "",
+  "Facts": [
+   [
+    "yield",
+    "⅔ cup (160 g)"
+   ],
+   [
+    "servings",
+    "5"
+   ]
+  ],
+  "Alcohol": false
+ },
+ {
+  "ID": "sour-cream-dip",
+  "Led": "herbs",
+  "Uses": [
+   "parsley",
+   "chives",
+   "onion",
+   "dill-leaf"
+  ],
+  "Note": "",
+  "Facts": [
+   [
+    "yield",
+    "2½ cups (600 g)"
+   ],
+   [
+    "servings",
+    "16"
+   ]
+  ],
+  "Alcohol": false
+ },
+ {
+  "ID": "yogurt-dip",
+  "Led": "herbs",
+  "Uses": [
+   "spearmint"
+  ],
+  "Note": "",
+  "Facts": [
+   [
+    "yield",
+    "2½ cups (640 g)"
+   ],
+   [
+    "servings",
+    "8"
+   ]
+  ],
+  "Alcohol": false
+ },
+ {
+  "ID": "arjoli-maltese-herbed-bread-dip",
+  "Led": "herbs",
+  "Uses": [
+   "basil",
+   "parsley",
+   "caper",
+   "garlic",
+   "spearmint"
+  ],
+  "Note": "The herbs have no amounts.",
+  "Facts": [
+   [
+    "time",
+    "1 day"
+   ]
+  ],
+  "Alcohol": false
+ },
+ {
+  "ID": "potatoes-with-green-sauce",
+  "Led": "herbs",
+  "Uses": [
+   "parsley",
+   "chives",
+   "lemon-balm",
+   "sorrel",
+   "onion",
+   "dill-leaf"
+  ],
+  "Note": "The page's fourth step says 'about 1–1½' without a unit.",
+  "Facts": [
+   [
+    "servings",
+    "4"
+   ]
+  ],
+  "Alcohol": false
+ },
+ {
+  "ID": "yellow-curry-paste",
+  "Led": "spices",
+  "Uses": [
+   "lemongrass",
+   "chilli",
+   "coriander-seed",
+   "cumin",
+   "ginger",
+   "turmeric",
+   "garlic",
+   "shallot"
+  ],
+  "Note": "",
+  "Facts": [
+   [
+    "yield",
+    "5–6 tablespoons"
+   ]
+  ],
+  "Alcohol": false
+ },
+ {
+  "ID": "adobo-sauce",
+  "Led": "spices",
+  "Uses": [
+   "oregano",
+   "cumin",
+   "garlic",
+   "onion"
+  ],
+  "Note": "",
+  "Facts": [],
+  "Alcohol": false
+ },
+ {
+  "ID": "tandoori-masala",
+  "Led": "spices",
+  "Uses": [
+   "paprika",
+   "cumin",
+   "fenugreek",
+   "ginger",
+   "turmeric",
+   "garlic",
+   "onion",
+   "coriander-leaf",
+   "chilli"
+  ],
+  "Note": "",
+  "Facts": [
+   [
+    "servings",
+    ""
+   ]
+  ],
+  "Alcohol": false
+ },
+ {
+  "ID": "filfel-chuma-libyan-spicy-tomato-sauce",
+  "Led": "spices",
+  "Uses": [
+   "parsley",
+   "paprika",
+   "cumin",
+   "garlic",
+   "coriander-leaf",
+   "coriander-seed",
+   "chilli"
+  ],
+  "Note": "",
+  "Facts": [],
+  "Alcohol": false
+ },
+ {
+  "ID": "salsa-fresca",
+  "Led": "spices",
+  "Uses": [
+   "garlic",
+   "onion",
+   "coriander-leaf",
+   "chilli"
+  ],
+  "Note": "",
+  "Facts": [],
+  "Alcohol": false
+ },
+ {
+  "ID": "coconut-chutney-south-indian",
+  "Led": "spices",
+  "Uses": [
+   "asafoetida",
+   "tamarind",
+   "ginger",
+   "coriander-leaf",
+   "chilli",
+   "white-mustard"
+  ],
+  "Note": "",
+  "Facts": [],
+  "Alcohol": false
+ },
+ {
+  "ID": "coconut-chutney-north-indian",
+  "Led": "spices",
+  "Uses": [
+   "garlic",
+   "coriander-leaf",
+   "chilli"
+  ],
+  "Note": "",
+  "Facts": [],
+  "Alcohol": false
+ },
+ {
+  "ID": "mango-and-coconut-chutney-am-ki-chatni",
+  "Led": "spices",
+  "Uses": [
+   "ginger",
+   "coriander-leaf",
+   "chilli",
+   "spearmint"
+  ],
+  "Note": "",
+  "Facts": [],
+  "Alcohol": false
+ },
+ {
+  "ID": "garlic-and-mustard-vinaigrette",
+  "Led": "spices",
+  "Uses": [
+   "garlic"
+  ],
+  "Note": "",
+  "Facts": [],
+  "Alcohol": false
+ },
+ {
+  "ID": "creamy-aioli-salsa",
+  "Led": "spices",
+  "Uses": [
+   "garlic",
+   "coriander-leaf",
+   "chilli"
+  ],
+  "Note": "",
+  "Facts": [],
+  "Alcohol": false
+ },
+ {
+  "ID": "beurre-la-bourguignonne-garlic-scallion-butter",
+  "Led": "herbs",
+  "Uses": [
+   "parsley",
+   "garlic",
+   "shallot"
+  ],
+  "Note": "",
+  "Facts": [],
+  "Alcohol": false
+ },
+ {
+  "ID": "mint-tea",
+  "Led": "herbs",
+  "Uses": [
+   "spearmint"
+  ],
+  "Note": "No amounts.",
+  "Facts": [
+   [
+    "servings",
+    ""
+   ]
+  ],
+  "Alcohol": false
+ },
+ {
+  "ID": "algerian-mint-tea",
+  "Led": "herbs",
+  "Uses": [
+   "spearmint"
+  ],
+  "Note": "",
+  "Facts": [
+   [
+    "servings",
+    "4"
+   ],
+   [
+    "time",
+    "30 minutes"
+   ]
+  ],
+  "Alcohol": false
+ },
+ {
+  "ID": "sparkling-lemonade-with-fresh-herbs",
+  "Led": "herbs",
+  "Uses": [
+   "lemon-balm",
+   "spearmint"
+  ],
+  "Note": "",
+  "Facts": [
+   [
+    "time",
+    "10 minutes"
+   ]
+  ],
+  "Alcohol": false
+ },
+ {
+  "ID": "masala-chai-i",
+  "Led": "spices",
+  "Uses": [
+   "clove",
+   "cardamom",
+   "nutmeg",
+   "ginger",
+   "ceylon-cinnamon",
+   "black-pepper"
+  ],
+  "Note": "",
+  "Facts": [],
+  "Alcohol": false
+ },
+ {
+  "ID": "ginger-tea",
+  "Led": "spices",
+  "Uses": [
+   "ginger"
+  ],
+  "Note": "No amounts.",
+  "Facts": [],
+  "Alcohol": false
+ },
+ {
+  "ID": "jal-jeera-cumin-mango-lemonade",
+  "Led": "spices",
+  "Uses": [
+   "cumin",
+   "spearmint"
+  ],
+  "Note": "",
+  "Facts": [
+   [
+    "servings",
+    "1"
+   ]
+  ],
+  "Alcohol": false
+ },
+ {
+  "ID": "mild-salty-lassi",
+  "Led": "spices",
+  "Uses": [
+   "cumin",
+   "chilli",
+   "spearmint"
+  ],
+  "Note": "",
+  "Facts": [
+   [
+    "servings",
+    "4"
+   ]
+  ],
+  "Alcohol": false
+ },
+ {
+  "ID": "borhani-spiced-yogurt-drink",
+  "Led": "spices",
+  "Uses": [
+   "black-pepper",
+   "cumin",
+   "white-mustard",
+   "chilli",
+   "spearmint"
+  ],
+  "Note": "",
+  "Facts": [
+   [
+    "servings",
+    "6"
+   ]
+  ],
+  "Alcohol": false
+ },
+ {
+  "ID": "green-mango-and-cumin-drink-aam-panna",
+  "Led": "spices",
+  "Uses": [
+   "cumin",
+   "chilli",
+   "spearmint"
+  ],
+  "Note": "",
+  "Facts": [],
+  "Alcohol": false
+ },
+ {
+  "ID": "tabbouleh-i",
+  "Led": "herbs",
+  "Uses": [
+   "parsley",
+   "black-pepper",
+   "nutmeg"
+  ],
+  "Note": "",
+  "Facts": [
+   [
+    "servings",
+    "8"
+   ]
+  ],
+  "Alcohol": false
+ },
+ {
+  "ID": "tabbouleh-ii",
+  "Led": "herbs",
+  "Uses": [
+   "parsley",
+   "onion",
+   "spearmint"
+  ],
+  "Note": "",
+  "Facts": [],
+  "Alcohol": false
+ },
+ {
+  "ID": "tabbouleh-iii",
+  "Led": "herbs",
+  "Uses": [
+   "parsley",
+   "onion",
+   "spearmint"
+  ],
+  "Note": "",
+  "Facts": [],
+  "Alcohol": false
+ },
+ {
+  "ID": "tabbouleh-iv",
+  "Led": "herbs",
+  "Uses": [
+   "parsley",
+   "black-pepper",
+   "onion",
+   "spearmint"
+  ],
+  "Note": "",
+  "Facts": [],
+  "Alcohol": false
+ },
+ {
+  "ID": "kanachi-armenian-herb-salad",
+  "Led": "herbs",
+  "Uses": [
+   "basil",
+   "lemon-basil",
+   "tarragon",
+   "onion",
+   "spearmint"
+  ],
+  "Note": "No amounts: a list of herbs.",
+  "Facts": [
+   [
+    "servings",
+    "varies"
+   ],
+   [
+    "time",
+    "15 minutes"
+   ]
+  ],
+  "Alcohol": false
+ },
+ {
+  "ID": "fattoush",
+  "Led": "herbs",
+  "Uses": [
+   "parsley",
+   "black-pepper",
+   "sumac",
+   "garlic",
+   "onion",
+   "spearmint"
+  ],
+  "Note": "",
+  "Facts": [],
+  "Alcohol": false
+ },
+ {
+  "ID": "dill-cucumber-salad",
+  "Led": "herbs",
+  "Uses": [
+   "garlic",
+   "onion",
+   "dill-leaf"
+  ],
+  "Note": "",
+  "Facts": [],
+  "Alcohol": false
+ },
+ {
+  "ID": "snezhanka-bulgarian-cucumber-and-yogurt-salad",
+  "Led": "herbs",
+  "Uses": [
+   "clove",
+   "garlic",
+   "dill-leaf"
+  ],
+  "Note": "",
+  "Facts": [],
+  "Alcohol": false
+ },
+ {
+  "ID": "tarator-bulgarian-cucumber-soup",
+  "Led": "herbs",
+  "Uses": [
+   "dill-leaf"
+  ],
+  "Note": "",
+  "Facts": [],
+  "Alcohol": false
+ },
+ {
+  "ID": "egyptian-tomato-salad",
+  "Led": "herbs",
+  "Uses": [
+   "parsley",
+   "onion",
+   "spearmint"
+  ],
+  "Note": "",
+  "Facts": [],
+  "Alcohol": false
+ },
+ {
+  "ID": "caprese-salad",
+  "Led": "herbs",
+  "Uses": [
+   "basil",
+   "oregano"
+  ],
+  "Note": "Few amounts.",
+  "Facts": [
+   [
+    "servings",
+    "1–2"
+   ]
+  ],
+  "Alcohol": false
+ },
+ {
+  "ID": "salad-shirazi",
+  "Led": "herbs",
+  "Uses": [
+   "onion",
+   "spearmint"
+  ],
+  "Note": "No amounts.",
+  "Facts": [],
+  "Alcohol": false
+ },
+ {
+  "ID": "tuna-and-herb-salad",
+  "Led": "herbs",
+  "Uses": [
+   "basil",
+   "parsley",
+   "rosemary",
+   "oregano",
+   "marjoram",
+   "black-pepper"
+  ],
+  "Note": "",
+  "Facts": [],
+  "Alcohol": false
+ },
+ {
+  "ID": "fresh-herb-and-cheese-ravioli-filling",
+  "Led": "herbs",
+  "Uses": [
+   "basil",
+   "parsley",
+   "thyme",
+   "chives"
+  ],
+  "Note": "Raw eggs until it is cooked.",
+  "Facts": [],
+  "Alcohol": false
+ },
+ {
+  "ID": "leek-parsley-and-cheddar-mash",
+  "Led": "herbs",
+  "Uses": [
+   "parsley"
+  ],
+  "Note": "",
+  "Facts": [],
+  "Alcohol": false,
+  "Apart": "The oil fries the leeks; the parsley goes into the mash."
+ },
+ {
+  "ID": "rosemary-garlic-baked-potatoes",
+  "Led": "herbs",
+  "Uses": [
+   "rosemary",
+   "garlic"
+  ],
+  "Note": "",
+  "Facts": [],
+  "Alcohol": false
+ },
+ {
+  "ID": "kuku-sabzi-with-potato-slices",
+  "Led": "herbs",
+  "Uses": [
+   "paprika",
+   "nutmeg",
+   "onion",
+   "coriander-leaf",
+   "dill-leaf"
+  ],
+  "Note": "",
+  "Facts": [
+   [
+    "time",
+    "60 minutes"
+   ]
+  ],
+  "Alcohol": false,
+  "Apart": "The herbs are fried and set in egg; the oil is what they are fried in."
+ },
+ {
+  "ID": "summer-rolls",
+  "Led": "herbs",
+  "Uses": [
+   "basil",
+   "spearmint"
+  ],
+  "Note": "",
+  "Facts": [],
+  "Alcohol": false
+ },
+ {
+  "ID": "stuffed-grape-leaves",
+  "Led": "herbs",
+  "Uses": [
+   "parsley",
+   "black-pepper",
+   "turmeric",
+   "onion",
+   "spearmint",
+   "dill-leaf"
+  ],
+  "Note": "",
+  "Facts": [],
+  "Alcohol": false,
+  "Apart": "The herbs go into the rice; a little oil goes into the water that all is cooked in."
+ },
+ {
+  "ID": "adobo-chicken-philippine",
+  "Led": "spices",
+  "Uses": [
+   "garlic",
+   "black-pepper",
+   "bay-leaf"
+  ],
+  "Note": "",
+  "Facts": [],
+  "Alcohol": false,
+  "Apart": "The garlic is boiled with vinegar and soy sauce; the oil fries the chicken by itself."
+ },
+ {
+  "ID": "crispy-roast-potatoes",
+  "Led": "spices",
+  "Uses": [
+   "black-pepper",
+   "garlic"
+  ],
+  "Note": "",
+  "Facts": [],
+  "Alcohol": false
+ },
+ {
+  "ID": "salza-criolla-south-american-onion-relish",
+  "Led": "spices",
+  "Uses": [
+   "onion",
+   "coriander-leaf"
+  ],
+  "Note": "",
+  "Facts": [],
+  "Alcohol": false
+ },
+ {
+  "ID": "rosemary-bread",
+  "Led": "herbs",
+  "Uses": [
+   "rosemary"
+  ],
+  "Note": "",
+  "Facts": [],
+  "Alcohol": false,
+  "Apart": "The rosemary goes into the dough and onto the loaves; the oil greases a bowl; the loaves are baked."
+ },
+ {
+  "ID": "herb-biscuits",
+  "Led": "herbs",
+  "Uses": [],
+  "Note": "",
+  "Facts": [],
+  "Alcohol": false
+ },
+ {
+  "ID": "slow-cooker-soda-bread-with-spring-herbs",
+  "Led": "herbs",
+  "Uses": [],
+  "Note": "",
+  "Facts": [],
+  "Alcohol": false
+ },
+ {
+  "ID": "gingerbread",
+  "Led": "spices",
+  "Uses": [
+   "ginger"
+  ],
+  "Note": "",
+  "Facts": [],
+  "Alcohol": false
+ },
+ {
+  "ID": "herb-bubble-bread",
+  "Led": "spices",
+  "Uses": [
+   "paprika",
+   "garlic",
+   "onion"
+  ],
+  "Note": "",
+  "Facts": [
+   [
+    "yield",
+    "12–16 rolls/buns OR 6–8 mini loaves OR 1 regular-sized loaf"
+   ],
+   [
+    "time",
+    "Prep: 8 to 10 minutes. Cooking: 15 minutes+ depending on size"
+   ]
+  ],
+  "Alcohol": false
+ },
+ {
+  "ID": "acton-mint-sauce",
+  "Led": "herbs",
+  "Uses": [
+   "spearmint"
+  ],
+  "Note": "",
+  "Facts": [],
+  "Alcohol": false
+ },
+ {
+  "ID": "acton-tarragon-vinegar",
+  "Led": "herbs",
+  "Uses": [
+   "tarragon"
+  ],
+  "Note": "Vinegar of any strength is assumed by the book; no authority's rule for home vinegar was found.",
+  "Facts": [],
+  "Alcohol": false
+ },
+ {
+  "ID": "acton-mint-vinegar",
+  "Led": "herbs",
+  "Uses": [
+   "spearmint"
+  ],
+  "Note": "",
+  "Facts": [],
+  "Alcohol": false
+ },
+ {
+  "ID": "acton-horseradish-vinegar",
+  "Led": "spices",
+  "Uses": [
+   "horseradish"
+  ],
+  "Note": "",
+  "Facts": [],
+  "Alcohol": false
+ },
+ {
+  "ID": "acton-arnott-curry-powder",
+  "Led": "spices",
+  "Uses": [
+   "coriander-seed",
+   "turmeric",
+   "chilli"
+  ],
+  "Note": "",
+  "Facts": [],
+  "Alcohol": false
+ },
+ {
+  "ID": "acton-bengal-1",
+  "Led": "spices",
+  "Uses": [
+   "black-pepper",
+   "coriander-seed",
+   "turmeric",
+   "chilli"
+  ],
+  "Note": "",
+  "Facts": [],
+  "Alcohol": false
+ },
+ {
+  "ID": "acton-bengal-2",
+  "Led": "spices",
+  "Uses": [
+   "cassia",
+   "black-pepper",
+   "ginger",
+   "turmeric",
+   "chilli"
+  ],
+  "Note": "",
+  "Facts": [],
+  "Alcohol": false
+ },
+ {
+  "ID": "beeton-herb-powder",
+  "Led": "herbs",
+  "Uses": [
+   "basil",
+   "parsley",
+   "thyme",
+   "marjoram",
+   "winter-savory"
+  ],
+  "Note": "",
+  "Facts": [],
+  "Alcohol": false
+ },
+ {
+  "ID": "beeton-curry-powder",
+  "Led": "spices",
+  "Uses": [
+   "allspice",
+   "ginger",
+   "turmeric",
+   "chilli",
+   "ceylon-cinnamon"
+  ],
+  "Note": "The book prints cinnamon-seed; whether it means cumin seed is not known.",
+  "Facts": [],
+  "Alcohol": false
+ },
+ {
+  "ID": "beeton-mint-sauce",
+  "Led": "herbs",
+  "Uses": [
+   "spearmint"
+  ],
+  "Note": "",
+  "Facts": [],
+  "Alcohol": false
+ },
+ {
+  "ID": "beeton-sage-onion-stuffing",
+  "Led": "herbs",
+  "Uses": [
+   "sage",
+   "onion"
+  ],
+  "Note": "",
+  "Facts": [],
+  "Alcohol": false
+ },
+ {
+  "ID": "santiagoe-55",
+  "Led": "spices",
+  "Uses": [
+   "saffron",
+   "coriander-seed",
+   "cumin",
+   "chilli",
+   "bay-leaf",
+   "white-mustard"
+  ],
+  "Note": "The book writes saffron. Ounces of it beside a pound of coriander suggest turmeric, which was often called Indian saffron; that is our reading, not the book's.",
+  "Facts": [],
+  "Alcohol": false
+ },
+ {
+  "ID": "santiagoe-56",
+  "Led": "spices",
+  "Uses": [
+   "saffron",
+   "coriander-seed",
+   "cumin",
+   "ginger",
+   "chilli",
+   "bay-leaf"
+  ],
+  "Note": "The book writes saffron. Ounces of it beside a pound of coriander suggest turmeric, which was often called Indian saffron; that is our reading, not the book's.",
+  "Facts": [],
+  "Alcohol": false
+ },
+ {
+  "ID": "usda-herb-butter",
+  "Led": "herbs",
+  "Uses": [],
+  "Note": "",
+  "Facts": [],
+  "Alcohol": false
+ }
+]

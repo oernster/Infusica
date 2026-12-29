@@ -1,0 +1,1173 @@
+[
+ {
+  "Recipe": "homemade-herbes-de-provence",
+  "Whole": false,
+  "Without": [
+   "1 tbsp summer savory",
+   "1 bay leaf, crushed",
+   "2–3 lavender flowers, crushed",
+   "1 tsp sage (optional)"
+  ],
+  "Rows": [
+   {
+    "Line": "1 tbsp basil",
+    "Grams": 2.1,
+    "Share": 0
+   },
+   {
+    "Line": "1 tbsp marjoram",
+    "Grams": 1.8,
+    "Share": 0
+   },
+   {
+    "Line": "½ tbsp rosemary",
+    "Grams": 1.8,
+    "Share": 0
+   },
+   {
+    "Line": "1 tbsp thyme",
+    "Grams": 3.0,
+    "Share": 0
+   },
+   {
+    "Line": "1 tsp fennel seeds (optional)",
+    "Grams": 2.0,
+    "Share": 0
+   }
+  ]
+ },
+ {
+  "Recipe": "italian-seasoning",
+  "Whole": false,
+  "Without": [
+   "2 tablespoons Crushed red pepper flakes"
+  ],
+  "Rows": [
+   {
+    "Line": "1 bunch (20 g) Basil",
+    "Grams": 20.0,
+    "Share": 0
+   },
+   {
+    "Line": "2 tablespoons Garlic Powder",
+    "Grams": 18.6,
+    "Share": 0
+   },
+   {
+    "Line": "1 bunch (20 g) Marjoram",
+    "Grams": 20.0,
+    "Share": 0
+   },
+   {
+    "Line": "1 bunch (20 g) Oregano",
+    "Grams": 20.0,
+    "Share": 0
+   },
+   {
+    "Line": "1 bunch (20 g) Rosemary",
+    "Grams": 20.0,
+    "Share": 0
+   },
+   {
+    "Line": "1 bunch (20 g) Sage",
+    "Grams": 20.0,
+    "Share": 0
+   },
+   {
+    "Line": "1 bunch (20 g) Savory",
+    "Grams": 20.0,
+    "Share": 0
+   },
+   {
+    "Line": "1 bunch (20 g) Thyme",
+    "Grams": 20.0,
+    "Share": 0
+   }
+  ]
+ },
+ {
+  "Recipe": "jamaican-jerk-spice-i",
+  "Whole": false,
+  "Without": [
+   "1 tablespoon sugar",
+   "1 tablespoon dried minced onion",
+   "1 tablespoon salt"
+  ],
+  "Rows": [
+   {
+    "Line": "2 tablespoons cayenne pepper",
+    "Grams": 10.8,
+    "Share": 0
+   },
+   {
+    "Line": "1 teaspoon cinnamon, ground",
+    "Grams": 2.6,
+    "Share": 0
+   },
+   {
+    "Line": "1 teaspoon nutmeg, ground",
+    "Grams": 2.2,
+    "Share": 0
+   },
+   {
+    "Line": "1 teaspoon allspice, ground",
+    "Grams": 1.9,
+    "Share": 0
+   },
+   {
+    "Line": "1 teaspoon dried onion powder",
+    "Grams": 2.4,
+    "Share": 0
+   },
+   {
+    "Line": "2 teaspoons dried thyme",
+    "Grams": 2.0,
+    "Share": 0
+   }
+  ]
+ },
+ {
+  "Recipe": "jamaican-jerk-spice-ii",
+  "Whole": false,
+  "Without": [
+   "1 teaspoon salt"
+  ],
+  "Rows": [
+   {
+    "Line": "4 tablespoon ground allspice",
+    "Grams": 22.8,
+    "Share": 0
+   },
+   {
+    "Line": "1 tablespoon ground dried thyme",
+    "Grams": 4.2,
+    "Share": 0
+   },
+   {
+    "Line": "1 tablespoon paprika",
+    "Grams": 6.9,
+    "Share": 0
+   },
+   {
+    "Line": "1 teaspoon ground red pepper",
+    "Grams": 1.8,
+    "Share": 0
+   },
+   {
+    "Line": "1 teaspoon garlic powder",
+    "Grams": 3.1,
+    "Share": 0
+   },
+   {
+    "Line": "1 teaspoon onion powder",
+    "Grams": 2.4,
+    "Share": 0
+   },
+   {
+    "Line": "½ teaspoon black pepper",
+    "Grams": 1.1,
+    "Share": 0
+   }
+  ]
+ },
+ {
+  "Recipe": "homemade-five-spice-powder",
+  "Whole": false,
+  "Without": [
+   "2 teaspoons Szechuan peppercorns",
+   "8 star anise pods"
+  ],
+  "Rows": [
+   {
+    "Line": "½ tsp ground cloves",
+    "Grams": 1.1,
+    "Share": 0
+   },
+   {
+    "Line": "1 tablespoon ground cinnamon",
+    "Grams": 7.8,
+    "Share": 0
+   },
+   {
+    "Line": "1 tablespoon ground fennel seeds",
+    "Grams": 6.0,
+    "Share": 0
+   }
+  ]
+ },
+ {
+  "Recipe": "meat-masala",
+  "Whole": false,
+  "Without": [
+   "1 tsp mustard seed",
+   "12 cloves",
+   "2 short pieces of cinnamon"
+  ],
+  "Rows": [
+   {
+    "Line": "50 g whole dried chillies",
+    "Grams": 50.0,
+    "Share": 0
+   },
+   {
+    "Line": "100 g coriander seed",
+    "Grams": 100.0,
+    "Share": 0
+   },
+   {
+    "Line": "2 tbsp black peppercorn",
+    "Grams": 17.4,
+    "Share": 0
+   },
+   {
+    "Line": "1 tsp cumin seed",
+    "Grams": 2.1,
+    "Share": 0
+   },
+   {
+    "Line": "1 tsp turmeric powder",
+    "Grams": 3.0,
+    "Share": 0
+   },
+   {
+    "Line": "¼ tsp cardamom seed",
+    "Grams": 0.5,
+    "Share": 0
+   }
+  ]
+ },
+ {
+  "Recipe": "berbere",
+  "Whole": false,
+  "Without": [
+   "½ tsp ground fenugreek seed",
+   "2 Tbs salt",
+   "2 cups chile flakes"
+  ],
+  "Rows": [
+   {
+    "Line": "¼ tsp ground allspice",
+    "Grams": 0.5,
+    "Share": 0
+   },
+   {
+    "Line": "¼ tsp ground cinnamon",
+    "Grams": 0.7,
+    "Share": 0
+   },
+   {
+    "Line": "¼ tsp ground cloves",
+    "Grams": 0.5,
+    "Share": 0
+   },
+   {
+    "Line": "½ tsp ground cardamom seed",
+    "Grams": 1.0,
+    "Share": 0
+   },
+   {
+    "Line": "½ tsp ground coriander seed",
+    "Grams": 0.9,
+    "Share": 0
+   },
+   {
+    "Line": "½ tsp ground nutmeg",
+    "Grams": 1.1,
+    "Share": 0
+   },
+   {
+    "Line": "1 tsp ground ginger",
+    "Grams": 1.8,
+    "Share": 0
+   },
+   {
+    "Line": "1 tsp ground black pepper",
+    "Grams": 2.3,
+    "Share": 0
+   }
+  ]
+ },
+ {
+  "Recipe": "homemade-baharat",
+  "Whole": true,
+  "Without": [],
+  "Rows": [
+   {
+    "Line": "6 tbsp allspice",
+    "Grams": 34.2,
+    "Share": 23.8
+   },
+   {
+    "Line": "6 tbsp black pepper",
+    "Grams": 41.4,
+    "Share": 28.8
+   },
+   {
+    "Line": "3 tbsp cinnamon",
+    "Grams": 23.4,
+    "Share": 16.3
+   },
+   {
+    "Line": "3 tbsp coriander",
+    "Grams": 16.2,
+    "Share": 11.3
+   },
+   {
+    "Line": "2 tbsp cumin",
+    "Grams": 12.6,
+    "Share": 8.8
+   },
+   {
+    "Line": "1 tbsp nutmeg",
+    "Grams": 6.6,
+    "Share": 4.6
+   },
+   {
+    "Line": "1 tbsp cloves",
+    "Grams": 6.3,
+    "Share": 4.4
+   },
+   {
+    "Line": "½ tbsp cardamom",
+    "Grams": 3.0,
+    "Share": 2.1
+   }
+  ]
+ },
+ {
+  "Recipe": "homemade-garam-masala",
+  "Whole": false,
+  "Without": [
+   "20 sticks cinnamon, about 2.5 cm in length"
+  ],
+  "Rows": [
+   {
+    "Line": "15 grams dried bay leaves",
+    "Grams": 15.0,
+    "Share": 0
+   },
+   {
+    "Line": "75 grams black cardamom seeds",
+    "Grams": 75.0,
+    "Share": 0
+   },
+   {
+    "Line": "40 grams green cardamom seeds",
+    "Grams": 40.0,
+    "Share": 0
+   },
+   {
+    "Line": "20 grams whole cloves",
+    "Grams": 20.0,
+    "Share": 0
+   },
+   {
+    "Line": "35 grams coriander seeds",
+    "Grams": 35.0,
+    "Share": 0
+   },
+   {
+    "Line": "20 grams cumin seeds",
+    "Grams": 20.0,
+    "Share": 0
+   },
+   {
+    "Line": "25 grams fennel seeds",
+    "Grams": 25.0,
+    "Share": 0
+   },
+   {
+    "Line": "20 grams mace",
+    "Grams": 20.0,
+    "Share": 0
+   },
+   {
+    "Line": "70 grams black peppercorns",
+    "Grams": 70.0,
+    "Share": 0
+   },
+   {
+    "Line": "15 grams rose leaves",
+    "Grams": 15.0,
+    "Share": 0
+   },
+   {
+    "Line": "15 grams ginger powder",
+    "Grams": 15.0,
+    "Share": 0
+   }
+  ]
+ },
+ {
+  "Recipe": "chili-powder-i",
+  "Whole": false,
+  "Without": [
+   "6 ancho chiles, stemmed and finely chopped",
+   "3 dried arbol chiles, stemmed and finely chopped"
+  ],
+  "Rows": [
+   {
+    "Line": "2 tbsp garlic powder",
+    "Grams": 18.6,
+    "Share": 0
+   },
+   {
+    "Line": "1 tbsp dried oregano",
+    "Grams": 3.0,
+    "Share": 0
+   },
+   {
+    "Line": "2 tbsp whole toasted cumin",
+    "Grams": 12.6,
+    "Share": 0
+   }
+  ]
+ },
+ {
+  "Recipe": "chili-powder-ii",
+  "Whole": false,
+  "Without": [
+   "3–8 dried chilies (mix and match depending upon availability and taste)",
+   "Ancho (mild)",
+   "Pasilla (mild)",
+   "Mulato (mild)",
+   "New Mexico/ristra (medium)",
+   "Cascabel (medium)",
+   "Chiltepin (very hot)",
+   "2 teaspoons whole cloves or allspice"
+  ],
+  "Rows": [
+   {
+    "Line": "1 tablespoon cumin seed",
+    "Grams": 6.3,
+    "Share": 0
+   },
+   {
+    "Line": "1 tablespoon coriander seed",
+    "Grams": 5.4,
+    "Share": 0
+   },
+   {
+    "Line": "1 tablespoon ground paprika",
+    "Grams": 6.9,
+    "Share": 0
+   },
+   {
+    "Line": "1 teaspoon oregano",
+    "Grams": 1.0,
+    "Share": 0
+   },
+   {
+    "Line": "1 teaspoon ground red cayenne pepper",
+    "Grams": 1.8,
+    "Share": 0
+   }
+  ]
+ },
+ {
+  "Recipe": "montreal-steak-seasoning",
+  "Whole": false,
+  "Without": [
+   "2 tablespoons coarse salt (kosher or sea)",
+   "4 teaspoons fresh coarsely-ground black pepper"
+  ],
+  "Rows": [
+   {
+    "Line": "2 teaspoons garlic powder",
+    "Grams": 6.2,
+    "Share": 0
+   },
+   {
+    "Line": "4 teaspoons coarsely-ground coriander seeds",
+    "Grams": 7.2,
+    "Share": 0
+   },
+   {
+    "Line": "4 teaspoons dill weed",
+    "Grams": 4.0,
+    "Share": 0
+   },
+   {
+    "Line": "4 teaspoons paprika",
+    "Grams": 9.2,
+    "Share": 0
+   },
+   {
+    "Line": "4 teaspoons crushed red pepper flakes (or 3 teaspoons cayenne pepper)",
+    "Grams": 7.2,
+    "Share": 0
+   }
+  ]
+ },
+ {
+  "Recipe": "spice-rub-for-chicken",
+  "Whole": false,
+  "Without": [
+   "2 tablespoons kosher salt"
+  ],
+  "Rows": [
+   {
+    "Line": "2 teaspoons black pepper",
+    "Grams": 4.6,
+    "Share": 0
+   },
+   {
+    "Line": "2 teaspoons cayenne pepper",
+    "Grams": 3.6,
+    "Share": 0
+   },
+   {
+    "Line": "2 teaspoons ground celery seed",
+    "Grams": 4.0,
+    "Share": 0
+   },
+   {
+    "Line": "2 tablespoons garlic powder",
+    "Grams": 18.6,
+    "Share": 0
+   },
+   {
+    "Line": "½ cup paprika",
+    "Grams": 55.2,
+    "Share": 0
+   },
+   {
+    "Line": "1 tablespoon dried thyme",
+    "Grams": 3.0,
+    "Share": 0
+   }
+  ]
+ },
+ {
+  "Recipe": "seasoned-salt-i",
+  "Whole": true,
+  "Without": [],
+  "Rows": [
+   {
+    "Line": "1 cup (300 g) salt",
+    "Grams": 300.0,
+    "Share": 63.1
+   },
+   {
+    "Line": "⅓ cup (50 g) garlic powder",
+    "Grams": 50.0,
+    "Share": 10.5
+   },
+   {
+    "Line": "⅓ cup (50 g) paprika",
+    "Grams": 50.0,
+    "Share": 10.5
+   },
+   {
+    "Line": "¼ cup (30 g) celery seed",
+    "Grams": 30.0,
+    "Share": 6.3
+   },
+   {
+    "Line": "¼ cup (30 g) dehydrated lemon peel",
+    "Grams": 30.0,
+    "Share": 6.3
+   },
+   {
+    "Line": "3 tbsp dried rosemary",
+    "Grams": 10.8,
+    "Share": 2.3
+   },
+   {
+    "Line": "3 tbsp dried parsley",
+    "Grams": 4.5,
+    "Share": 0.9
+   }
+  ]
+ },
+ {
+  "Recipe": "seasoned-salt-ii",
+  "Whole": false,
+  "Without": [
+   "1 tsp dry mustard",
+   "1 tsp dehydrated garlic (minced or powdered)",
+   "1 dehydrated onion (minced or powdered)",
+   "1 tsp parsley",
+   "½ tsp each of however many of the following you have on hand:",
+   "Thyme",
+   "Powdered turmeric",
+   "Cumin powder",
+   "Marjoram",
+   "Ground red cayenne pepper",
+   "Crushed or ground rosemary",
+   "¼ tsp each of however many of the following you have on hand:",
+   "Ground white pepper",
+   "Chili powder",
+   "Curry powder",
+   "Powdered coriander",
+   "Dill weed",
+   "Crushed or ground caraway",
+   "Asoefetida",
+   "Sugar",
+   "Powdered soup bouillon"
+  ],
+  "Rows": [
+   {
+    "Line": "¼ cup (75 g) salt",
+    "Grams": 75.0,
+    "Share": 0
+   },
+   {
+    "Line": "1 tbsp ground black pepper",
+    "Grams": 6.9,
+    "Share": 0
+   },
+   {
+    "Line": "1 tbsp ground paprika",
+    "Grams": 6.9,
+    "Share": 0
+   },
+   {
+    "Line": "1 tsp dried oregano",
+    "Grams": 1.0,
+    "Share": 0
+   },
+   {
+    "Line": "1 tsp celery seed",
+    "Grams": 2.0,
+    "Share": 0
+   }
+  ]
+ },
+ {
+  "Recipe": "seafood-seasoning",
+  "Whole": false,
+  "Without": [
+   "6 tbsp butter-flavored salt",
+   "4 bay leaves, torn",
+   "3 tbsp dehydrated lemon peel",
+   "1 tbsp dehydrated lime peel",
+   "1 tbsp freshly ground cinnamon"
+  ],
+  "Rows": [
+   {
+    "Line": "½ cup sweet paprika",
+    "Grams": 55.2,
+    "Share": 0
+   },
+   {
+    "Line": "3 tbsp celery seed",
+    "Grams": 18.0,
+    "Share": 0
+   },
+   {
+    "Line": "2 tbsp dried rosemary",
+    "Grams": 7.2,
+    "Share": 0
+   },
+   {
+    "Line": "3 tbsp dried thyme",
+    "Grams": 9.0,
+    "Share": 0
+   },
+   {
+    "Line": "3 tbsp dried oregano",
+    "Grams": 9.0,
+    "Share": 0
+   },
+   {
+    "Line": "¼ cup smoked paprika",
+    "Grams": 27.6,
+    "Share": 0
+   }
+  ]
+ },
+ {
+  "Recipe": "salmon-seasoning",
+  "Whole": false,
+  "Without": [
+   "¼ cup dehydrated lemon peel",
+   "¼ cup granulated garlic",
+   "3 tbsp granulated sugar",
+   "⅓ cup salt",
+   "3 tbsp red pepper flakes"
+  ],
+  "Rows": [
+   {
+    "Line": "¾ cup paprika",
+    "Grams": 82.8,
+    "Share": 0
+   },
+   {
+    "Line": "¼ cup black peppercorns, cracked",
+    "Grams": 34.8,
+    "Share": 0
+   },
+   {
+    "Line": "1 tbsp cayenne pepper",
+    "Grams": 5.4,
+    "Share": 0
+   }
+  ]
+ },
+ {
+  "Recipe": "spiced-flour",
+  "Whole": false,
+  "Without": [
+   "1/6 teaspoon pepper"
+  ],
+  "Rows": [
+   {
+    "Line": "⅔ cup (90 g) flour",
+    "Grams": 90.0,
+    "Share": 0
+   },
+   {
+    "Line": "1⅛ teaspoon paprika",
+    "Grams": 2.6,
+    "Share": 0
+   },
+   {
+    "Line": "⅔ teaspoon garlic powder",
+    "Grams": 2.1,
+    "Share": 0
+   },
+   {
+    "Line": "⅛ teaspoon (or less) cayenne pepper",
+    "Grams": 0.2,
+    "Share": 0
+   }
+  ]
+ },
+ {
+  "Recipe": "dry-rub",
+  "Whole": false,
+  "Without": [
+   "¼ cup light brown sugar",
+   "3 tbsp salt",
+   "1 tsp dry mustard"
+  ],
+  "Rows": [
+   {
+    "Line": "¼ cup paprika",
+    "Grams": 27.6,
+    "Share": 0
+   },
+   {
+    "Line": "1 tsp ground black pepper",
+    "Grams": 2.3,
+    "Share": 0
+   },
+   {
+    "Line": "½ tsp cayenne pepper",
+    "Grams": 0.9,
+    "Share": 0
+   },
+   {
+    "Line": "½ tsp ground cumin",
+    "Grams": 1.1,
+    "Share": 0
+   }
+  ]
+ },
+ {
+  "Recipe": "mulling-spice-with-anise",
+  "Whole": false,
+  "Without": [
+   "4 broken star anise"
+  ],
+  "Rows": [
+   {
+    "Line": "2 cups (320 g) dried orange peel",
+    "Grams": 320.0,
+    "Share": 0
+   },
+   {
+    "Line": "2 cups (250 g) broken cinnamon sticks",
+    "Grams": 250.0,
+    "Share": 0
+   },
+   {
+    "Line": "1 cup (125 g) whole allspice berries",
+    "Grams": 125.0,
+    "Share": 0
+   },
+   {
+    "Line": "1 cup (125 g) whole cloves",
+    "Grams": 125.0,
+    "Share": 0
+   }
+  ]
+ },
+ {
+  "Recipe": "brown-sugar-mulling-spice-mix",
+  "Whole": false,
+  "Without": [
+   "1 teaspoon dried ground orange peel"
+  ],
+  "Rows": [
+   {
+    "Line": "1 cup (180 g) brown sugar",
+    "Grams": 180.0,
+    "Share": 0
+   },
+   {
+    "Line": "2 teaspoons ground cinnamon",
+    "Grams": 5.2,
+    "Share": 0
+   },
+   {
+    "Line": "1 teaspoon ground cloves",
+    "Grams": 2.1,
+    "Share": 0
+   },
+   {
+    "Line": "1 teaspoon ground allspice",
+    "Grams": 1.9,
+    "Share": 0
+   },
+   {
+    "Line": "½ teaspoons ground nutmeg",
+    "Grams": 1.1,
+    "Share": 0
+   }
+  ]
+ },
+ {
+  "Recipe": "sweetened-mulling-spice-mix",
+  "Whole": true,
+  "Without": [],
+  "Rows": [
+   {
+    "Line": "2 cups (450 g) sugar",
+    "Grams": 450.0,
+    "Share": 97.5
+   },
+   {
+    "Line": "2 teaspoons ground cinnamon",
+    "Grams": 5.2,
+    "Share": 1.1
+   },
+   {
+    "Line": "1 teaspoon ground cloves",
+    "Grams": 2.1,
+    "Share": 0.5
+   },
+   {
+    "Line": "1½ teaspoons ground allspice",
+    "Grams": 2.8,
+    "Share": 0.6
+   },
+   {
+    "Line": "½ teaspoons ground mace",
+    "Grams": 0.8,
+    "Share": 0.2
+   },
+   {
+    "Line": "¼ teaspoons ground nutmeg",
+    "Grams": 0.6,
+    "Share": 0.1
+   }
+  ]
+ },
+ {
+  "Recipe": "masala-chai-i",
+  "Whole": false,
+  "Without": [
+   "½ seed of nutmeg, crushed"
+  ],
+  "Rows": [
+   {
+    "Line": "100 grams powdered ginger",
+    "Grams": 100.0,
+    "Share": 0
+   },
+   {
+    "Line": "25 grams cloves",
+    "Grams": 25.0,
+    "Share": 0
+   },
+   {
+    "Line": "100 grams whole black peppercorns",
+    "Grams": 100.0,
+    "Share": 0
+   },
+   {
+    "Line": "60 grams whole cinnamon, broken small, or 40 grams ground cinnamon",
+    "Grams": 60.0,
+    "Share": 0
+   },
+   {
+    "Line": "35 grams green cardamom pods",
+    "Grams": 35.0,
+    "Share": 0
+   }
+  ]
+ },
+ {
+  "Recipe": "acton-arnott-curry-powder",
+  "Whole": true,
+  "Without": [],
+  "Rows": [
+   {
+    "Line": "Turmeric, eight ounces.",
+    "Grams": 226.7962,
+    "Share": 48.5
+   },
+   {
+    "Line": "Coriander seed, four ounces.",
+    "Grams": 113.3981,
+    "Share": 24.2
+   },
+   {
+    "Line": "Cummin seed, two ounces.",
+    "Grams": 56.699,
+    "Share": 12.1
+   },
+   {
+    "Line": "Fœnugreek seed, two ounces.",
+    "Grams": 56.699,
+    "Share": 12.1
+   },
+   {
+    "Line": "Cayenne, half an ounce.",
+    "Grams": 14.1748,
+    "Share": 3.0
+   }
+  ]
+ },
+ {
+  "Recipe": "acton-bengal-1",
+  "Whole": true,
+  "Without": [],
+  "Rows": [
+   {
+    "Line": "6 oz. coriander seed.",
+    "Grams": 170.0971,
+    "Share": 39.3
+   },
+   {
+    "Line": "3 oz. black pepper.",
+    "Grams": 85.0486,
+    "Share": 19.7
+   },
+   {
+    "Line": "1 oz. cummin-seed.",
+    "Grams": 28.3495,
+    "Share": 6.6
+   },
+   {
+    "Line": "1-1/2 oz. fenugreek-seed.",
+    "Grams": 42.5243,
+    "Share": 9.8
+   },
+   {
+    "Line": "3/4 oz. cayenne pepper.",
+    "Grams": 21.2621,
+    "Share": 4.9
+   },
+   {
+    "Line": "3 oz. best pale turmeric.",
+    "Grams": 85.0486,
+    "Share": 19.7
+   }
+  ]
+ },
+ {
+  "Recipe": "acton-bengal-2",
+  "Whole": true,
+  "Without": [],
+  "Rows": [
+   {
+    "Line": "Coriander-seed 8 oz.",
+    "Grams": 226.7962,
+    "Share": 50.0
+   },
+   {
+    "Line": "Chinese turmeric 4 oz.",
+    "Grams": 113.3981,
+    "Share": 25.0
+   },
+   {
+    "Line": "Black pepper 2 oz.",
+    "Grams": 56.699,
+    "Share": 12.5
+   },
+   {
+    "Line": "Cassia 1/2 oz.",
+    "Grams": 14.1748,
+    "Share": 3.1
+   },
+   {
+    "Line": "White ginger 1 oz.",
+    "Grams": 28.3495,
+    "Share": 6.2
+   },
+   {
+    "Line": "Cayenne pepper 1/2 oz.",
+    "Grams": 14.1748,
+    "Share": 3.1
+   }
+  ]
+ },
+ {
+  "Recipe": "beeton-herb-powder",
+  "Whole": true,
+  "Without": [],
+  "Rows": [
+   {
+    "Line": "1 oz. of dried lemon-thyme",
+    "Grams": 28.3495,
+    "Share": 16.7
+   },
+   {
+    "Line": "1 oz. of dried winter savory",
+    "Grams": 28.3495,
+    "Share": 16.7
+   },
+   {
+    "Line": "1 oz. of dried sweet marjoram and basil",
+    "Grams": 28.3495,
+    "Share": 16.7
+   },
+   {
+    "Line": "2 oz. of dried parsley",
+    "Grams": 56.699,
+    "Share": 33.3
+   },
+   {
+    "Line": "1 oz. of dried lemon-peel",
+    "Grams": 28.3495,
+    "Share": 16.7
+   }
+  ]
+ },
+ {
+  "Recipe": "beeton-curry-powder",
+  "Whole": true,
+  "Without": [],
+  "Rows": [
+   {
+    "Line": "1/4 lb. of coriander-seed",
+    "Grams": 113.3981,
+    "Share": 26.7
+   },
+   {
+    "Line": "1/4 lb. of turmeric",
+    "Grams": 113.3981,
+    "Share": 26.7
+   },
+   {
+    "Line": "2 oz. of cinnamon-seed",
+    "Grams": 56.699,
+    "Share": 13.3
+   },
+   {
+    "Line": "1/2 oz. of cayenne",
+    "Grams": 14.1748,
+    "Share": 3.3
+   },
+   {
+    "Line": "1 oz. of mustard",
+    "Grams": 28.3495,
+    "Share": 6.7
+   },
+   {
+    "Line": "1 oz. of ground ginger",
+    "Grams": 28.3495,
+    "Share": 6.7
+   },
+   {
+    "Line": "1/2 ounce of allspice",
+    "Grams": 14.1748,
+    "Share": 3.3
+   },
+   {
+    "Line": "2 oz. of fenugreek-seed",
+    "Grams": 56.699,
+    "Share": 13.3
+   }
+  ]
+ },
+ {
+  "Recipe": "santiagoe-55",
+  "Whole": true,
+  "Without": [],
+  "Rows": [
+   {
+    "Line": "2 lbs. Coriander Seed.",
+    "Grams": 907.1847,
+    "Share": 52.0
+   },
+   {
+    "Line": "1/2 oz. Chillies.",
+    "Grams": 14.1748,
+    "Share": 0.8
+   },
+   {
+    "Line": "4 oz. Pepper.",
+    "Grams": 113.3981,
+    "Share": 6.5
+   },
+   {
+    "Line": "7 oz. Cumin Seed.",
+    "Grams": 198.4467,
+    "Share": 11.4
+   },
+   {
+    "Line": "7 oz. Mustard Seed.",
+    "Grams": 198.4467,
+    "Share": 11.4
+   },
+   {
+    "Line": "1 oz. Bay Leaves.",
+    "Grams": 28.3495,
+    "Share": 1.6
+   },
+   {
+    "Line": "8 oz. Carum Seed.",
+    "Grams": 226.7962,
+    "Share": 13.0
+   },
+   {
+    "Line": "2 oz. Saffron.",
+    "Grams": 56.699,
+    "Share": 3.3
+   }
+  ]
+ },
+ {
+  "Recipe": "santiagoe-56",
+  "Whole": false,
+  "Without": [
+   "1 Handful chopped-up Bay Leaves."
+  ],
+  "Rows": [
+   {
+    "Line": "1 lb. Coriander Seed.",
+    "Grams": 453.5924,
+    "Share": 0
+   },
+   {
+    "Line": "1/4 lb. Cumin Seed.",
+    "Grams": 113.3981,
+    "Share": 0
+   },
+   {
+    "Line": "6 oz. Saffron.",
+    "Grams": 170.0971,
+    "Share": 0
+   },
+   {
+    "Line": "10 oz. Dry Chillies.",
+    "Grams": 283.4952,
+    "Share": 0
+   },
+   {
+    "Line": "2 1/2 oz. Vantheyam (Tamil name) Fenugreek.",
+    "Grams": 70.8738,
+    "Share": 0
+   },
+   {
+    "Line": "4 oz. Ginger.",
+    "Grams": 113.3981,
+    "Share": 0
+   }
+  ]
+ }
+]

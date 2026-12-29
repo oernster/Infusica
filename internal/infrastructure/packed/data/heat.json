@@ -1,0 +1,555 @@
+[
+ {
+  "ID": "jalapeno",
+  "Samples": [
+   {
+    "SHU": 303602.5,
+    "Spread": 8722.0,
+    "Of": "Jalapeño cv. Don Julio; field, Mexico, without heat stress",
+    "Paper": "PMC6269802",
+    "Low": false,
+    "None": false,
+    "How": "printed; the paper's 16.1 and 9.3 factors on three capsaicinoids"
+   },
+   {
+    "SHU": 116158.5,
+    "Spread": 6534.7,
+    "Of": "Jalapeño cv. Don Julio; greenhouse, Mexico, with heat stress",
+    "Paper": "PMC6269802",
+    "Low": false,
+    "None": false,
+    "How": "printed; the paper's 16.1 and 9.3 factors on three capsaicinoids"
+   },
+   {
+    "SHU": 263.0,
+    "Spread": 0,
+    "Of": "Jalapeño; bought in the USA",
+    "Paper": "PMC13190488",
+    "Low": true,
+    "None": false,
+    "How": "worked out here: capsaicin alone x 16, so a low figure"
+   }
+  ],
+  "Low": 4000,
+  "High": 8500
+ },
+ {
+  "ID": "chipotle",
+  "Samples": [],
+  "Low": 0,
+  "High": 0
+ },
+ {
+  "ID": "poblano",
+  "Samples": [
+   {
+    "SHU": 39.4,
+    "Spread": 0,
+    "Of": "Poblano; bought in the USA",
+    "Paper": "PMC13190488",
+    "Low": true,
+    "None": false,
+    "How": "worked out here: capsaicin alone x 16, so a low figure"
+   }
+  ],
+  "Low": 1369,
+  "High": 1369
+ },
+ {
+  "ID": "ancho",
+  "Samples": [
+   {
+    "SHU": 19335.7,
+    "Spread": 1133.7,
+    "Of": "Ancho cv. Don Matias; field, Mexico, without heat stress",
+    "Paper": "PMC6269802",
+    "Low": false,
+    "None": false,
+    "How": "printed; the paper's 16.1 and 9.3 factors on three capsaicinoids"
+   },
+   {
+    "SHU": 20275.2,
+    "Spread": 2815.5,
+    "Of": "Ancho cv. Don Matias; greenhouse, Mexico, with heat stress",
+    "Paper": "PMC6269802",
+    "Low": false,
+    "None": false,
+    "How": "printed; the paper's 16.1 and 9.3 factors on three capsaicinoids"
+   }
+  ],
+  "Low": 1369,
+  "High": 1369
+ },
+ {
+  "ID": "serrano",
+  "Samples": [
+   {
+    "SHU": 86427.2,
+    "Spread": 635.4,
+    "Of": "Serrano cv. Don Diego; field, Mexico, without heat stress",
+    "Paper": "PMC6269802",
+    "Low": false,
+    "None": false,
+    "How": "printed; the paper's 16.1 and 9.3 factors on three capsaicinoids"
+   },
+   {
+    "SHU": 262916.3,
+    "Spread": 13306.4,
+    "Of": "Serrano cv. Don Diego; greenhouse, Mexico, with heat stress",
+    "Paper": "PMC6269802",
+    "Low": false,
+    "None": false,
+    "How": "printed; the paper's 16.1 and 9.3 factors on three capsaicinoids"
+   },
+   {
+    "SHU": 17109.1,
+    "Spread": 0,
+    "Of": "Serrano; bought in the USA",
+    "Paper": "PMC13190488",
+    "Low": true,
+    "None": false,
+    "How": "worked out here: capsaicin alone x 16, so a low figure"
+   }
+  ],
+  "Low": 0,
+  "High": 0
+ },
+ {
+  "ID": "mirasol",
+  "Samples": [
+   {
+    "SHU": 61526.0,
+    "Spread": 5117.4,
+    "Of": "Puya; field, Mexico, without heat stress",
+    "Paper": "PMC6269802",
+    "Low": false,
+    "None": false,
+    "How": "printed; the paper's 16.1 and 9.3 factors on three capsaicinoids"
+   },
+   {
+    "SHU": 87440.1,
+    "Spread": 19221.8,
+    "Of": "Puya; greenhouse, Mexico, with heat stress",
+    "Paper": "PMC6269802",
+    "Low": false,
+    "None": false,
+    "How": "printed; the paper's 16.1 and 9.3 factors on three capsaicinoids"
+   }
+  ],
+  "Low": 2500,
+  "High": 5000
+ },
+ {
+  "ID": "guajillo",
+  "Samples": [
+   {
+    "SHU": 13704.8,
+    "Spread": 2275.7,
+    "Of": "Guajillo cv. San Luis; field, Mexico, without heat stress",
+    "Paper": "PMC6269802",
+    "Low": false,
+    "None": false,
+    "How": "printed; the paper's 16.1 and 9.3 factors on three capsaicinoids"
+   },
+   {
+    "SHU": 69210.5,
+    "Spread": 7228.8,
+    "Of": "Guajillo cv. San Luis; greenhouse, Mexico, with heat stress",
+    "Paper": "PMC6269802",
+    "Low": false,
+    "None": false,
+    "How": "printed; the paper's 16.1 and 9.3 factors on three capsaicinoids"
+   }
+  ],
+  "Low": 2500,
+  "High": 5000
+ },
+ {
+  "ID": "pasilla",
+  "Samples": [],
+  "Low": 0,
+  "High": 0
+ },
+ {
+  "ID": "chile-de-arbol",
+  "Samples": [
+   {
+    "SHU": 194591.9,
+    "Spread": 6852.6,
+    "Of": "De árbol; field, Mexico, without heat stress",
+    "Paper": "PMC6269802",
+    "Low": false,
+    "None": false,
+    "How": "printed; the paper's 16.1 and 9.3 factors on three capsaicinoids"
+   },
+   {
+    "SHU": 141072.7,
+    "Spread": 2091.9,
+    "Of": "De árbol; greenhouse, Mexico, with heat stress",
+    "Paper": "PMC6269802",
+    "Low": false,
+    "None": false,
+    "How": "printed; the paper's 16.1 and 9.3 factors on three capsaicinoids"
+   }
+  ],
+  "Low": 15000,
+  "High": 30000
+ },
+ {
+  "ID": "cascabel",
+  "Samples": [],
+  "Low": 0,
+  "High": 0
+ },
+ {
+  "ID": "chiltepin",
+  "Samples": [
+   {
+    "SHU": 483089.3,
+    "Spread": 54336.8,
+    "Of": "Chiltepín; field, Mexico, without heat stress",
+    "Paper": "PMC6269802",
+    "Low": false,
+    "None": false,
+    "How": "printed; the paper's 16.1 and 9.3 factors on three capsaicinoids"
+   }
+  ],
+  "Low": 0,
+  "High": 0
+ },
+ {
+  "ID": "pequin",
+  "Samples": [
+   {
+    "SHU": 22190.7,
+    "Spread": 0,
+    "Of": "wild piquin, Mexico, mildest of nine plants",
+    "Paper": "PMC6222680",
+    "Low": false,
+    "None": false,
+    "How": "printed"
+   },
+   {
+    "SHU": 44034.9,
+    "Spread": 0,
+    "Of": "wild piquin, Mexico, hottest of nine plants",
+    "Paper": "PMC6222680",
+    "Low": false,
+    "None": false,
+    "How": "printed"
+   }
+  ],
+  "Low": 30000,
+  "High": 60000
+ },
+ {
+  "ID": "new-mexico",
+  "Samples": [
+   {
+    "SHU": 15.7,
+    "Spread": 0,
+    "Of": "Anaheim; bought in the USA",
+    "Paper": "PMC13190488",
+    "Low": true,
+    "None": false,
+    "How": "worked out here: capsaicin alone x 16, so a low figure"
+   },
+   {
+    "SHU": 9241,
+    "Spread": 0,
+    "Of": "Anaheim 118, green, raw, then freeze-dried",
+    "Paper": "PMC6770197",
+    "Low": false,
+    "None": false,
+    "How": "worked out here: 16.1 x (capsaicin + dihydrocapsaicin) in ug/g"
+   },
+   {
+    "SHU": 8324,
+    "Spread": 0,
+    "Of": "Anaheim 118, red, raw, then freeze-dried",
+    "Paper": "PMC6770197",
+    "Low": false,
+    "None": false,
+    "How": "worked out here: 16.1 x (capsaicin + dihydrocapsaicin) in ug/g"
+   },
+   {
+    "SHU": 9322,
+    "Spread": 0,
+    "Of": "Numex Big Jim, green, raw, then freeze-dried",
+    "Paper": "PMC6770197",
+    "Low": false,
+    "None": false,
+    "How": "worked out here: 16.1 x (capsaicin + dihydrocapsaicin) in ug/g"
+   },
+   {
+    "SHU": 6987,
+    "Spread": 0,
+    "Of": "Numex Big Jim, red, raw, then freeze-dried",
+    "Paper": "PMC6770197",
+    "Low": false,
+    "None": false,
+    "How": "worked out here: 16.1 x (capsaicin + dihydrocapsaicin) in ug/g"
+   },
+   {
+    "SHU": 2399,
+    "Spread": 0,
+    "Of": "Numex Joe E. Parker, green, raw, then freeze-dried",
+    "Paper": "PMC6770197",
+    "Low": false,
+    "None": false,
+    "How": "worked out here: 16.1 x (capsaicin + dihydrocapsaicin) in ug/g"
+   },
+   {
+    "SHU": 4411,
+    "Spread": 0,
+    "Of": "Numex Joe E. Parker, red, raw, then freeze-dried",
+    "Paper": "PMC6770197",
+    "Low": false,
+    "None": false,
+    "How": "worked out here: 16.1 x (capsaicin + dihydrocapsaicin) in ug/g"
+   }
+  ],
+  "Low": 500,
+  "High": 2500
+ },
+ {
+  "ID": "fresno",
+  "Samples": [
+   {
+    "SHU": 21526,
+    "Spread": 0,
+    "Of": "Fresno, green, raw, then freeze-dried",
+    "Paper": "PMC6770197",
+    "Low": false,
+    "None": false,
+    "How": "worked out here: 16.1 x (capsaicin + dihydrocapsaicin) in ug/g"
+   },
+   {
+    "SHU": 17613,
+    "Spread": 0,
+    "Of": "Fresno, red, raw, then freeze-dried",
+    "Paper": "PMC6770197",
+    "Low": false,
+    "None": false,
+    "How": "worked out here: 16.1 x (capsaicin + dihydrocapsaicin) in ug/g"
+   }
+  ],
+  "Low": 0,
+  "High": 0
+ },
+ {
+  "ID": "cayenne",
+  "Samples": [],
+  "Low": 30000,
+  "High": 50000
+ },
+ {
+  "ID": "birds-eye",
+  "Samples": [
+   {
+    "SHU": 29517.4,
+    "Spread": 0,
+    "Of": "Thai chili; bought in the USA",
+    "Paper": "PMC13190488",
+    "Low": true,
+    "None": false,
+    "How": "worked out here: capsaicin alone x 16, so a low figure"
+   }
+  ],
+  "Low": 50000,
+  "High": 100000
+ },
+ {
+  "ID": "kashmiri",
+  "Samples": [],
+  "Low": 1000,
+  "High": 2000
+ },
+ {
+  "ID": "gochugaru",
+  "Samples": [],
+  "Low": 1500,
+  "High": 1500
+ },
+ {
+  "ID": "facing-heaven",
+  "Samples": [],
+  "Low": 0,
+  "High": 0
+ },
+ {
+  "ID": "shishito",
+  "Samples": [
+   {
+    "SHU": 102.1,
+    "Spread": 0,
+    "Of": "Shishito; bought in the USA",
+    "Paper": "PMC13190488",
+    "Low": true,
+    "None": false,
+    "How": "worked out here: capsaicin alone x 16, so a low figure"
+   }
+  ],
+  "Low": 0,
+  "High": 0
+ },
+ {
+  "ID": "urfa-biber",
+  "Samples": [],
+  "Low": 7500,
+  "High": 7500
+ },
+ {
+  "ID": "peperoncino",
+  "Samples": [],
+  "Low": 15000,
+  "High": 30000
+ },
+ {
+  "ID": "padron",
+  "Samples": [],
+  "Low": 0,
+  "High": 0
+ },
+ {
+  "ID": "banana-pepper",
+  "Samples": [],
+  "Low": 0,
+  "High": 500
+ },
+ {
+  "ID": "sweet-pepper",
+  "Samples": [
+   {
+    "SHU": 0,
+    "Spread": 0,
+    "Of": "Bell pepper cv. Cardinal; field, Mexico, without heat stress",
+    "Paper": "PMC6269802",
+    "Low": false,
+    "None": true,
+    "How": "printed; the paper's 16.1 and 9.3 factors on three capsaicinoids"
+   },
+   {
+    "SHU": 0,
+    "Spread": 0,
+    "Of": "Bell pepper cv. Cardinal; greenhouse, Mexico, with heat stress",
+    "Paper": "PMC6269802",
+    "Low": false,
+    "None": true,
+    "How": "printed; the paper's 16.1 and 9.3 factors on three capsaicinoids"
+   }
+  ],
+  "Low": 0,
+  "High": 0
+ },
+ {
+  "ID": "habanero",
+  "Samples": [
+   {
+    "SHU": 76441.0,
+    "Spread": 0,
+    "Of": "Habanero; bought in the USA",
+    "Paper": "PMC13190488",
+    "Low": true,
+    "None": false,
+    "How": "worked out here: capsaicin alone x 16, so a low figure"
+   },
+   {
+    "SHU": 93122,
+    "Spread": 0,
+    "Of": "Habanero, green, raw, then freeze-dried",
+    "Paper": "PMC6770197",
+    "Low": false,
+    "None": false,
+    "How": "worked out here: 16.1 x (capsaicin + dihydrocapsaicin) in ug/g"
+   },
+   {
+    "SHU": 112410,
+    "Spread": 0,
+    "Of": "Habanero, yellow, raw, then freeze-dried",
+    "Paper": "PMC6770197",
+    "Low": false,
+    "None": false,
+    "How": "worked out here: 16.1 x (capsaicin + dihydrocapsaicin) in ug/g"
+   }
+  ],
+  "Low": 100000,
+  "High": 350000
+ },
+ {
+  "ID": "scotch-bonnet",
+  "Samples": [
+   {
+    "SHU": 7602.176,
+    "Spread": 0,
+    "Of": "Scotch Bonnet line in a trial in Pakistan",
+    "Paper": "PMC11075184",
+    "Low": false,
+    "None": false,
+    "How": "printed"
+   }
+  ],
+  "Low": 100000,
+  "High": 350000
+ },
+ {
+  "ID": "datil",
+  "Samples": [],
+  "Low": 100000,
+  "High": 300000
+ },
+ {
+  "ID": "ghost-pepper",
+  "Samples": [],
+  "Low": 855000,
+  "High": 1041427
+ },
+ {
+  "ID": "naga-morich",
+  "Samples": [],
+  "Low": 800000,
+  "High": 800000
+ },
+ {
+  "ID": "carolina-reaper",
+  "Samples": [],
+  "Low": 1641183,
+  "High": 1641183
+ },
+ {
+  "ID": "trinidad-moruga-scorpion",
+  "Samples": [],
+  "Low": 1200000,
+  "High": 1200000
+ },
+ {
+  "ID": "tabasco",
+  "Samples": [],
+  "Low": 30000,
+  "High": 50000
+ },
+ {
+  "ID": "piri-piri",
+  "Samples": [],
+  "Low": 0,
+  "High": 0
+ },
+ {
+  "ID": "malagueta",
+  "Samples": [],
+  "Low": 60000,
+  "High": 100000
+ },
+ {
+  "ID": "aji-amarillo",
+  "Samples": [],
+  "Low": 30000,
+  "High": 50000
+ },
+ {
+  "ID": "rocoto",
+  "Samples": [],
+  "Low": 50000,
+  "High": 250000
+ }
+]

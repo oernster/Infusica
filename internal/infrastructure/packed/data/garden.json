@@ -1,0 +1,1305 @@
+{
+ "Beds": [
+  {
+   "ID": "anise",
+   "Name": "Anise",
+   "Book": "USDA 1946",
+   "Life": "annual",
+   "Start": "early spring, in place",
+   "SeedsPerFoot": "12",
+   "Depth": "½ inch",
+   "DepthCM": [
+    1.3,
+    1.3
+   ],
+   "Rows": "2 to 3 feet",
+   "RowsCM": [
+    60.96,
+    91.44
+   ],
+   "Apart": "",
+   "ApartCM": [],
+   "Height": "about 2 feet",
+   "Words": [
+    {
+     "Sentences": [
+      "Seeds should be planted early in spring in rows 2 to 3 feet apart and at the rate of a dozen to the foot.",
+      "The stand should be thinned to three or four plants to the foot.",
+      "The fruiting umbels should be harvested when the seeds turn brown, which takes place late in fall."
+     ],
+     "From": {
+      "Name": "M. S. Lowman and Miriam Birdseye, Savory Herbs, USDA, 1946",
+      "Address": "https://archive.org/details/CAT87204893",
+      "Licence": "public domain in the United States"
+     }
+    }
+   ]
+  },
+  {
+   "ID": "basil",
+   "Name": "Basil",
+   "Book": "USDA 1946",
+   "Life": "annual",
+   "Start": "early spring, in place",
+   "SeedsPerFoot": "12 to 15",
+   "Depth": "½ inch",
+   "DepthCM": [
+    1.3,
+    1.3
+   ],
+   "Rows": "3 feet",
+   "RowsCM": [
+    91.44,
+    91.44
+   ],
+   "Apart": "",
+   "ApartCM": [],
+   "Height": "",
+   "Words": [
+    {
+     "Sentences": [
+      "The seeds should be planted early in spring in rows 3 feet apart at the rate of 12 to 15 to the foot and covered to a depth of half an inch.",
+      "Germination requires 5 to 7 days, and thinning the plants is not necessary.",
+      "When the plants begin to flower they should be cut 6 to 8 inches above the ground to provide herbs for drying (fig. 3)."
+     ],
+     "From": {
+      "Name": "M. S. Lowman and Miriam Birdseye, Savory Herbs, USDA, 1946",
+      "Address": "https://archive.org/details/CAT87204893",
+      "Licence": "public domain in the United States"
+     }
+    }
+   ]
+  },
+  {
+   "ID": "chervil",
+   "Name": "Chervil",
+   "Book": "USDA 1946",
+   "Life": "annual",
+   "Start": "early spring, in place, part shade",
+   "SeedsPerFoot": "12 to 15",
+   "Depth": "",
+   "DepthCM": [],
+   "Rows": "2 feet",
+   "RowsCM": [
+    60.96,
+    60.96
+   ],
+   "Apart": "3 to 4 inches",
+   "ApartCM": [
+    7.6,
+    10.16
+   ],
+   "Height": "about 2 feet",
+   "Words": [
+    {
+     "Sentences": [
+      "The seeds should be planted early in spring in a partially shaded moist location in shallow drills 2 feet apart.",
+      "To insure a stand, 12 to 15 seeds per foot should be planted and the seedlings thinned to 3 or 4 inches apart in the row."
+     ],
+     "From": {
+      "Name": "M. S. Lowman and Miriam Birdseye, Savory Herbs, USDA, 1946",
+      "Address": "https://archive.org/details/CAT87204893",
+      "Licence": "public domain in the United States"
+     }
+    }
+   ]
+  },
+  {
+   "ID": "coriander-seed",
+   "Name": "Coriander",
+   "Book": "USDA 1946",
+   "Life": "annual",
+   "Start": "early spring or late fall, in place",
+   "SeedsPerFoot": "12 to 15",
+   "Depth": "½ inch",
+   "DepthCM": [
+    1.3,
+    1.3
+   ],
+   "Rows": "3 feet",
+   "RowsCM": [
+    91.44,
+    91.44
+   ],
+   "Apart": "",
+   "ApartCM": [],
+   "Height": "",
+   "Words": [
+    {
+     "Sentences": [
+      "The seeds should be planted either early in spring or late in fall in rows 3 feet apart at the rate of 12 to 15 to the foot and covered to a depth of about half an inch.",
+      "About 90 days from planting is required to mature the seed.",
+      "The pleasing flavor of the coriander fruit is not thoroughly developed until it is completely dry."
+     ],
+     "From": {
+      "Name": "M. S. Lowman and Miriam Birdseye, Savory Herbs, USDA, 1946",
+      "Address": "https://archive.org/details/CAT87204893",
+      "Licence": "public domain in the United States"
+     }
+    }
+   ]
+  },
+  {
+   "ID": "cumin",
+   "Name": "Cumin",
+   "Book": "USDA 1946",
+   "Life": "annual",
+   "Start": "spring, once the soil is warm",
+   "SeedsPerFoot": "16 to 20",
+   "Depth": "",
+   "DepthCM": [],
+   "Rows": "2 feet",
+   "RowsCM": [
+    60.96,
+    60.96
+   ],
+   "Apart": "",
+   "ApartCM": [],
+   "Height": "",
+   "Words": [
+    {
+     "Sentences": [
+      "Plant the seeds in a sunny location after the soil has become warm in spring.",
+      "If the rows are 2 feet apart, with 16 to 20 seeds to the foot, no thinning will be necessary."
+     ],
+     "From": {
+      "Name": "M. S. Lowman and Miriam Birdseye, Savory Herbs, USDA, 1946",
+      "Address": "https://archive.org/details/CAT87204893",
+      "Licence": "public domain in the United States"
+     }
+    }
+   ]
+  },
+  {
+   "ID": "dill-leaf",
+   "Name": "Dill",
+   "Book": "USDA 1946",
+   "Life": "annual",
+   "Start": "late fall or early spring, in place",
+   "SeedsPerFoot": "15 to 20",
+   "Depth": "",
+   "DepthCM": [],
+   "Rows": "",
+   "RowsCM": [],
+   "Apart": "",
+   "ApartCM": [],
+   "Height": "3 to 4 feet",
+   "Words": [
+    {
+     "Sentences": [
+      "The seeds should be planted in rows at the rate of 15 to 20 to the foot either late in fall or early in spring and thinned to 3 or 4 plants per foot.",
+      "Germination takes place in 10 days to 2 weeks if seeds are sown in spring; fall-sown seeds do not germinate until early in spring."
+     ],
+     "From": {
+      "Name": "M. S. Lowman and Miriam Birdseye, Savory Herbs, USDA, 1946",
+      "Address": "https://archive.org/details/CAT87204893",
+      "Licence": "public domain in the United States"
+     }
+    }
+   ]
+  },
+  {
+   "ID": "summer-savory",
+   "Name": "Summer savory",
+   "Book": "USDA 1946",
+   "Life": "annual",
+   "Start": "early spring, in place",
+   "SeedsPerFoot": "10 to 12",
+   "Depth": "½ inch",
+   "DepthCM": [
+    1.3,
+    1.3
+   ],
+   "Rows": "3 feet",
+   "RowsCM": [
+    91.44,
+    91.44
+   ],
+   "Apart": "3 to 4 inches",
+   "ApartCM": [
+    7.6,
+    10.16
+   ],
+   "Height": "16 to 18 inches",
+   "Words": [
+    {
+     "Sentences": [
+      "It is grown easily from seeds sown early in spring in rows 3 feet apart.",
+      "Drill the seeds to a depth of half an inch at the rate of 10 to 12 to the foot.",
+      "The plants will form a solid row if spaced 3 to 4 inches apart in the row."
+     ],
+     "From": {
+      "Name": "M. S. Lowman and Miriam Birdseye, Savory Herbs, USDA, 1946",
+      "Address": "https://archive.org/details/CAT87204893",
+      "Licence": "public domain in the United States"
+     }
+    }
+   ]
+  },
+  {
+   "ID": "caraway",
+   "Name": "Caraway",
+   "Book": "USDA 1946",
+   "Life": "biennial, occasionally annual",
+   "Start": "late summer or early spring, in place",
+   "SeedsPerFoot": "12",
+   "Depth": "½ inch",
+   "DepthCM": [
+    1.3,
+    1.3
+   ],
+   "Rows": "2 feet",
+   "RowsCM": [
+    60.96,
+    60.96
+   ],
+   "Apart": "",
+   "ApartCM": [],
+   "Height": "",
+   "Words": [
+    {
+     "Sentences": [
+      "Sowings should be made in rows 2 feet apart at such rate as to produce six to eight plants to the foot.",
+      "The biennials flower early in the second season after planting and mature their seeds by midsummer."
+     ],
+     "From": {
+      "Name": "M. S. Lowman and Miriam Birdseye, Savory Herbs, USDA, 1946",
+      "Address": "https://archive.org/details/CAT87204893",
+      "Licence": "public domain in the United States"
+     }
+    }
+   ]
+  },
+  {
+   "ID": "celery-leaf",
+   "Name": "Celery",
+   "Book": "USDA 1946",
+   "Life": "biennial, occasionally annual",
+   "Start": "indoors or a seedbed, then moved",
+   "SeedsPerFoot": "",
+   "Depth": "",
+   "DepthCM": [],
+   "Rows": "3 feet",
+   "RowsCM": [
+    91.44,
+    91.44
+   ],
+   "Apart": "4 to 6 inches",
+   "ApartCM": [
+    10.16,
+    15.24
+   ],
+   "Height": "",
+   "Words": [
+    {
+     "Sentences": [
+      "Plants may be grown indoors or in a prepared seedbed and, when large enough, transplanted to rows 3 feet apart and spaced 4 to 6 inches apart in the row."
+     ],
+     "From": {
+      "Name": "M. S. Lowman and Miriam Birdseye, Savory Herbs, USDA, 1946",
+      "Address": "https://archive.org/details/CAT87204893",
+      "Licence": "public domain in the United States"
+     }
+    }
+   ]
+  },
+  {
+   "ID": "parsley",
+   "Name": "Parsley",
+   "Book": "USDA 1946",
+   "Life": "biennial",
+   "Start": "early spring, under glass or in place",
+   "SeedsPerFoot": "15 to 20",
+   "Depth": "",
+   "DepthCM": [],
+   "Rows": "",
+   "RowsCM": [],
+   "Apart": "6 to 8 inches",
+   "ApartCM": [
+    15.24,
+    20.32
+   ],
+   "Height": "",
+   "Words": [
+    {
+     "Sentences": [
+      "If seeds are sown directly in the garden, they should be sown early, in drills at the rate of 15 to 20 to the foot, and the plants thinned to 6 to 8 inches apart in the row.",
+      "The plants bloom and produce seed the second season."
+     ],
+     "From": {
+      "Name": "M. S. Lowman and Miriam Birdseye, Savory Herbs, USDA, 1946",
+      "Address": "https://archive.org/details/CAT87204893",
+      "Licence": "public domain in the United States"
+     }
+    }
+   ]
+  },
+  {
+   "ID": "chives",
+   "Name": "Chive",
+   "Book": "USDA 1946",
+   "Life": "perennial",
+   "Start": "divide the clumps, fall or spring",
+   "SeedsPerFoot": "",
+   "Depth": "",
+   "DepthCM": [],
+   "Rows": "",
+   "RowsCM": [],
+   "Apart": "",
+   "ApartCM": [],
+   "Height": "8 to 10 inches",
+   "Words": [
+    {
+     "Sentences": [
+      "The plant is generally propagated by dividing the clumps of bulbs, as seeds are rarely produced.",
+      "The small bulbous plants grow in clumps to a height of 8 to 10 inches, with very attractive violet-colored flowers (fig. 7)."
+     ],
+     "From": {
+      "Name": "M. S. Lowman and Miriam Birdseye, Savory Herbs, USDA, 1946",
+      "Address": "https://archive.org/details/CAT87204893",
+      "Licence": "public domain in the United States"
+     }
+    }
+   ]
+  },
+  {
+   "ID": "costmary",
+   "Name": "Costmary",
+   "Book": "USDA 1946",
+   "Life": "perennial",
+   "Start": "seed under glass or crown divisions",
+   "SeedsPerFoot": "",
+   "Depth": "",
+   "DepthCM": [],
+   "Rows": "",
+   "RowsCM": [],
+   "Apart": "12 inches",
+   "ApartCM": [
+    30.48,
+    30.48
+   ],
+   "Height": "4 to 5 feet in flower",
+   "Words": [
+    {
+     "Sentences": [
+      "Late in the season small yellow rayless flowers are borne on flower stalks 4 to 5 feet in height."
+     ],
+     "From": {
+      "Name": "M. S. Lowman and Miriam Birdseye, Savory Herbs, USDA, 1946",
+      "Address": "https://archive.org/details/CAT87204893",
+      "Licence": "public domain in the United States"
+     }
+    }
+   ]
+  },
+  {
+   "ID": "fennel",
+   "Name": "Fennel",
+   "Book": "USDA 1946",
+   "Life": "perennial",
+   "Start": "early spring, in place",
+   "SeedsPerFoot": "12",
+   "Depth": "½ inch",
+   "DepthCM": [
+    1.3,
+    1.3
+   ],
+   "Rows": "",
+   "RowsCM": [],
+   "Apart": "4 to 6 inches",
+   "ApartCM": [
+    10.16,
+    15.24
+   ],
+   "Height": "4 to 6 feet",
+   "Words": [
+    {
+     "Sentences": [
+      "The seeds should be planted early in spring to a depth of half an inch and at the rate of a dozen seeds to the foot and the plants thinned to 4 to 6 inches apart in the row.",
+      "The leaves lose most of their sweet aromatic flavor on drying."
+     ],
+     "From": {
+      "Name": "M. S. Lowman and Miriam Birdseye, Savory Herbs, USDA, 1946",
+      "Address": "https://archive.org/details/CAT87204893",
+      "Licence": "public domain in the United States"
+     }
+    }
+   ]
+  },
+  {
+   "ID": "garlic",
+   "Name": "Garlic",
+   "Book": "USDA 1946",
+   "Life": "grown from cloves",
+   "Start": "cloves, fall in the South, early spring farther north",
+   "SeedsPerFoot": "",
+   "Depth": "1 to 2 inch",
+   "DepthCM": [
+    2.5,
+    5.1
+   ],
+   "Rows": "about 15 inches",
+   "RowsCM": [
+    38.1,
+    38.1
+   ],
+   "Apart": "4 to 6 inches",
+   "ApartCM": [
+    10.16,
+    15.24
+   ],
+   "Height": "",
+   "Words": [
+    {
+     "Sentences": [
+      "The cloves obtained by separating the bulbs are usually planted 4 to 6 inches apart in rows, arranged in well-drained beds.",
+      "The rows should be spaced about 15 inches apart and the cloves pressed into the soil, base downward, to a depth of 1 to 2 inches."
+     ],
+     "From": {
+      "Name": "M. S. Lowman and Miriam Birdseye, Savory Herbs, USDA, 1946",
+      "Address": "https://archive.org/details/CAT87204893",
+      "Licence": "public domain in the United States"
+     }
+    }
+   ]
+  },
+  {
+   "ID": "lemon-balm",
+   "Name": "Lemon balm",
+   "Book": "USDA 1946",
+   "Life": "perennial",
+   "Start": "under glass, then moved",
+   "SeedsPerFoot": "",
+   "Depth": "",
+   "DepthCM": [],
+   "Rows": "",
+   "RowsCM": [],
+   "Apart": "16 to 18 inches",
+   "ApartCM": [
+    40.64,
+    45.72
+   ],
+   "Height": "about 2 feet",
+   "Words": [
+    {
+     "Sentences": [
+      "They should be spaced 16 to 18 inches apart to provide room for the crowns to expand."
+     ],
+     "From": {
+      "Name": "M. S. Lowman and Miriam Birdseye, Savory Herbs, USDA, 1946",
+      "Address": "https://archive.org/details/CAT87204893",
+      "Licence": "public domain in the United States"
+     }
+    }
+   ]
+  },
+  {
+   "ID": "lovage",
+   "Name": "Lovage",
+   "Book": "USDA 1946",
+   "Life": "perennial",
+   "Start": "under glass, then moved",
+   "SeedsPerFoot": "",
+   "Depth": "",
+   "DepthCM": [],
+   "Rows": "",
+   "RowsCM": [],
+   "Apart": "8 to 10 inches",
+   "ApartCM": [
+    20.32,
+    25.4
+   ],
+   "Height": "",
+   "Words": [
+    {
+     "Sentences": [
+      "The plants should be set 8 to 10 inches apart in the row, or a few plants set along the garden fence where they will not interfere with smaller plants will produce enough leaves after the first season to supply the average family."
+     ],
+     "From": {
+      "Name": "M. S. Lowman and Miriam Birdseye, Savory Herbs, USDA, 1946",
+      "Address": "https://archive.org/details/CAT87204893",
+      "Licence": "public domain in the United States"
+     }
+    }
+   ]
+  },
+  {
+   "ID": "marjoram",
+   "Name": "Sweet marjoram",
+   "Book": "USDA 1946",
+   "Life": "perennial, grown as an annual where it freezes",
+   "Start": "seed under glass, cuttings or crown divisions",
+   "SeedsPerFoot": "",
+   "Depth": "",
+   "DepthCM": [],
+   "Rows": "",
+   "RowsCM": [],
+   "Apart": "6 to 8 inches",
+   "ApartCM": [
+    15.24,
+    20.32
+   ],
+   "Height": "about a foot in the first season",
+   "Words": [
+    {
+     "Sentences": [
+      "The sweet marjoram can be spaced at intervals of 6 to 8 inches, whereas the pot and wild marjorams should be set a foot or more apart in the row."
+     ],
+     "From": {
+      "Name": "M. S. Lowman and Miriam Birdseye, Savory Herbs, USDA, 1946",
+      "Address": "https://archive.org/details/CAT87204893",
+      "Licence": "public domain in the United States"
+     }
+    }
+   ]
+  },
+  {
+   "ID": "spearmint",
+   "Name": "Mints",
+   "Book": "USDA 1946",
+   "Life": "perennial",
+   "Start": "runners, early spring",
+   "SeedsPerFoot": "",
+   "Depth": "2 inch",
+   "DepthCM": [
+    5.1,
+    5.1
+   ],
+   "Rows": "",
+   "RowsCM": [],
+   "Apart": "",
+   "ApartCM": [],
+   "Height": "",
+   "Words": [
+    {
+     "Sentences": [
+      "The mints are always propagated from surface or underground runners, as plants produced from seed are not uniform.",
+      "Unless confined by boards set several inches in the ground the underground runners will spread in a few seasons to cover several times the area originally set."
+     ],
+     "From": {
+      "Name": "M. S. Lowman and Miriam Birdseye, Savory Herbs, USDA, 1946",
+      "Address": "https://archive.org/details/CAT87204893",
+      "Licence": "public domain in the United States"
+     }
+    }
+   ]
+  },
+  {
+   "ID": "rosemary",
+   "Name": "Rosemary",
+   "Book": "USDA 1946",
+   "Life": "perennial",
+   "Start": "plants or rooted cuttings",
+   "SeedsPerFoot": "",
+   "Depth": "",
+   "DepthCM": [],
+   "Rows": "",
+   "RowsCM": [],
+   "Apart": "",
+   "ApartCM": [],
+   "Height": "about 3 feet by the end of the second season",
+   "Words": [
+    {
+     "Sentences": [
+      "This herb rarely produces seed except under the most favorable conditions, so that it will be necessary to obtain plants or rooted cuttings to start.",
+      "The plant will make a dense shrub 2 feet in diameter and about 3 feet in height by the end of the second season."
+     ],
+     "From": {
+      "Name": "M. S. Lowman and Miriam Birdseye, Savory Herbs, USDA, 1946",
+      "Address": "https://archive.org/details/CAT87204893",
+      "Licence": "public domain in the United States"
+     }
+    }
+   ]
+  },
+  {
+   "ID": "sage",
+   "Name": "Sage",
+   "Book": "USDA 1946",
+   "Life": "perennial",
+   "Start": "seed under glass, cuttings or crown divisions",
+   "SeedsPerFoot": "",
+   "Depth": "",
+   "DepthCM": [],
+   "Rows": "",
+   "RowsCM": [],
+   "Apart": "",
+   "ApartCM": [],
+   "Height": "about 2 feet",
+   "Words": [
+    {
+     "Sentences": [
+      "The plants grow to a height of about 2 feet and generally do not bloom until the second season.",
+      "Six to eight inches of the top growth can be cut from the plant about twice during the season (fig. 15)."
+     ],
+     "From": {
+      "Name": "M. S. Lowman and Miriam Birdseye, Savory Herbs, USDA, 1946",
+      "Address": "https://archive.org/details/CAT87204893",
+      "Licence": "public domain in the United States"
+     }
+    }
+   ]
+  },
+  {
+   "ID": "tarragon",
+   "Name": "Tarragon",
+   "Book": "USDA 1946",
+   "Life": "perennial",
+   "Start": "root or crown divisions, early spring",
+   "SeedsPerFoot": "",
+   "Depth": "",
+   "DepthCM": [],
+   "Rows": "3 feet",
+   "RowsCM": [
+    91.44,
+    91.44
+   ],
+   "Apart": "12 inches",
+   "ApartCM": [
+    30.48,
+    30.48
+   ],
+   "Height": "",
+   "Words": [
+    {
+     "Sentences": [
+      "The cultivated plants rarely form seed, but the plant is easily propagated by root or crown divisions.",
+      "The root divisions should be set early in spring in rows 3 feet apart and at intervals of about 1 foot in the row."
+     ],
+     "From": {
+      "Name": "M. S. Lowman and Miriam Birdseye, Savory Herbs, USDA, 1946",
+      "Address": "https://archive.org/details/CAT87204893",
+      "Licence": "public domain in the United States"
+     }
+    }
+   ]
+  },
+  {
+   "ID": "thyme",
+   "Name": "Thyme",
+   "Book": "USDA 1946",
+   "Life": "perennial",
+   "Start": "seed under glass, then moved",
+   "SeedsPerFoot": "",
+   "Depth": "",
+   "DepthCM": [],
+   "Rows": "3 feet",
+   "RowsCM": [
+    91.44,
+    91.44
+   ],
+   "Apart": "12 to 18 inches",
+   "ApartCM": [
+    30.48,
+    45.72
+   ],
+   "Height": "1 to 1½ feet",
+   "Words": [
+    {
+     "Sentences": [
+      "When 2 to 3 inches high, the young plants are set at intervals of 12 to 18 inches in rows 3 feet apart.",
+      "New plants should be started every 3 or 4 years, as the old plants become too woody to produce tender leaves for culinary use."
+     ],
+     "From": {
+      "Name": "M. S. Lowman and Miriam Birdseye, Savory Herbs, USDA, 1946",
+      "Address": "https://archive.org/details/CAT87204893",
+      "Licence": "public domain in the United States"
+     }
+    }
+   ]
+  },
+  {
+   "ID": "winter-savory",
+   "Name": "Winter savory",
+   "Book": "USDA 1946",
+   "Life": "perennial",
+   "Start": "early spring, in place or under glass",
+   "SeedsPerFoot": "",
+   "Depth": "",
+   "DepthCM": [],
+   "Rows": "",
+   "RowsCM": [],
+   "Apart": "16 to 18 inches",
+   "ApartCM": [
+    40.64,
+    45.72
+   ],
+   "Height": "16 to 18 inches",
+   "Words": [
+    {
+     "Sentences": [
+      "Several plants set 16 to 18 inches apart either in a row or in a bed with other perennials will be decorative and also will supply ample leaves for flavoring."
+     ],
+     "From": {
+      "Name": "M. S. Lowman and Miriam Birdseye, Savory Herbs, USDA, 1946",
+      "Address": "https://archive.org/details/CAT87204893",
+      "Licence": "public domain in the United States"
+     }
+    }
+   ]
+  },
+  {
+   "ID": "anise",
+   "Name": "Anise",
+   "Book": "Kains 1912",
+   "Life": "",
+   "Start": "",
+   "SeedsPerFoot": "",
+   "Depth": "½ inch",
+   "DepthCM": [
+    1.3,
+    1.3
+   ],
+   "Rows": "15 to 18 inches",
+   "RowsCM": [
+    38.1,
+    45.72
+   ],
+   "Apart": "6 inches",
+   "ApartCM": [
+    15.24,
+    15.24
+   ],
+   "Height": "",
+   "Words": [
+    {
+     "Sentences": [
+      "They should be planted 1/2 inch deep, about 1/2 inch asunder, in drills 15 or 18 inches apart, and the plants thinned when about 2 inches tall to stand 6 inches asunder."
+     ],
+     "From": {
+      "Name": "M. G. Kains, Culinary Herbs, 1912",
+      "Address": "https://www.gutenberg.org/ebooks/21414",
+      "Licence": "public domain in the United States"
+     }
+    }
+   ]
+  },
+  {
+   "ID": "basil",
+   "Name": "Basil",
+   "Book": "Kains 1912",
+   "Life": "",
+   "Start": "",
+   "SeedsPerFoot": "",
+   "Depth": "",
+   "DepthCM": [],
+   "Rows": "15 to 18 inches",
+   "RowsCM": [
+    38.1,
+    45.72
+   ],
+   "Apart": "12 inches",
+   "ApartCM": [
+    30.48,
+    30.48
+   ],
+   "Height": "",
+   "Words": [
+    {
+     "Sentences": [
+      "When 3 inches tall they will be large enough for the garden, where they should be set 1 foot asunder in rows 15 to 18 inches apart."
+     ],
+     "From": {
+      "Name": "M. G. Kains, Culinary Herbs, 1912",
+      "Address": "https://www.gutenberg.org/ebooks/21414",
+      "Licence": "public domain in the United States"
+     }
+    }
+   ]
+  },
+  {
+   "ID": "lemon-balm",
+   "Name": "Balm",
+   "Book": "Kains 1912",
+   "Life": "",
+   "Start": "",
+   "SeedsPerFoot": "",
+   "Depth": "",
+   "DepthCM": [],
+   "Rows": "18 inches",
+   "RowsCM": [
+    45.72,
+    45.72
+   ],
+   "Apart": "12 inches",
+   "ApartCM": [
+    30.48,
+    30.48
+   ],
+   "Height": "",
+   "Words": [
+    {
+     "Sentences": [
+      "When an inch tall the seedlings should be pricked out 2 inches apart in other, deeper flats and when about 4 inches tall set in the garden about 1 foot asunder in rows about 18 inches apart."
+     ],
+     "From": {
+      "Name": "M. G. Kains, Culinary Herbs, 1912",
+      "Address": "https://www.gutenberg.org/ebooks/21414",
+      "Licence": "public domain in the United States"
+     }
+    }
+   ]
+  },
+  {
+   "ID": "borage",
+   "Name": "Borage",
+   "Book": "Kains 1912",
+   "Life": "",
+   "Start": "",
+   "SeedsPerFoot": "",
+   "Depth": "",
+   "DepthCM": [],
+   "Rows": "15 inches",
+   "RowsCM": [
+    38.1,
+    38.1
+   ],
+   "Apart": "12 inches",
+   "ApartCM": [
+    30.48,
+    30.48
+   ],
+   "Height": "",
+   "Words": [
+    {
+     "Sentences": [
+      "Two other thinnings may be given for similar purposes as the plants grow, so that at the final thinning the specimens will stand about a foot asunder."
+     ],
+     "From": {
+      "Name": "M. G. Kains, Culinary Herbs, 1912",
+      "Address": "https://www.gutenberg.org/ebooks/21414",
+      "Licence": "public domain in the United States"
+     }
+    }
+   ]
+  },
+  {
+   "ID": "coriander-seed",
+   "Name": "Coriander",
+   "Book": "Kains 1912",
+   "Life": "",
+   "Start": "",
+   "SeedsPerFoot": "",
+   "Depth": "½ inch",
+   "DepthCM": [
+    1.3,
+    1.3
+   ],
+   "Rows": "15 inches",
+   "RowsCM": [
+    38.1,
+    38.1
+   ],
+   "Apart": "6 to 8 inches",
+   "ApartCM": [
+    15.24,
+    20.32
+   ],
+   "Height": "",
+   "Words": [
+    {
+     "Sentences": [
+      "The rows are made about 15 inches apart, the seeds dropped 1 inch asunder and 1/2 inch deep and the plantlets thinned to 6 or 8 inches."
+     ],
+     "From": {
+      "Name": "M. G. Kains, Culinary Herbs, 1912",
+      "Address": "https://www.gutenberg.org/ebooks/21414",
+      "Licence": "public domain in the United States"
+     }
+    }
+   ]
+  },
+  {
+   "ID": "cumin",
+   "Name": "Cumin",
+   "Book": "Kains 1912",
+   "Life": "",
+   "Start": "",
+   "SeedsPerFoot": "",
+   "Depth": "",
+   "DepthCM": [],
+   "Rows": "15 inches",
+   "RowsCM": [
+    38.1,
+    38.1
+   ],
+   "Apart": "",
+   "ApartCM": [],
+   "Height": "",
+   "Words": [
+    {
+     "Sentences": [
+      "As soon as the ground has become warm the seed is sown in drills about 15 inches apart where the plants are to remain.",
+      "The plants mature in about two months, when the stems are cut and dried in the shade."
+     ],
+     "From": {
+      "Name": "M. G. Kains, Culinary Herbs, 1912",
+      "Address": "https://www.gutenberg.org/ebooks/21414",
+      "Licence": "public domain in the United States"
+     }
+    }
+   ]
+  },
+  {
+   "ID": "dill-leaf",
+   "Name": "Dill",
+   "Book": "Kains 1912",
+   "Life": "",
+   "Start": "",
+   "SeedsPerFoot": "",
+   "Depth": "¼ inch",
+   "DepthCM": [
+    0.6,
+    0.6
+   ],
+   "Rows": "12 to 15 inches",
+   "RowsCM": [
+    30.48,
+    38.1
+   ],
+   "Apart": "9 to 12 inches",
+   "ApartCM": [
+    22.86,
+    30.48
+   ],
+   "Height": "",
+   "Words": [
+    {
+     "Sentences": [
+      "When three or four weeks old the seedlings are thinned to 9 inches, or even a foot apart.",
+      "It should not be covered much more than 1/4 inch."
+     ],
+     "From": {
+      "Name": "M. G. Kains, Culinary Herbs, 1912",
+      "Address": "https://www.gutenberg.org/ebooks/21414",
+      "Licence": "public domain in the United States"
+     }
+    }
+   ]
+  },
+  {
+   "ID": "nigella",
+   "Name": "Nigella (the book says fennel flower)",
+   "Book": "Kains 1912",
+   "Life": "",
+   "Start": "",
+   "SeedsPerFoot": "",
+   "Depth": "",
+   "DepthCM": [],
+   "Rows": "15 to 18 inches",
+   "RowsCM": [
+    38.1,
+    45.72
+   ],
+   "Apart": "10 to 12 inches",
+   "ApartCM": [
+    25.4,
+    30.48
+   ],
+   "Height": "",
+   "Words": [
+    {
+     "Sentences": [
+      "The drills may be 15 to 18 inches apart and the plants thinned to 10 or 12 inches asunder."
+     ],
+     "From": {
+      "Name": "M. G. Kains, Culinary Herbs, 1912",
+      "Address": "https://www.gutenberg.org/ebooks/21414",
+      "Licence": "public domain in the United States"
+     }
+    }
+   ]
+  },
+  {
+   "ID": "spearmint",
+   "Name": "Mint",
+   "Book": "Kains 1912",
+   "Life": "",
+   "Start": "",
+   "SeedsPerFoot": "",
+   "Depth": "2 inch",
+   "DepthCM": [
+    5.1,
+    5.1
+   ],
+   "Rows": "12 to 15 inches",
+   "RowsCM": [
+    30.48,
+    38.1
+   ],
+   "Apart": "6 to 12 inches",
+   "ApartCM": [
+    15.24,
+    30.48
+   ],
+   "Height": "",
+   "Words": [
+    {
+     "Sentences": [
+      "Upon an extensive scale the drills should be 2 inches deep and 12 to 15 inches apart.",
+      "Bits of the rootstocks are dropped at intervals of 6 to 12 inches in the rows and covered with a wheel hoe.",
+      "Mint will grow anywhere but does best in a moist, rich loam and partial shade."
+     ],
+     "From": {
+      "Name": "M. G. Kains, Culinary Herbs, 1912",
+      "Address": "https://www.gutenberg.org/ebooks/21414",
+      "Licence": "public domain in the United States"
+     }
+    }
+   ]
+  },
+  {
+   "ID": "parsley",
+   "Name": "Parsley",
+   "Book": "Kains 1912",
+   "Life": "",
+   "Start": "",
+   "SeedsPerFoot": "",
+   "Depth": "",
+   "DepthCM": [],
+   "Rows": "12 to 15 inches",
+   "RowsCM": [
+    30.48,
+    38.1
+   ],
+   "Apart": "",
+   "ApartCM": [],
+   "Height": "",
+   "Words": [
+    {
+     "Sentences": [
+      "The seed is very slow in germinating, often requiring four to six weeks unless soaked before sowing.",
+      "In the open ground the drills should be 12 to 15 inches apart, and the seed planted somewhat deeper and farther apart than in the presumably better-prepared seedbed or cold frame."
+     ],
+     "From": {
+      "Name": "M. G. Kains, Culinary Herbs, 1912",
+      "Address": "https://www.gutenberg.org/ebooks/21414",
+      "Licence": "public domain in the United States"
+     }
+    }
+   ]
+  },
+  {
+   "ID": "rosemary",
+   "Name": "Rosemary",
+   "Book": "Kains 1912",
+   "Life": "",
+   "Start": "",
+   "SeedsPerFoot": "",
+   "Depth": "",
+   "DepthCM": [],
+   "Rows": "18 to 24 inches",
+   "RowsCM": [
+    45.72,
+    60.96
+   ],
+   "Apart": "",
+   "ApartCM": [],
+   "Height": "",
+   "Words": [
+    {
+     "Sentences": [
+      "It does best in rather poor, light soil, especially if limy."
+     ],
+     "From": {
+      "Name": "M. G. Kains, Culinary Herbs, 1912",
+      "Address": "https://www.gutenberg.org/ebooks/21414",
+      "Licence": "public domain in the United States"
+     }
+    }
+   ]
+  },
+  {
+   "ID": "sage",
+   "Name": "Sage",
+   "Book": "Kains 1912",
+   "Life": "",
+   "Start": "",
+   "SeedsPerFoot": "",
+   "Depth": "¼ inch",
+   "DepthCM": [
+    0.6,
+    0.6
+   ],
+   "Rows": "15 inches",
+   "RowsCM": [
+    38.1,
+    38.1
+   ],
+   "Apart": "12 to 15 inches",
+   "ApartCM": [
+    30.48,
+    38.1
+   ],
+   "Height": "",
+   "Words": [
+    {
+     "Sentences": [
+      "This is sown in drills at the rate of two seeds to the inch and covered about 1/4 inch deep.",
+      "Finally, the plants should be 12 to 15 inches apart."
+     ],
+     "From": {
+      "Name": "M. G. Kains, Culinary Herbs, 1912",
+      "Address": "https://www.gutenberg.org/ebooks/21414",
+      "Licence": "public domain in the United States"
+     }
+    }
+   ]
+  },
+  {
+   "ID": "summer-savory",
+   "Name": "Savory",
+   "Book": "Kains 1912",
+   "Life": "",
+   "Start": "",
+   "SeedsPerFoot": "",
+   "Depth": "¼ inch",
+   "DepthCM": [
+    0.6,
+    0.6
+   ],
+   "Rows": "9 to 20 inches",
+   "RowsCM": [
+    22.86,
+    50.8
+   ],
+   "Apart": "",
+   "ApartCM": [],
+   "Height": "",
+   "Words": [
+    {
+     "Sentences": [
+      "As the seed is small, it must not be covered deeply; 1/4 inch is ample.",
+      "Both summer and winter savory do well on rather poor dry soils."
+     ],
+     "From": {
+      "Name": "M. G. Kains, Culinary Herbs, 1912",
+      "Address": "https://www.gutenberg.org/ebooks/21414",
+      "Licence": "public domain in the United States"
+     }
+    }
+   ]
+  },
+  {
+   "ID": "tarragon",
+   "Name": "Tarragon",
+   "Book": "Kains 1912",
+   "Life": "",
+   "Start": "",
+   "SeedsPerFoot": "",
+   "Depth": "",
+   "DepthCM": [],
+   "Rows": "18 to 24 inches",
+   "RowsCM": [
+    45.72,
+    60.96
+   ],
+   "Apart": "18 to 24 inches",
+   "ApartCM": [
+    45.72,
+    60.96
+   ],
+   "Height": "",
+   "Words": [
+    {
+     "Sentences": [
+      "As the plants spread a good deal and as they grow 15 to 18 inches tall, or even more, they should be set in rows 18 to 24 inches apart each way."
+     ],
+     "From": {
+      "Name": "M. G. Kains, Culinary Herbs, 1912",
+      "Address": "https://www.gutenberg.org/ebooks/21414",
+      "Licence": "public domain in the United States"
+     }
+    }
+   ]
+  },
+  {
+   "ID": "thyme",
+   "Name": "Thyme",
+   "Book": "Kains 1912",
+   "Life": "",
+   "Start": "",
+   "SeedsPerFoot": "",
+   "Depth": "",
+   "DepthCM": [],
+   "Rows": "",
+   "RowsCM": [],
+   "Apart": "8 to 10 inches",
+   "ApartCM": [
+    20.32,
+    25.4
+   ],
+   "Height": "",
+   "Words": [
+    {
+     "Sentences": [
+      "Thyme does best in a rather dry, moderately fertile, light soil well exposed to the sun.",
+      "Whether sown direct in the field or transplanted the plants should finally not stand closer than 8 inches--10 is preferred."
+     ],
+     "From": {
+      "Name": "M. G. Kains, Culinary Herbs, 1912",
+      "Address": "https://www.gutenberg.org/ebooks/21414",
+      "Licence": "public domain in the United States"
+     }
+    }
+   ]
+  }
+ ],
+ "Seeds": [
+  {
+   "ID": "catnip",
+   "Name": "Catnip",
+   "Seeds": 3400
+  },
+  {
+   "ID": "sage",
+   "Name": "Sage",
+   "Seeds": 7000
+  },
+  {
+   "ID": "caraway",
+   "Name": "Caraway",
+   "Seeds": 10000
+  },
+  {
+   "ID": "basil",
+   "Name": "Basil",
+   "Seeds": 23000
+  },
+  {
+   "ID": "dill-seed",
+   "Name": "Dill",
+   "Seeds": 25000
+  },
+  {
+   "ID": "summer-savory",
+   "Name": "Summer savory",
+   "Seeds": 42500
+  },
+  {
+   "ID": "lemon-balm",
+   "Name": "Balm",
+   "Seeds": 50000
+  },
+  {
+   "ID": "winter-savory",
+   "Name": "Winter savory",
+   "Seeds": 70000
+  },
+  {
+   "ID": "marjoram",
+   "Name": "Annual marjoram",
+   "Seeds": 113000
+  },
+  {
+   "ID": "thyme",
+   "Name": "Thyme",
+   "Seeds": 170000
+  },
+  {
+   "ID": "marjoram-perennial",
+   "Name": "Perennial marjoram",
+   "Seeds": 340000
+  }
+ ]
+}

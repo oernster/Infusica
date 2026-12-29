@@ -1,0 +1,833 @@
+{
+ "tools": {
+  "shares": {
+   "formula": "share of each in % = its mass / sum of the masses x 100",
+   "domain": "one part or more, each mass 0 g or above, sum above 0",
+   "refuses": [
+    "a negative mass",
+    "a sum of 0",
+    "an empty mass (it is asked for, never taken as 0)"
+   ],
+   "rounding": "show one decimal; show the residual 100 - sum of the shown shares"
+  },
+  "scale": {
+   "formula": "new mass = old mass x wanted total / old total",
+   "domain": "wanted total above 0, old total above 0",
+   "refuses": [
+    "a wanted total of 0 or below",
+    "an old total of 0"
+   ]
+  },
+  "percentages": {
+   "formula": "mass = share / 100 x wanted total; allowed only if the shares sum to 100 within 0.05",
+   "domain": "each share 0 to 100",
+   "refuses": [
+    "shares whose sum is not 100: the difference is shown, nothing is stretched unasked",
+    "a negative share"
+   ]
+  },
+  "dry-matter": {
+   "formula": "fresh mass / dried mass = (100 - water of the dried) / (100 - water of the fresh)",
+   "domain": "both waters 0 to below 100, water of the dried below that of the fresh",
+   "refuses": [
+    "water of 100",
+    "dried wetter than fresh",
+    "an ingredient without both figures in one food table"
+   ],
+   "note": "of dry matter only; says nothing of flavour"
+  },
+  "drying-loss": {
+   "formula": "mass after = mass before x (100 - water before) / (100 - water after)",
+   "domain": "water after not above water before, both below 100",
+   "refuses": [
+    "water after above water before"
+   ]
+  },
+  "spoon": {
+   "formula": "grams = spoons x grams of one spoon in USDA's table for that spice in that form; US spoon of 4.92892159375 mL",
+   "domain": "a spice and form with a row in spoon_weights.json",
+   "refuses": [
+    "any spice or form without a row"
+   ],
+   "note": "one weighing or a few by USDA; approximate; a metric 5 mL spoon holds 1.0144 times as much"
+  },
+  "sphere": {
+   "formula": "surface / volume = 6 / d; surface of one gram = 6 / (density x d)",
+   "domain": "d above 0",
+   "refuses": [
+    "d of 0 or below",
+    "surface of a gram without a density"
+   ],
+   "note": "ideal balls, all alike; real powder is rougher and mixed"
+  },
+  "heat-units": {
+   "formula": "SHU = 16.1 x (capsaicin + dihydrocapsaicin) + 9.3 x nordihydrocapsaicin, all in mg per kg of dry fruit",
+   "domain": "contents 0 or above, on dry mass",
+   "refuses": [
+    "contents on fresh mass unless the water is given too",
+    "negative contents"
+   ],
+   "note": "the coefficients of PMC6269802; other papers use 16 or 15, for all or for capsaicin alone, so the conversion is a convention"
+  },
+  "heat-of-a-mixture": {
+   "formula": "SHU of a blend = sum of (mass x SHU) / sum of masses",
+   "domain": "every hot part with a figure on the same basis; mild parts 0",
+   "refuses": [
+    "a hot part without a figure",
+    "pepper, ginger, mustard or Sichuan pepper given an SHU"
+   ],
+   "note": "arithmetic of the capsaicinoid content, not of what a tongue feels"
+  },
+  "sphere-release": {
+   "formula": "share released = 1 - 6/pi^2 x sum over n of exp(-D n^2 pi^2 t / r^2) / n^2",
+   "domain": "D, t, r above 0; ideal ball, evenly filled, in much well stirred water that holds none at first; D the same everywhere",
+   "refuses": [
+    "D, r of 0 or below",
+    "t below 0"
+   ],
+   "note": "Fick's law, an idealised case; never a steeping time"
+  },
+  "sheet-release": {
+   "formula": "share released = 1 - 8/pi^2 x sum over n from 0 of exp(-D (2n+1)^2 pi^2 t / L^2) / (2n+1)^2, L the whole thickness",
+   "domain": "as the ball, a flat sheet leaving by both faces",
+   "refuses": [
+    "D, L of 0 or below",
+    "t below 0"
+   ],
+   "note": "stands for a leaf"
+  },
+  "between-oil-and-water": {
+   "formula": "share in the oil = K V_oil / (K V_oil + V_water), K = 10^logP",
+   "domain": "volumes above 0",
+   "refuses": [
+    "both volumes 0"
+   ],
+   "note": "logP is between octanol and water, computed by PubChem (XLogP3), so kitchen oil is only like it; at rest, at one temperature"
+  },
+  "temperature": {
+   "formula": "F = C x 9/5 + 32; K = C + 273.15",
+   "domain": "not below -273.15 C",
+   "refuses": [
+    "below absolute zero"
+   ]
+  },
+  "mass-and-volume": {
+   "formula": "1 oz = 28.349523125 g; 1 lb = 453.59237 g; US cup 236.5882365 mL, US tablespoon 14.78676478125 mL, US teaspoon 4.92892159375 mL; metric spoon 5 mL and 15 mL; imperial pint 568.26125 mL",
+   "domain": "0 or above",
+   "refuses": [
+    "mass to volume without a density for that very form"
+   ]
+  },
+  "cost": {
+   "formula": "cost = sum of (mass used x price of the pack / mass in the pack)",
+   "domain": "prices and packs typed by the reader",
+   "refuses": [
+    "a pack of 0 g",
+    "two currencies in one sum"
+   ]
+  }
+ },
+ "cases": [
+  {
+   "tool": "shares",
+   "given": {
+    "grams": [
+     20,
+     10,
+     10
+    ]
+   },
+   "result": [
+    50.0,
+    25.0,
+    25.0
+   ],
+   "unit": "%",
+   "largest_gap_between_routes": 0.0,
+   "note": "the plan's example: right"
+  },
+  {
+   "tool": "scale",
+   "given": {
+    "grams": [
+     20,
+     10,
+     10
+    ],
+    "wanted_g": 100
+   },
+   "result": [
+    50.0,
+    25.0,
+    25.0
+   ],
+   "unit": "g",
+   "largest_gap_between_routes": 0.0,
+   "note": "the plan's example: right"
+  },
+  {
+   "tool": "shares",
+   "given": {
+    "grams": [
+     12.5,
+     7.5,
+     3,
+     2
+    ]
+   },
+   "result": [
+    50.0,
+    30.0,
+    12.0,
+    8.0
+   ],
+   "unit": "%",
+   "largest_gap_between_routes": 0.0
+  },
+  {
+   "tool": "scale",
+   "given": {
+    "grams": [
+     12.5,
+     7.5,
+     3,
+     2
+    ],
+    "wanted_g": 60
+   },
+   "result": [
+    30.0,
+    18.0,
+    7.2,
+    4.8
+   ],
+   "unit": "g",
+   "largest_gap_between_routes": 8.881784197001252e-16
+  },
+  {
+   "tool": "shares",
+   "given": {
+    "grams": [
+     1,
+     1,
+     1
+    ]
+   },
+   "result": [
+    33.3333333333,
+    33.3333333333,
+    33.3333333333
+   ],
+   "unit": "%",
+   "largest_gap_between_routes": 7.105427357601002e-15
+  },
+  {
+   "tool": "scale",
+   "given": {
+    "grams": [
+     1,
+     1,
+     1
+    ],
+    "wanted_g": 10
+   },
+   "result": [
+    3.33333333333,
+    3.33333333333,
+    3.33333333333
+   ],
+   "unit": "g",
+   "largest_gap_between_routes": 4.440892098500626e-16
+  },
+  {
+   "tool": "shares",
+   "given": {
+    "grams": [
+     1,
+     1,
+     1
+    ],
+    "shown_with_decimals": 1,
+    "ask": "residual after rounding"
+   },
+   "result": 0.1,
+   "unit": "%",
+   "largest_gap_between_routes": 8.520961713998076e-15,
+   "note": "33.3 three times leaves 0.1: shown, not hidden"
+  },
+  {
+   "tool": "percentages",
+   "given": {
+    "shares": [
+     50,
+     25,
+     25
+    ],
+    "wanted_g": 80
+   },
+   "result": [
+    40.0,
+    20.0,
+    20.0
+   ],
+   "unit": "g",
+   "largest_gap_between_routes": 0.0
+  },
+  {
+   "tool": "percentages",
+   "given": {
+    "shares": [
+     62.5,
+     30,
+     7.5
+    ],
+    "wanted_g": 24
+   },
+   "result": [
+    15.0,
+    7.2,
+    1.8
+   ],
+   "unit": "g",
+   "largest_gap_between_routes": 0.0
+  },
+  {
+   "tool": "percentages",
+   "given": {
+    "shares": [
+     33.3,
+     33.3,
+     33.4
+    ],
+    "wanted_g": 150
+   },
+   "result": [
+    49.95,
+    49.95,
+    50.1
+   ],
+   "unit": "g",
+   "largest_gap_between_routes": 0.0
+  },
+  {
+   "tool": "dry-matter",
+   "given": {
+    "kind": "basil",
+    "water_fresh": "92.06",
+    "water_dried": "10.35",
+    "table": "USDA SR Legacy"
+   },
+   "result": 11.2909319899,
+   "unit": "g fresh for 1 g dried",
+   "largest_gap_between_routes": 5.329070518200751e-15
+  },
+  {
+   "tool": "dry-matter",
+   "given": {
+    "kind": "thyme",
+    "water_fresh": "65.11",
+    "water_dried": "7.79",
+    "table": "USDA SR Legacy"
+   },
+   "result": 2.64287761536,
+   "unit": "g fresh for 1 g dried",
+   "largest_gap_between_routes": 0.0
+  },
+  {
+   "tool": "dry-matter",
+   "given": {
+    "kind": "coriander leaf",
+    "water_fresh": "92.21",
+    "water_dried": "7.3",
+    "table": "USDA SR Legacy"
+   },
+   "result": 11.8998716303,
+   "unit": "g fresh for 1 g dried",
+   "largest_gap_between_routes": 1.2434497875801753e-14
+  },
+  {
+   "tool": "dry-matter",
+   "given": {
+    "kind": "rosemary",
+    "water_fresh": "67.77",
+    "water_dried": "9.31",
+    "table": "USDA SR Legacy"
+   },
+   "result": 2.81383803909,
+   "unit": "g fresh for 1 g dried",
+   "largest_gap_between_routes": 0.0
+  },
+  {
+   "tool": "drying-loss",
+   "given": {
+    "grams": 250,
+    "water_before": "80",
+    "water_after": "10"
+   },
+   "result": 55.5555555556,
+   "unit": "g",
+   "largest_gap_between_routes": 0.0
+  },
+  {
+   "tool": "drying-loss",
+   "given": {
+    "grams": 100,
+    "water_before": "92.06",
+    "water_after": "10.35"
+   },
+   "result": 8.85666480759,
+   "unit": "g",
+   "largest_gap_between_routes": 1.7763568394002505e-15
+  },
+  {
+   "tool": "drying-loss",
+   "given": {
+    "grams": 30,
+    "water_before": "60",
+    "water_after": "12"
+   },
+   "result": 13.6363636364,
+   "unit": "g",
+   "largest_gap_between_routes": 0.0
+  },
+  {
+   "tool": "spoon",
+   "given": {
+    "spoons": "2",
+    "grams_of_one": "2.1",
+    "row": "cumin, whole"
+   },
+   "result": 4.2,
+   "unit": "g",
+   "largest_gap_between_routes": 0.0
+  },
+  {
+   "tool": "spoon",
+   "given": {
+    "spoons": "0.5",
+    "grams_of_one": "3",
+    "row": "turmeric, ground"
+   },
+   "result": 1.5,
+   "unit": "g",
+   "largest_gap_between_routes": 0.0
+  },
+  {
+   "tool": "spoon",
+   "given": {
+    "spoons": "1.5",
+    "grams_of_one": "0.7",
+    "row": "basil, leaves"
+   },
+   "result": 1.05,
+   "unit": "g",
+   "largest_gap_between_routes": 2.220446049250313e-16
+  },
+  {
+   "tool": "sphere",
+   "given": {
+    "d_mm": "5"
+   },
+   "result": 1.2,
+   "unit": "per mm",
+   "largest_gap_between_routes": 0.0
+  },
+  {
+   "tool": "sphere",
+   "given": {
+    "d_mm": "1"
+   },
+   "result": 6.0,
+   "unit": "per mm",
+   "largest_gap_between_routes": 0.0
+  },
+  {
+   "tool": "sphere",
+   "given": {
+    "d_mm": "0.2"
+   },
+   "result": 30.0,
+   "unit": "per mm",
+   "largest_gap_between_routes": 0.0
+  },
+  {
+   "tool": "sphere",
+   "given": {
+    "d_mm": "5",
+    "density_g_per_cm3": "1.2"
+   },
+   "result": 10.0,
+   "unit": "cm2 per g",
+   "largest_gap_between_routes": 0.0,
+   "note": "the density is a made-up example, not a figure of any spice"
+  },
+  {
+   "tool": "sphere",
+   "given": {
+    "d_mm": "0.5",
+    "density_g_per_cm3": "1.2"
+   },
+   "result": 100.0,
+   "unit": "cm2 per g",
+   "largest_gap_between_routes": 0.0,
+   "note": "the density is a made-up example, not a figure of any spice"
+  },
+  {
+   "tool": "sphere",
+   "given": {
+    "d_mm": "0.05",
+    "density_g_per_cm3": "1.2"
+   },
+   "result": 1000.0,
+   "unit": "cm2 per g",
+   "largest_gap_between_routes": 1.1368683772161603e-13,
+   "note": "the density is a made-up example, not a figure of any spice"
+  },
+  {
+   "tool": "heat-units",
+   "given": {
+    "sample": "De árbol",
+    "capsaicin_mg_per_g": "5.22",
+    "dihydrocapsaicin_mg_per_g": "6.25",
+    "nordihydrocapsaicin_mg_per_g": "1.07",
+    "basis": "dry"
+   },
+   "result": 194618.0,
+   "unit": "SHU",
+   "largest_gap_between_routes": 0.0,
+   "note": "the paper prints 194591.9; ours differs by 0.01%, as its contents are rounded"
+  },
+  {
+   "tool": "heat-units",
+   "given": {
+    "sample": "Jalapeño cv. Don Julio",
+    "capsaicin_mg_per_g": "8.03",
+    "dihydrocapsaicin_mg_per_g": "9.39",
+    "nordihydrocapsaicin_mg_per_g": "2.48",
+    "basis": "dry"
+   },
+   "result": 303526.0,
+   "unit": "SHU",
+   "largest_gap_between_routes": 0.0,
+   "note": "the paper prints 303602.5; ours differs by -0.03%, as its contents are rounded"
+  },
+  {
+   "tool": "heat-units",
+   "given": {
+    "sample": "Ancho cv. Don Matias",
+    "capsaicin_mg_per_g": "0.29",
+    "dihydrocapsaicin_mg_per_g": "0.77",
+    "nordihydrocapsaicin_mg_per_g": "0.25",
+    "basis": "dry"
+   },
+   "result": 19391.0,
+   "unit": "SHU",
+   "largest_gap_between_routes": 0.0,
+   "note": "the paper prints 19335.7; ours differs by 0.29%, as its contents are rounded"
+  },
+  {
+   "tool": "heat-units",
+   "given": {
+    "sample": "Chiltepín",
+    "capsaicin_mg_per_g": "15.36",
+    "dihydrocapsaicin_mg_per_g": "13.39",
+    "nordihydrocapsaicin_mg_per_g": "2.17",
+    "basis": "dry"
+   },
+   "result": 483056.0,
+   "unit": "SHU",
+   "largest_gap_between_routes": 0.0,
+   "note": "the paper prints 483089.3; ours differs by -0.01%, as its contents are rounded"
+  },
+  {
+   "tool": "heat-of-a-mixture",
+   "given": {
+    "grams": [
+     90,
+     10
+    ],
+    "SHU": [
+     0,
+     30000
+    ]
+   },
+   "result": 3000.0,
+   "unit": "SHU",
+   "largest_gap_between_routes": 0.0
+  },
+  {
+   "tool": "heat-of-a-mixture",
+   "given": {
+    "grams": [
+     50,
+     30,
+     20
+    ],
+    "SHU": [
+     0,
+     0,
+     194591.9
+    ]
+   },
+   "result": 38918.38,
+   "unit": "SHU",
+   "largest_gap_between_routes": 0.0
+  },
+  {
+   "tool": "heat-of-a-mixture",
+   "given": {
+    "grams": [
+     1,
+     1
+    ],
+    "SHU": [
+     2500,
+     50000
+    ]
+   },
+   "result": 26250.0,
+   "unit": "SHU",
+   "largest_gap_between_routes": 0.0
+  },
+  {
+   "tool": "sphere-release",
+   "given": {
+    "D_m2_per_s": "5e-10",
+    "d_mm": "0.5",
+    "t_s": 60
+   },
+   "result": 0.994673762749,
+   "unit": "share",
+   "largest_gap_between_routes": 1.1102230246251565e-16,
+   "note": "D is an example of the size known for small molecules in water, not a measured figure for a spice"
+  },
+  {
+   "tool": "sphere-release",
+   "given": {
+    "D_m2_per_s": "5e-10",
+    "d_mm": "0.5",
+    "t_s": 300
+   },
+   "result": 0.999999999969,
+   "unit": "share",
+   "largest_gap_between_routes": 2.220446049250313e-16,
+   "note": "D is an example of the size known for small molecules in water, not a measured figure for a spice"
+  },
+  {
+   "tool": "sphere-release",
+   "given": {
+    "D_m2_per_s": "5e-10",
+    "d_mm": "2",
+    "t_s": 300
+   },
+   "result": 0.861266354866,
+   "unit": "share",
+   "largest_gap_between_routes": 2.220446049250313e-16,
+   "note": "D is an example of the size known for small molecules in water, not a measured figure for a spice"
+  },
+  {
+   "tool": "sphere-release",
+   "given": {
+    "D_m2_per_s": "5e-10",
+    "d_mm": "2",
+    "t_s": 3600
+   },
+   "result": 0.999999988292,
+   "unit": "share",
+   "largest_gap_between_routes": 2.220446049250313e-16,
+   "note": "D is an example of the size known for small molecules in water, not a measured figure for a spice"
+  },
+  {
+   "tool": "sheet-release",
+   "given": {
+    "D_m2_per_s": "5e-10",
+    "thickness_mm": "0.2",
+    "t_s": 10
+   },
+   "result": 0.763950330744,
+   "unit": "share",
+   "largest_gap_between_routes": 0.0
+  },
+  {
+   "tool": "sheet-release",
+   "given": {
+    "D_m2_per_s": "5e-10",
+    "thickness_mm": "0.2",
+    "t_s": 60
+   },
+   "result": 0.999505627626,
+   "unit": "share",
+   "largest_gap_between_routes": 3.3306690738754696e-16
+  },
+  {
+   "tool": "sheet-release",
+   "given": {
+    "D_m2_per_s": "5e-10",
+    "thickness_mm": "1",
+    "t_s": 300
+   },
+   "result": 0.815564983541,
+   "unit": "share",
+   "largest_gap_between_routes": 0.0
+  },
+  {
+   "tool": "between-oil-and-water",
+   "given": {
+    "logP": "3",
+    "oil_mL": 10,
+    "water_mL": 1000
+   },
+   "result": 0.909090909091,
+   "unit": "share in the oil",
+   "largest_gap_between_routes": 0.0
+  },
+  {
+   "tool": "between-oil-and-water",
+   "given": {
+    "logP": "1",
+    "oil_mL": 10,
+    "water_mL": 1000
+   },
+   "result": 0.0909090909091,
+   "unit": "share in the oil",
+   "largest_gap_between_routes": 0.0
+  },
+  {
+   "tool": "between-oil-and-water",
+   "given": {
+    "logP": "0",
+    "oil_mL": 10,
+    "water_mL": 1000
+   },
+   "result": 0.00990099009901,
+   "unit": "share in the oil",
+   "largest_gap_between_routes": 0.0
+  },
+  {
+   "tool": "between-oil-and-water",
+   "given": {
+    "logP": "3",
+    "oil_mL": 100,
+    "water_mL": 100
+   },
+   "result": 0.999000999001,
+   "unit": "share in the oil",
+   "largest_gap_between_routes": 1.1102230246251565e-16
+  },
+  {
+   "tool": "temperature",
+   "given": {
+    "C": -40
+   },
+   "result": -40.0,
+   "unit": "F",
+   "largest_gap_between_routes": 0.0
+  },
+  {
+   "tool": "temperature",
+   "given": {
+    "C": 100
+   },
+   "result": 212.0,
+   "unit": "F",
+   "largest_gap_between_routes": 0.0
+  },
+  {
+   "tool": "temperature",
+   "given": {
+    "C": 180
+   },
+   "result": 356.0,
+   "unit": "F",
+   "largest_gap_between_routes": 0.0
+  },
+  {
+   "tool": "mass-and-volume",
+   "given": {
+    "oz": 2.5
+   },
+   "result": 70.8738078125,
+   "unit": "g",
+   "largest_gap_between_routes": 0.0
+  },
+  {
+   "tool": "mass-and-volume",
+   "given": {
+    "US_teaspoons": 3
+   },
+   "result": 14.7867647812,
+   "unit": "mL",
+   "largest_gap_between_routes": 0.0
+  },
+  {
+   "tool": "mass-and-volume",
+   "given": {
+    "US_cups": 1
+   },
+   "result": 236.5882365,
+   "unit": "mL",
+   "largest_gap_between_routes": 2.842170943040401e-14,
+   "note": "a US gallon is 231 cubic inches"
+  },
+  {
+   "tool": "cost",
+   "given": {
+    "grams_price_pack": [
+     [
+      20,
+      2.4,
+      100
+     ],
+     [
+      10,
+      1.95,
+      50
+     ],
+     [
+      10,
+      1.1,
+      40
+     ]
+    ]
+   },
+   "result": 1.145,
+   "unit": "in the reader's own currency",
+   "largest_gap_between_routes": 0.0
+  },
+  {
+   "tool": "cost",
+   "given": {
+    "grams_price_pack": [
+     [
+      5,
+      3,
+      30
+     ]
+    ]
+   },
+   "result": 0.5,
+   "unit": "in the reader's own currency",
+   "largest_gap_between_routes": 0.0
+  },
+  {
+   "tool": "cost",
+   "given": {
+    "grams_price_pack": [
+     [
+      2,
+      4.5,
+      1
+     ],
+     [
+      100,
+      1.2,
+      500
+     ]
+    ]
+   },
+   "result": 9.24,
+   "unit": "in the reader's own currency",
+   "largest_gap_between_routes": 0.0
+  }
+ ]
+}

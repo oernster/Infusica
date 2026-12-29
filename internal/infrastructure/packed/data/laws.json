@@ -1,0 +1,80 @@
+{
+ "Label": [
+  "Allspice",
+  "Anise",
+  "Basil",
+  "Bay leaves",
+  "Caraway seed",
+  "Cardamon",
+  "Celery seed",
+  "Chervil",
+  "Cinnamon",
+  "Cloves",
+  "Coriander",
+  "Cumin seed",
+  "Dill seed",
+  "Fennel seed",
+  "Fenugreek",
+  "Ginger",
+  "Horseradish",
+  "Mace",
+  "Marjoram",
+  "Mustard flour",
+  "Nutmeg",
+  "Oregano",
+  "Paprika",
+  "Parsley",
+  "Black pepper",
+  "White pepper",
+  "Red pepper",
+  "Rosemary",
+  "Saffron",
+  "Sage",
+  "Savory",
+  "Star aniseed",
+  "Tarragon",
+  "Thyme",
+  "Turmeric"
+ ],
+ "Allergens": [
+  "celery",
+  "cereals containing gluten (such as wheat, rye, barley and oats)",
+  "crustaceans (such as prawns, crabs and lobsters)",
+  "eggs",
+  "fish",
+  "lupin",
+  "milk",
+  "molluscs (such as mussels and oysters)",
+  "mustard",
+  "peanuts",
+  "sesame",
+  "soybeans",
+  "sulphur dioxide and sulphites (at a concentration of more than ten parts per million)",
+  "tree nuts (such as almonds, hazelnuts, walnuts, brazil nuts, cashews, pecans, pistachios and macadamia nuts)"
+ ],
+ "UK": [
+  "label-uk"
+ ],
+ "Days": [
+  [
+   "oil",
+   "updated February 26, 2026; reviewed December 18, 2026"
+  ],
+  [
+   "fridge",
+   "Crown copyright 2017"
+  ],
+  [
+   "freezer",
+   "Crown copyright 2017"
+  ],
+  [
+   "germs",
+   "as in force when read"
+  ],
+  [
+   "lead",
+   "first July 30, 2024; last added to December 14, 2026"
+  ]
+ ]
+}

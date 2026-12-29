@@ -1,0 +1,8 @@
+{
+  "id": "infusica",
+  "name": "Infusica",
+  "description": "A companion to herbs and spices: the plants and their names, blends, chillies, smell and science, a herb garden, places and harvests, whole recipes, history, any two side by side and a small laboratory.",
+  "application": "infusica",
+  "qtfb": true,
+  "supportsRotation": true
+}

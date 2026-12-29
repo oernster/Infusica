@@ -1,0 +1,6511 @@
+[
+ {
+  "ID": "pmc6269802-t1",
+  "Name": "Mexican chillies grown without heat stress",
+  "Table": "Table 1",
+  "Basis": "dry weight",
+  "Heads": [
+   "nordihydrocapsaicin",
+   "capsaicin",
+   "dihydrocapsaicin",
+   "homocapsaicin",
+   "homodihydrocapsaicin",
+   "capsaicinoids, sum",
+   "heat worked out"
+  ],
+  "From": {
+   "Name": "Alberto González-Zamora and others, Molecules, 2013 (PMC6269802)",
+   "Address": "https://europepmc.org/article/PMC/PMC6269802",
+   "Licence": "CC BY 3.0"
+  },
+  "Rows": [
+   {
+    "Of": "Ancho cv. Don Matias",
+    "Cells": [
+     {
+      "Printed": "0.25 ± 0.01 ab",
+      "Known": true,
+      "Value": 0.25,
+      "Spread": 0.01,
+      "Unit": "mg/g"
+     },
+     {
+      "Printed": "0.29 ± 0.03 a",
+      "Known": true,
+      "Value": 0.29,
+      "Spread": 0.03,
+      "Unit": "mg/g"
+     },
+     {
+      "Printed": "0.77 ± 0.04 a",
+      "Known": true,
+      "Value": 0.77,
+      "Spread": 0.04,
+      "Unit": "mg/g"
+     },
+     {
+      "Printed": "ND",
+      "Known": false,
+      "Value": 0,
+      "Spread": 0,
+      "Unit": "mg/g"
+     },
+     {
+      "Printed": "0.58 ± 0.12",
+      "Known": true,
+      "Value": 0.58,
+      "Spread": 0.12,
+      "Unit": "mg/g"
+     },
+     {
+      "Printed": "1.88 ± 0.05 a",
+      "Known": true,
+      "Value": 1.88,
+      "Spread": 0.05,
+      "Unit": "mg/g"
+     },
+     {
+      "Printed": "19,335.7 ± 1,133.7 a",
+      "Known": true,
+      "Value": 19335.7,
+      "Spread": 1133.7,
+      "Unit": "SHU"
+     }
+    ]
+   },
+   {
+    "Of": "De árbol",
+    "Cells": [
+     {
+      "Printed": "1.07 ± 0.01 c",
+      "Known": true,
+      "Value": 1.07,
+      "Spread": 0.01,
+      "Unit": "mg/g"
+     },
+     {
+      "Printed": "5.22 ± 0.16 b",
+      "Known": true,
+      "Value": 5.22,
+      "Spread": 0.16,
+      "Unit": "mg/g"
+     },
+     {
+      "Printed": "6.25 ± 0.30 c",
+      "Known": true,
+      "Value": 6.25,
+      "Spread": 0.3,
+      "Unit": "mg/g"
+     },
+     {
+      "Printed": "0.13 ± 0.11",
+      "Known": true,
+      "Value": 0.13,
+      "Spread": 0.11,
+      "Unit": "mg/g"
+     },
+     {
+      "Printed": "1.29 ± 0.77",
+      "Known": true,
+      "Value": 1.29,
+      "Spread": 0.77,
+      "Unit": "mg/g"
+     },
+     {
+      "Printed": "13.96 ± 0.29 c",
+      "Known": true,
+      "Value": 13.96,
+      "Spread": 0.29,
+      "Unit": "mg/g"
+     },
+     {
+      "Printed": "194,591.9 ± 6,852.6 c",
+      "Known": true,
+      "Value": 194591.9,
+      "Spread": 6852.6,
+      "Unit": "SHU"
+     }
+    ]
+   },
+   {
+    "Of": "Bell pepper cv. Cardinal",
+    "Cells": [
+     {
+      "Printed": "ND",
+      "Known": false,
+      "Value": 0,
+      "Spread": 0,
+      "Unit": "mg/g"
+     },
+     {
+      "Printed": "ND",
+      "Known": false,
+      "Value": 0,
+      "Spread": 0,
+      "Unit": "mg/g"
+     },
+     {
+      "Printed": "ND",
+      "Known": false,
+      "Value": 0,
+      "Spread": 0,
+      "Unit": "mg/g"
+     },
+     {
+      "Printed": "ND",
+      "Known": false,
+      "Value": 0,
+      "Spread": 0,
+      "Unit": "mg/g"
+     },
+     {
+      "Printed": "ND",
+      "Known": false,
+      "Value": 0,
+      "Spread": 0,
+      "Unit": "mg/g"
+     },
+     {
+      "Printed": "ND",
+      "Known": false,
+      "Value": 0,
+      "Spread": 0,
+      "Unit": "mg/g"
+     },
+     {
+      "Printed": "ND",
+      "Known": false,
+      "Value": 0,
+      "Spread": 0,
+      "Unit": "SHU"
+     }
+    ]
+   },
+   {
+    "Of": "Chiltepín",
+    "Cells": [
+     {
+      "Printed": "2.17 ± 0.21 d",
+      "Known": true,
+      "Value": 2.17,
+      "Spread": 0.21,
+      "Unit": "mg/g"
+     },
+     {
+      "Printed": "15.36 ± 1.67 d",
+      "Known": true,
+      "Value": 15.36,
+      "Spread": 1.67,
+      "Unit": "mg/g"
+     },
+     {
+      "Printed": "13.39 ± 1.60 e",
+      "Known": true,
+      "Value": 13.39,
+      "Spread": 1.6,
+      "Unit": "mg/g"
+     },
+     {
+      "Printed": "0.22 ± 0.07",
+      "Known": true,
+      "Value": 0.22,
+      "Spread": 0.07,
+      "Unit": "mg/g"
+     },
+     {
+      "Printed": "0.69 ± 0.19",
+      "Known": true,
+      "Value": 0.69,
+      "Spread": 0.19,
+      "Unit": "mg/g"
+     },
+     {
+      "Printed": "31.84 ± 0.75 e",
+      "Known": true,
+      "Value": 31.84,
+      "Spread": 0.75,
+      "Unit": "mg/g"
+     },
+     {
+      "Printed": "483,089.3 ± 54,336.8 e",
+      "Known": true,
+      "Value": 483089.3,
+      "Spread": 54336.8,
+      "Unit": "SHU"
+     }
+    ]
+   },
+   {
+    "Of": "Guajillo cv. San Luis",
+    "Cells": [
+     {
+      "Printed": "0.12 ± 0.03 a",
+      "Known": true,
+      "Value": 0.12,
+      "Spread": 0.03,
+      "Unit": "mg/g"
+     },
+     {
+      "Printed": "0.17 ± 0.01 a",
+      "Known": true,
+      "Value": 0.17,
+      "Spread": 0.01,
+      "Unit": "mg/g"
+     },
+     {
+      "Printed": "0.61 ± 0.11 a",
+      "Known": true,
+      "Value": 0.61,
+      "Spread": 0.11,
+      "Unit": "mg/g"
+     },
+     {
+      "Printed": "ND",
+      "Known": false,
+      "Value": 0,
+      "Spread": 0,
+      "Unit": "mg/g"
+     },
+     {
+      "Printed": "0.56 ± 0.16",
+      "Known": true,
+      "Value": 0.56,
+      "Spread": 0.16,
+      "Unit": "mg/g"
+     },
+     {
+      "Printed": "1.46 ± 0.08 a",
+      "Known": true,
+      "Value": 1.46,
+      "Spread": 0.08,
+      "Unit": "mg/g"
+     },
+     {
+      "Printed": "13,704.8 ± 2,275.7 a",
+      "Known": true,
+      "Value": 13704.8,
+      "Spread": 2275.7,
+      "Unit": "SHU"
+     }
+    ]
+   },
+   {
+    "Of": "Jalapeño cv. Don Julio",
+    "Cells": [
+     {
+      "Printed": "2.48 ± 0.28 d",
+      "Known": true,
+      "Value": 2.48,
+      "Spread": 0.28,
+      "Unit": "mg/g"
+     },
+     {
+      "Printed": "8.03 ± 0.37 c",
+      "Known": true,
+      "Value": 8.03,
+      "Spread": 0.37,
+      "Unit": "mg/g"
+     },
+     {
+      "Printed": "9.39 ± 0.41 d",
+      "Known": true,
+      "Value": 9.39,
+      "Spread": 0.41,
+      "Unit": "mg/g"
+     },
+     {
+      "Printed": "0.16 ± 0.13",
+      "Known": true,
+      "Value": 0.16,
+      "Spread": 0.13,
+      "Unit": "mg/g"
+     },
+     {
+      "Printed": "0.97 ± 0.14",
+      "Known": true,
+      "Value": 0.97,
+      "Spread": 0.14,
+      "Unit": "mg/g"
+     },
+     {
+      "Printed": "21.03 ± 0.27 d",
+      "Known": true,
+      "Value": 21.03,
+      "Spread": 0.27,
+      "Unit": "mg/g"
+     },
+     {
+      "Printed": "303,602.5 ± 8,722.0 d",
+      "Known": true,
+      "Value": 303602.5,
+      "Spread": 8722.0,
+      "Unit": "SHU"
+     }
+    ]
+   },
+   {
+    "Of": "Puya",
+    "Cells": [
+     {
+      "Printed": "0.55 ± 0.06 b",
+      "Known": true,
+      "Value": 0.55,
+      "Spread": 0.06,
+      "Unit": "mg/g"
+     },
+     {
+      "Printed": "1.18 ± 0.07 a",
+      "Known": true,
+      "Value": 1.18,
+      "Spread": 0.07,
+      "Unit": "mg/g"
+     },
+     {
+      "Printed": "2.32 ± 0.22 ab",
+      "Known": true,
+      "Value": 2.32,
+      "Spread": 0.22,
+      "Unit": "mg/g"
+     },
+     {
+      "Printed": "0.08 ± 0.01",
+      "Known": true,
+      "Value": 0.08,
+      "Spread": 0.01,
+      "Unit": "mg/g"
+     },
+     {
+      "Printed": "0.68 ± 0.04",
+      "Known": true,
+      "Value": 0.68,
+      "Spread": 0.04,
+      "Unit": "mg/g"
+     },
+     {
+      "Printed": "4.80 ± 0.08 ab",
+      "Known": true,
+      "Value": 4.8,
+      "Spread": 0.08,
+      "Unit": "mg/g"
+     },
+     {
+      "Printed": "61,526.0 ± 5,117.4 ab",
+      "Known": true,
+      "Value": 61526.0,
+      "Spread": 5117.4,
+      "Unit": "SHU"
+     }
+    ]
+   },
+   {
+    "Of": "Serrano cv. Don Diego",
+    "Cells": [
+     {
+      "Printed": "0.53 ± 0.04 b",
+      "Known": true,
+      "Value": 0.53,
+      "Spread": 0.04,
+      "Unit": "mg/g"
+     },
+     {
+      "Printed": "1.52 ± 0.01 a",
+      "Known": true,
+      "Value": 1.52,
+      "Spread": 0.01,
+      "Unit": "mg/g"
+     },
+     {
+      "Printed": "3.54 ± 0.01 b",
+      "Known": true,
+      "Value": 3.54,
+      "Spread": 0.01,
+      "Unit": "mg/g"
+     },
+     {
+      "Printed": "ND",
+      "Known": false,
+      "Value": 0,
+      "Spread": 0,
+      "Unit": "mg/g"
+     },
+     {
+      "Printed": "0.64 ± 0.09",
+      "Known": true,
+      "Value": 0.64,
+      "Spread": 0.09,
+      "Unit": "mg/g"
+     },
+     {
+      "Printed": "6.25 ± 0.04 b",
+      "Known": true,
+      "Value": 6.25,
+      "Spread": 0.04,
+      "Unit": "mg/g"
+     },
+     {
+      "Printed": "86,427.2 ± 635.4 b",
+      "Known": true,
+      "Value": 86427.2,
+      "Spread": 635.4,
+      "Unit": "SHU"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "ID": "pmc7600935-t1",
+  "Name": "Piperine in 160 ground black peppers",
+  "Table": "Table 1",
+  "Basis": "ground pepper as it is",
+  "Heads": [
+   "piperine, all samples"
+  ],
+  "From": {
+   "Name": "Jong-Rak Park and others, Foods, 2020 (PMC7600935)",
+   "Address": "https://europepmc.org/article/PMC/PMC7600935",
+   "Licence": "CC BY 4.0"
+  },
+  "Rows": [
+   {
+    "Of": "Number of Samples",
+    "Cells": [
+     {
+      "Printed": "160",
+      "Known": true,
+      "Value": 160.0,
+      "Spread": 0,
+      "Unit": "g/100 g"
+     }
+    ]
+   },
+   {
+    "Of": "Min",
+    "Cells": [
+     {
+      "Printed": "3.128",
+      "Known": true,
+      "Value": 3.128,
+      "Spread": 0,
+      "Unit": "g/100 g"
+     }
+    ]
+   },
+   {
+    "Of": "Max",
+    "Cells": [
+     {
+      "Printed": "6.494",
+      "Known": true,
+      "Value": 6.494,
+      "Spread": 0,
+      "Unit": "g/100 g"
+     }
+    ]
+   },
+   {
+    "Of": "Mean",
+    "Cells": [
+     {
+      "Printed": "4.690",
+      "Known": true,
+      "Value": 4.69,
+      "Spread": 0,
+      "Unit": "g/100 g"
+     }
+    ]
+   },
+   {
+    "Of": "S.D.",
+    "Cells": [
+     {
+      "Printed": "0.640",
+      "Known": true,
+      "Value": 0.64,
+      "Spread": 0,
+      "Unit": "g/100 g"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "ID": "pmc6099745-t1",
+  "Name": "Gingerols turn to shogaols as ginger dries",
+  "Table": "Table 1",
+  "Basis": "not stated in the table or its foot",
+  "Heads": [
+   "sun, open",
+   "sun, in a tunnel",
+   "hot air 120 °C",
+   "hot air 150 °C",
+   "hot air 180 °C"
+  ],
+  "From": {
+   "Name": "Ali Ghasemzadeh and others, Molecules : A Journal of Synthetic Chemistry and Natural Product Chemistry, 2018 (PMC6099745)",
+   "Address": "https://europepmc.org/article/PMC/PMC6099745",
+   "Licence": "CC BY 4.0"
+  },
+  "Rows": [
+   {
+    "Of": "6-",
+    "Cells": [
+     {
+      "Printed": "13.48 ± 2.18 a",
+      "Known": true,
+      "Value": 13.48,
+      "Spread": 2.18,
+      "Unit": "not stated in the table or its foot"
+     },
+     {
+      "Printed": "10.11 ± 2.17 b",
+      "Known": true,
+      "Value": 10.11,
+      "Spread": 2.17,
+      "Unit": "not stated in the table or its foot"
+     },
+     {
+      "Printed": "3.43 ± 0.10 d",
+      "Known": true,
+      "Value": 3.43,
+      "Spread": 0.1,
+      "Unit": "not stated in the table or its foot"
+     },
+     {
+      "Printed": "4.94 ± 0.00 c",
+      "Known": true,
+      "Value": 4.94,
+      "Spread": 0,
+      "Unit": "not stated in the table or its foot"
+     },
+     {
+      "Printed": "2.68 ± 0.10 e",
+      "Known": true,
+      "Value": 2.68,
+      "Spread": 0.1,
+      "Unit": "not stated in the table or its foot"
+     }
+    ]
+   },
+   {
+    "Of": "8-",
+    "Cells": [
+     {
+      "Printed": "4.08 ± 0.35 a",
+      "Known": true,
+      "Value": 4.08,
+      "Spread": 0.35,
+      "Unit": "not stated in the table or its foot"
+     },
+     {
+      "Printed": "3.29 ± 0.66 b",
+      "Known": true,
+      "Value": 3.29,
+      "Spread": 0.66,
+      "Unit": "not stated in the table or its foot"
+     },
+     {
+      "Printed": "0.31 ± 0.03 d",
+      "Known": true,
+      "Value": 0.31,
+      "Spread": 0.03,
+      "Unit": "not stated in the table or its foot"
+     },
+     {
+      "Printed": "0.43 ± 0.02 c",
+      "Known": true,
+      "Value": 0.43,
+      "Spread": 0.02,
+      "Unit": "not stated in the table or its foot"
+     },
+     {
+      "Printed": "0.15 ± 0.00 e",
+      "Known": true,
+      "Value": 0.15,
+      "Spread": 0,
+      "Unit": "not stated in the table or its foot"
+     }
+    ]
+   },
+   {
+    "Of": "10-",
+    "Cells": [
+     {
+      "Printed": "5.93 ± 0.73 a",
+      "Known": true,
+      "Value": 5.93,
+      "Spread": 0.73,
+      "Unit": "not stated in the table or its foot"
+     },
+     {
+      "Printed": "3.96 ± 0.84 b",
+      "Known": true,
+      "Value": 3.96,
+      "Spread": 0.84,
+      "Unit": "not stated in the table or its foot"
+     },
+     {
+      "Printed": "0.65 ± 0.07 c",
+      "Known": true,
+      "Value": 0.65,
+      "Spread": 0.07,
+      "Unit": "not stated in the table or its foot"
+     },
+     {
+      "Printed": "ND",
+      "Known": false,
+      "Value": 0,
+      "Spread": 0,
+      "Unit": "not stated in the table or its foot"
+     },
+     {
+      "Printed": "ND",
+      "Known": false,
+      "Value": 0,
+      "Spread": 0,
+      "Unit": "not stated in the table or its foot"
+     }
+    ]
+   },
+   {
+    "Of": "6-",
+    "Cells": [
+     {
+      "Printed": "1.54 ± 0.06 e",
+      "Known": true,
+      "Value": 1.54,
+      "Spread": 0.06,
+      "Unit": "not stated in the table or its foot"
+     },
+     {
+      "Printed": "2.05 ± 0.13 d",
+      "Known": true,
+      "Value": 2.05,
+      "Spread": 0.13,
+      "Unit": "not stated in the table or its foot"
+     },
+     {
+      "Printed": "3.02 ± 0.78 b",
+      "Known": true,
+      "Value": 3.02,
+      "Spread": 0.78,
+      "Unit": "not stated in the table or its foot"
+     },
+     {
+      "Printed": "3.93 ± 0.53 a",
+      "Known": true,
+      "Value": 3.93,
+      "Spread": 0.53,
+      "Unit": "not stated in the table or its foot"
+     },
+     {
+      "Printed": "2.58 ± 0.11 c",
+      "Known": true,
+      "Value": 2.58,
+      "Spread": 0.11,
+      "Unit": "not stated in the table or its foot"
+     }
+    ]
+   },
+   {
+    "Of": "8-",
+    "Cells": [
+     {
+      "Printed": "0.21 ± 0.00 e",
+      "Known": true,
+      "Value": 0.21,
+      "Spread": 0,
+      "Unit": "not stated in the table or its foot"
+     },
+     {
+      "Printed": "1.55 ± 0.08 d",
+      "Known": true,
+      "Value": 1.55,
+      "Spread": 0.08,
+      "Unit": "not stated in the table or its foot"
+     },
+     {
+      "Printed": "2.16 ± 0.26 b",
+      "Known": true,
+      "Value": 2.16,
+      "Spread": 0.26,
+      "Unit": "not stated in the table or its foot"
+     },
+     {
+      "Printed": "2.62 ± 0.21 a",
+      "Known": true,
+      "Value": 2.62,
+      "Spread": 0.21,
+      "Unit": "not stated in the table or its foot"
+     },
+     {
+      "Printed": "1.73 ± 0.06 c",
+      "Known": true,
+      "Value": 1.73,
+      "Spread": 0.06,
+      "Unit": "not stated in the table or its foot"
+     }
+    ]
+   },
+   {
+    "Of": "10-",
+    "Cells": [
+     {
+      "Printed": "0.68 ± 0.04 e",
+      "Known": true,
+      "Value": 0.68,
+      "Spread": 0.04,
+      "Unit": "not stated in the table or its foot"
+     },
+     {
+      "Printed": "1.03 ± 0.03 d",
+      "Known": true,
+      "Value": 1.03,
+      "Spread": 0.03,
+      "Unit": "not stated in the table or its foot"
+     },
+     {
+      "Printed": "2.04 ± 0.18 b",
+      "Known": true,
+      "Value": 2.04,
+      "Spread": 0.18,
+      "Unit": "not stated in the table or its foot"
+     },
+     {
+      "Printed": "3.05 ± 0.33 a",
+      "Known": true,
+      "Value": 3.05,
+      "Spread": 0.33,
+      "Unit": "not stated in the table or its foot"
+     },
+     {
+      "Printed": "1.41 ± 0.02 c",
+      "Known": true,
+      "Value": 1.41,
+      "Spread": 0.02,
+      "Unit": "not stated in the table or its foot"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "ID": "pmc3385612-t1",
+  "Name": "Coumarin in twelve ground cinnamons from Czech shops",
+  "Table": "Table 1",
+  "Basis": "ground cinnamon as sold",
+  "Heads": [
+   "coumarin, mean",
+   "standard deviation",
+   "lowest",
+   "highest"
+  ],
+  "From": {
+   "Name": "Jana Blahová and Zdeňka Svobodová, The Scientific World Journal, 2012 (PMC3385612)",
+   "Address": "https://europepmc.org/article/PMC/PMC3385612",
+   "Licence": "CC BY 3.0"
+  },
+  "Rows": [
+   {
+    "Of": "1 | Indonesia",
+    "Cells": [
+     {
+      "Printed": "3 477",
+      "Known": true,
+      "Value": 3477.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "294",
+      "Known": true,
+      "Value": 294.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "2 952",
+      "Known": true,
+      "Value": 2952.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "3 624",
+      "Known": true,
+      "Value": 3624.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "2 | Indonesia",
+    "Cells": [
+     {
+      "Printed": "3 141",
+      "Known": true,
+      "Value": 3141.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "8",
+      "Known": true,
+      "Value": 8.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "3 132",
+      "Known": true,
+      "Value": 3132.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "3 151",
+      "Known": true,
+      "Value": 3151.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "3 | Unknown",
+    "Cells": [
+     {
+      "Printed": "5 188",
+      "Known": true,
+      "Value": 5188.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "52",
+      "Known": true,
+      "Value": 52.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "5 098",
+      "Known": true,
+      "Value": 5098.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "5 222",
+      "Known": true,
+      "Value": 5222.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "4 | Unknown",
+    "Cells": [
+     {
+      "Printed": "5 796",
+      "Known": true,
+      "Value": 5796.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "56",
+      "Known": true,
+      "Value": 56.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "5 703",
+      "Known": true,
+      "Value": 5703.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "5 848",
+      "Known": true,
+      "Value": 5848.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "5 | Unknown",
+    "Cells": [
+     {
+      "Printed": "7 017",
+      "Known": true,
+      "Value": 7017.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "52",
+      "Known": true,
+      "Value": 52.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "6 960",
+      "Known": true,
+      "Value": 6960.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "7 057",
+      "Known": true,
+      "Value": 7057.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "6 | Indonesia/India",
+    "Cells": [
+     {
+      "Printed": "3 519",
+      "Known": true,
+      "Value": 3519.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "44",
+      "Known": true,
+      "Value": 44.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "3 463",
+      "Known": true,
+      "Value": 3463.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "3 572",
+      "Known": true,
+      "Value": 3572.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "7 | Indonesia",
+    "Cells": [
+     {
+      "Printed": "3 194",
+      "Known": true,
+      "Value": 3194.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "62",
+      "Known": true,
+      "Value": 62.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "3 113",
+      "Known": true,
+      "Value": 3113.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "3 278",
+      "Known": true,
+      "Value": 3278.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "8 | Unknown",
+    "Cells": [
+     {
+      "Printed": "3 108",
+      "Known": true,
+      "Value": 3108.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "33",
+      "Known": true,
+      "Value": 33.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "3 069",
+      "Known": true,
+      "Value": 3069.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "3 140",
+      "Known": true,
+      "Value": 3140.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "9 | Unknown",
+    "Cells": [
+     {
+      "Printed": "2 975",
+      "Known": true,
+      "Value": 2975.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "527",
+      "Known": true,
+      "Value": 527.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "2 600",
+      "Known": true,
+      "Value": 2600.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "3 902",
+      "Known": true,
+      "Value": 3902.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "10 | Unknown",
+    "Cells": [
+     {
+      "Printed": "2 937",
+      "Known": true,
+      "Value": 2937.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "63",
+      "Known": true,
+      "Value": 63.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "2 834",
+      "Known": true,
+      "Value": 2834.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "2 987",
+      "Known": true,
+      "Value": 2987.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "11 | Indonesia/Vietnam",
+    "Cells": [
+     {
+      "Printed": "2 650",
+      "Known": true,
+      "Value": 2650.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "78",
+      "Known": true,
+      "Value": 78.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "2 571",
+      "Known": true,
+      "Value": 2571.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "2 734",
+      "Known": true,
+      "Value": 2734.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "12 | Unknown",
+    "Cells": [
+     {
+      "Printed": "3 243",
+      "Known": true,
+      "Value": 3243.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "28",
+      "Known": true,
+      "Value": 28.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "3 214",
+      "Known": true,
+      "Value": 3214.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "3 283",
+      "Known": true,
+      "Value": 3283.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "ID": "pmc8610277-t2",
+  "Name": "Coumarin in Ceylon sticks and in powders",
+  "Table": "Table 2",
+  "Basis": "dry weight",
+  "Heads": [
+   "coumarin"
+  ],
+  "From": {
+   "Name": "Devarahandhi Achini Melda De Silva and others, PLoS ONE, 2021 (PMC8610277)",
+   "Address": "https://europepmc.org/article/PMC/PMC8610277",
+   "Licence": "CC BY 4.0"
+  },
+  "Rows": [
+   {
+    "Of": "Ceylon cinnamon sticks | Sri Lanka (Uragaha)",
+    "Cells": [
+     {
+      "Printed": "0.003 ± 0.001a *",
+      "Known": true,
+      "Value": 0.003,
+      "Spread": 0.001,
+      "Unit": "mg/g"
+     }
+    ]
+   },
+   {
+    "Of": "Ceylon cinnamon sticks | Sri Lanka (Meetiyagoda)",
+    "Cells": [
+     {
+      "Printed": "0.023 ± 0.004a",
+      "Known": true,
+      "Value": 0.023,
+      "Spread": 0.004,
+      "Unit": "mg/g"
+     }
+    ]
+   },
+   {
+    "Of": "Ceylon cinnamon sticks | Sri Lanka (Ahugalla)",
+    "Cells": [
+     {
+      "Printed": "0.004 ± 0.001a",
+      "Known": true,
+      "Value": 0.004,
+      "Spread": 0.001,
+      "Unit": "mg/g"
+     }
+    ]
+   },
+   {
+    "Of": "Ceylon cinnamon sticks | Sri Lanka, Products of Gaban Co. Malaysia",
+    "Cells": [
+     {
+      "Printed": "0.006 ± 0.001a",
+      "Known": true,
+      "Value": 0.006,
+      "Spread": 0.001,
+      "Unit": "mg/g"
+     }
+    ]
+   },
+   {
+    "Of": "Ceylon cinnamon powder | Sri Lanka, Products of Gaban Co. Malaysia",
+    "Cells": [
+     {
+      "Printed": "0.968 ± 0.632bc",
+      "Known": true,
+      "Value": 0.968,
+      "Spread": 0.632,
+      "Unit": "mg/g"
+     }
+    ]
+   },
+   {
+    "Of": "Cinnamon powder | Hachi Co., Vietnam",
+    "Cells": [
+     {
+      "Printed": "2.231 ± 0.459b",
+      "Known": true,
+      "Value": 2.231,
+      "Spread": 0.459,
+      "Unit": "mg/g"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "ID": "pmc12228808-t2",
+  "Name": "Faults found in shop cinnamon",
+  "Table": "Table 2",
+  "Basis": "samples bought",
+  "Heads": [
+   "Ceylon",
+   "cassia",
+   "kind not told",
+   "all"
+  ],
+  "From": {
+   "Name": "M. Ghidotti and others, NPJ Science of Food, 2025 (PMC12228808)",
+   "Address": "https://europepmc.org/article/PMC/PMC12228808",
+   "Licence": "CC BY 4.0"
+  },
+  "Rows": [
+   {
+    "Of": "Legally non-compliant, Pb >2 mg kg−1 (n = 10)",
+    "Cells": [
+     {
+      "Printed": "4.5",
+      "Known": true,
+      "Value": 4.5,
+      "Spread": 0,
+      "Unit": "% of samples"
+     },
+     {
+      "Printed": "11.8",
+      "Known": true,
+      "Value": 11.8,
+      "Spread": 0,
+      "Unit": "% of samples"
+     },
+     {
+      "Printed": "14.0",
+      "Known": true,
+      "Value": 14.0,
+      "Spread": 0,
+      "Unit": "% of samples"
+     },
+     {
+      "Printed": "9.6",
+      "Known": true,
+      "Value": 9.6,
+      "Spread": 0,
+      "Unit": "% of samples"
+     }
+    ]
+   },
+   {
+    "Of": "Potentially hazardous for children due to high levels of coumarin (n = 13)",
+    "Cells": [
+     {
+      "Printed": "–",
+      "Known": false,
+      "Value": 0,
+      "Spread": 0,
+      "Unit": "% of samples"
+     },
+     {
+      "Printed": "35",
+      "Known": true,
+      "Value": 35.0,
+      "Spread": 0,
+      "Unit": "% of samples"
+     },
+     {
+      "Printed": "48.9",
+      "Known": true,
+      "Value": 48.9,
+      "Spread": 0,
+      "Unit": "% of samples"
+     },
+     {
+      "Printed": "29.8",
+      "Known": true,
+      "Value": 29.8,
+      "Spread": 0,
+      "Unit": "% of samples"
+     }
+    ]
+   },
+   {
+    "Of": "Substitution of Ceylon cinnamon by cassia (n = 4)",
+    "Cells": [
+     {
+      "Printed": "9.1",
+      "Known": true,
+      "Value": 9.1,
+      "Spread": 0,
+      "Unit": "% of samples"
+     },
+     {
+      "Printed": "–",
+      "Known": false,
+      "Value": 0,
+      "Spread": 0,
+      "Unit": "% of samples"
+     },
+     {
+      "Printed": "–",
+      "Known": false,
+      "Value": 0,
+      "Spread": 0,
+      "Unit": "% of samples"
+     },
+     {
+      "Printed": "3.8",
+      "Known": true,
+      "Value": 3.8,
+      "Spread": 0,
+      "Unit": "% of samples"
+     }
+    ]
+   },
+   {
+    "Of": "Substitution of Ceylon cinnamon by cinnamon camphora or by cinnamon roots (n = 6)",
+    "Cells": [
+     {
+      "Printed": "11.4",
+      "Known": true,
+      "Value": 11.4,
+      "Spread": 0,
+      "Unit": "% of samples"
+     },
+     {
+      "Printed": "–",
+      "Known": false,
+      "Value": 0,
+      "Spread": 0,
+      "Unit": "% of samples"
+     },
+     {
+      "Printed": "2.3",
+      "Known": true,
+      "Value": 2.3,
+      "Spread": 0,
+      "Unit": "% of samples"
+     },
+     {
+      "Printed": "5.8",
+      "Known": true,
+      "Value": 5.8,
+      "Spread": 0,
+      "Unit": "% of samples"
+     }
+    ]
+   },
+   {
+    "Of": "Total ash content not compliant with international standards, and/or cross-contamination with many different species (n = 10)",
+    "Cells": [
+     {
+      "Printed": "13.6",
+      "Known": true,
+      "Value": 13.6,
+      "Spread": 0,
+      "Unit": "% of samples"
+     },
+     {
+      "Printed": "11.8",
+      "Known": true,
+      "Value": 11.8,
+      "Spread": 0,
+      "Unit": "% of samples"
+     },
+     {
+      "Printed": "4.7",
+      "Known": true,
+      "Value": 4.7,
+      "Spread": 0,
+      "Unit": "% of samples"
+     },
+     {
+      "Printed": "9.6",
+      "Known": true,
+      "Value": 9.6,
+      "Spread": 0,
+      "Unit": "% of samples"
+     }
+    ]
+   },
+   {
+    "Of": "Suspicious (strong outliers for several techniques based on composition information) (n = 24)",
+    "Cells": [
+     {
+      "Printed": "31.8",
+      "Known": true,
+      "Value": 31.8,
+      "Spread": 0,
+      "Unit": "% of samples"
+     },
+     {
+      "Printed": "11.8",
+      "Known": true,
+      "Value": 11.8,
+      "Spread": 0,
+      "Unit": "% of samples"
+     },
+     {
+      "Printed": "18.6",
+      "Known": true,
+      "Value": 18.6,
+      "Spread": 0,
+      "Unit": "% of samples"
+     },
+     {
+      "Printed": "23.1",
+      "Known": true,
+      "Value": 23.1,
+      "Spread": 0,
+      "Unit": "% of samples"
+     }
+    ]
+   },
+   {
+    "Of": "Suspicious? (statistical outliers due to unusual composition, further investigation needed) (n = 8)",
+    "Cells": [
+     {
+      "Printed": "13.6",
+      "Known": true,
+      "Value": 13.6,
+      "Spread": 0,
+      "Unit": "% of samples"
+     },
+     {
+      "Printed": "–",
+      "Known": false,
+      "Value": 0,
+      "Spread": 0,
+      "Unit": "% of samples"
+     },
+     {
+      "Printed": "2.3",
+      "Known": true,
+      "Value": 2.3,
+      "Spread": 0,
+      "Unit": "% of samples"
+     },
+     {
+      "Printed": "7.7",
+      "Known": true,
+      "Value": 7.7,
+      "Spread": 0,
+      "Unit": "% of samples"
+     }
+    ]
+   },
+   {
+    "Of": "Samples not covered by any of the groups above and found non-suspicious (n = 40)",
+    "Cells": [
+     {
+      "Printed": "4.8",
+      "Known": true,
+      "Value": 4.8,
+      "Spread": 0,
+      "Unit": "% of samples"
+     },
+     {
+      "Printed": "58.8",
+      "Known": true,
+      "Value": 58.8,
+      "Spread": 0,
+      "Unit": "% of samples"
+     },
+     {
+      "Printed": "58.1",
+      "Known": true,
+      "Value": 58.1,
+      "Spread": 0,
+      "Unit": "% of samples"
+     },
+     {
+      "Printed": "38.5",
+      "Known": true,
+      "Value": 38.5,
+      "Spread": 0,
+      "Unit": "% of samples"
+     }
+    ]
+   },
+   {
+    "Of": "Ceylon cinnamon from Madagascar not evaluated (n = 5)",
+    "Cells": [
+     {
+      "Printed": "11.4",
+      "Known": true,
+      "Value": 11.4,
+      "Spread": 0,
+      "Unit": "% of samples"
+     },
+     {
+      "Printed": "–",
+      "Known": false,
+      "Value": 0,
+      "Spread": 0,
+      "Unit": "% of samples"
+     },
+     {
+      "Printed": "–",
+      "Known": false,
+      "Value": 0,
+      "Spread": 0,
+      "Unit": "% of samples"
+     },
+     {
+      "Printed": "4.8",
+      "Known": true,
+      "Value": 4.8,
+      "Spread": 0,
+      "Unit": "% of samples"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "ID": "pmc4907313-t2",
+  "Name": "Oregano survey",
+  "Table": "Table 2",
+  "Basis": "samples bought",
+  "Heads": [
+   "UK and Ireland",
+   "internet and other"
+  ],
+  "From": {
+   "Name": "Connor Black and others, Food Chemistry, 2016 (PMC4907313)",
+   "Address": "https://europepmc.org/article/PMC/PMC4907313",
+   "Licence": "CC BY 4.0"
+  },
+  "Rows": [
+   {
+    "Of": "Samples Tested",
+    "Cells": [
+     {
+      "Printed": "53",
+      "Known": true,
+      "Value": 53.0,
+      "Spread": 0,
+      "Unit": "as in the row"
+     },
+     {
+      "Printed": "25",
+      "Known": true,
+      "Value": 25.0,
+      "Spread": 0,
+      "Unit": "as in the row"
+     }
+    ]
+   },
+   {
+    "Of": "Samples Adulterated",
+    "Cells": [
+     {
+      "Printed": "13",
+      "Known": true,
+      "Value": 13.0,
+      "Spread": 0,
+      "Unit": "as in the row"
+     },
+     {
+      "Printed": "6",
+      "Known": true,
+      "Value": 6.0,
+      "Spread": 0,
+      "Unit": "as in the row"
+     }
+    ]
+   },
+   {
+    "Of": "Samples Adulterated %",
+    "Cells": [
+     {
+      "Printed": "24.5",
+      "Known": true,
+      "Value": 24.5,
+      "Spread": 0,
+      "Unit": "as in the row"
+     },
+     {
+      "Printed": "24",
+      "Known": true,
+      "Value": 24.0,
+      "Spread": 0,
+      "Unit": "as in the row"
+     }
+    ]
+   },
+   {
+    "Of": "Level of Adulterationc",
+    "Cells": [
+     {
+      "Printed": "∼30 to >70%",
+      "Known": false,
+      "Value": 0,
+      "Spread": 0,
+      "Unit": "as in the row"
+     },
+     {
+      "Printed": "∼30 to >70%",
+      "Known": false,
+      "Value": 0,
+      "Spread": 0,
+      "Unit": "as in the row"
+     }
+    ]
+   },
+   {
+    "Of": "Most Common Adulterants",
+    "Cells": [
+     {
+      "Printed": "1. Olive leaves",
+      "Known": true,
+      "Value": 1.0,
+      "Spread": 0,
+      "Unit": "as in the row"
+     },
+     {
+      "Printed": "1. Olive leaves",
+      "Known": true,
+      "Value": 1.0,
+      "Spread": 0,
+      "Unit": "as in the row"
+     }
+    ]
+   },
+   {
+    "Of": "",
+    "Cells": [
+     {
+      "Printed": "2. Myrtle leaves",
+      "Known": true,
+      "Value": 2.0,
+      "Spread": 0,
+      "Unit": "as in the row"
+     },
+     {
+      "Printed": "2. Myrtle leaves",
+      "Known": true,
+      "Value": 2.0,
+      "Spread": 0,
+      "Unit": "as in the row"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "ID": "pmc8352679-t1",
+  "Name": "Clove oil from whole and from ground buds",
+  "Table": "Table 1",
+  "Basis": "distilled oil",
+  "Heads": [
+   "whole buds",
+   "ground buds, about 0.6 mm"
+  ],
+  "From": {
+   "Name": "Dorsaf Ben Hassine and others, BioMed Research International, 2021 (PMC8352679)",
+   "Address": "https://europepmc.org/article/PMC/PMC8352679",
+   "Licence": "CC BY 4.0"
+  },
+  "Rows": [
+   {
+    "Of": "Eugenol",
+    "Cells": [
+     {
+      "Printed": "87.39",
+      "Known": true,
+      "Value": 87.39,
+      "Spread": 0,
+      "Unit": "% of peak area"
+     },
+     {
+      "Printed": "68.73",
+      "Known": true,
+      "Value": 68.73,
+      "Spread": 0,
+      "Unit": "% of peak area"
+     }
+    ]
+   },
+   {
+    "Of": "Cyperene",
+    "Cells": [
+     {
+      "Printed": "7.22",
+      "Known": true,
+      "Value": 7.22,
+      "Spread": 0,
+      "Unit": "% of peak area"
+     },
+     {
+      "Printed": "20.52",
+      "Known": true,
+      "Value": 20.52,
+      "Spread": 0,
+      "Unit": "% of peak area"
+     }
+    ]
+   },
+   {
+    "Of": "cis-Thujopsene",
+    "Cells": [
+     {
+      "Printed": "0.75",
+      "Known": true,
+      "Value": 0.75,
+      "Spread": 0,
+      "Unit": "% of peak area"
+     },
+     {
+      "Printed": "1.94",
+      "Known": true,
+      "Value": 1.94,
+      "Spread": 0,
+      "Unit": "% of peak area"
+     }
+    ]
+   },
+   {
+    "Of": "Phenethyl isovalerate",
+    "Cells": [
+     {
+      "Printed": "3.63",
+      "Known": true,
+      "Value": 3.63,
+      "Spread": 0,
+      "Unit": "% of peak area"
+     },
+     {
+      "Printed": "6.41",
+      "Known": true,
+      "Value": 6.41,
+      "Spread": 0,
+      "Unit": "% of peak area"
+     }
+    ]
+   },
+   {
+    "Of": "Total identified compounds",
+    "Cells": [
+     {
+      "Printed": "98.99",
+      "Known": true,
+      "Value": 98.99,
+      "Spread": 0,
+      "Unit": "% of peak area"
+     },
+     {
+      "Printed": "97.77",
+      "Known": true,
+      "Value": 97.77,
+      "Spread": 0,
+      "Unit": "% of peak area"
+     }
+    ]
+   },
+   {
+    "Of": "Phenolic compounds",
+    "Cells": [
+     {
+      "Printed": "87.39",
+      "Known": true,
+      "Value": 87.39,
+      "Spread": 0,
+      "Unit": "% of peak area"
+     },
+     {
+      "Printed": "68.73",
+      "Known": true,
+      "Value": 68.73,
+      "Spread": 0,
+      "Unit": "% of peak area"
+     }
+    ]
+   },
+   {
+    "Of": "Sesquiterpenes",
+    "Cells": [
+     {
+      "Printed": "7.97",
+      "Known": true,
+      "Value": 7.97,
+      "Spread": 0,
+      "Unit": "% of peak area"
+     },
+     {
+      "Printed": "22.63",
+      "Known": true,
+      "Value": 22.63,
+      "Spread": 0,
+      "Unit": "% of peak area"
+     }
+    ]
+   },
+   {
+    "Of": "Others",
+    "Cells": [
+     {
+      "Printed": "3.63",
+      "Known": true,
+      "Value": 3.63,
+      "Spread": 0,
+      "Unit": "% of peak area"
+     },
+     {
+      "Printed": "6.41",
+      "Known": true,
+      "Value": 6.41,
+      "Spread": 0,
+      "Unit": "% of peak area"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "ID": "pmc7355710-t1",
+  "Name": "Rosemary dried in shade: weight and oil",
+  "Table": "Table 1",
+  "Basis": "200 g of fresh herb",
+  "Heads": [
+   "fresh herb",
+   "weight at distilling",
+   "weight lost",
+   "oil"
+  ],
+  "From": {
+   "Name": "Hamdoon A. Mohammed and others, Molecules, 2020 (PMC7355710)",
+   "Address": "https://europepmc.org/article/PMC/PMC7355710",
+   "Licence": "CC BY 4.0"
+  },
+  "Rows": [
+   {
+    "Of": "Fresh",
+    "Cells": [
+     {
+      "Printed": "200",
+      "Known": true,
+      "Value": 200.0,
+      "Spread": 0,
+      "Unit": "g"
+     },
+     {
+      "Printed": "200",
+      "Known": true,
+      "Value": 200.0,
+      "Spread": 0,
+      "Unit": "g"
+     },
+     {
+      "Printed": "0%",
+      "Known": true,
+      "Value": 0,
+      "Spread": 0,
+      "Unit": "%"
+     },
+     {
+      "Printed": "198 ± 3.45",
+      "Known": true,
+      "Value": 198.0,
+      "Spread": 3.45,
+      "Unit": "mg"
+     }
+    ]
+   },
+   {
+    "Of": "One week",
+    "Cells": [
+     {
+      "Printed": "200",
+      "Known": true,
+      "Value": 200.0,
+      "Spread": 0,
+      "Unit": "g"
+     },
+     {
+      "Printed": "70",
+      "Known": true,
+      "Value": 70.0,
+      "Spread": 0,
+      "Unit": "g"
+     },
+     {
+      "Printed": "65%",
+      "Known": true,
+      "Value": 65.0,
+      "Spread": 0,
+      "Unit": "%"
+     },
+     {
+      "Printed": "327 ± 5.91",
+      "Known": true,
+      "Value": 327.0,
+      "Spread": 5.91,
+      "Unit": "mg"
+     }
+    ]
+   },
+   {
+    "Of": "Two weeks",
+    "Cells": [
+     {
+      "Printed": "200",
+      "Known": true,
+      "Value": 200.0,
+      "Spread": 0,
+      "Unit": "g"
+     },
+     {
+      "Printed": "68",
+      "Known": true,
+      "Value": 68.0,
+      "Spread": 0,
+      "Unit": "g"
+     },
+     {
+      "Printed": "66%",
+      "Known": true,
+      "Value": 66.0,
+      "Spread": 0,
+      "Unit": "%"
+     },
+     {
+      "Printed": "168.7 ± 5.11",
+      "Known": true,
+      "Value": 168.7,
+      "Spread": 5.11,
+      "Unit": "mg"
+     }
+    ]
+   },
+   {
+    "Of": "Three weeks",
+    "Cells": [
+     {
+      "Printed": "200",
+      "Known": true,
+      "Value": 200.0,
+      "Spread": 0,
+      "Unit": "g"
+     },
+     {
+      "Printed": "68",
+      "Known": true,
+      "Value": 68.0,
+      "Spread": 0,
+      "Unit": "g"
+     },
+     {
+      "Printed": "66%",
+      "Known": true,
+      "Value": 66.0,
+      "Spread": 0,
+      "Unit": "%"
+     },
+     {
+      "Printed": "97.8 ± 1.27",
+      "Known": true,
+      "Value": 97.8,
+      "Spread": 1.27,
+      "Unit": "mg"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "ID": "pmc9824209-t2",
+  "Name": "Drying curves of purple basil at 40 to 70 °C",
+  "Table": "Table 2",
+  "Basis": "moisture ratio of a 4 mm layer of leaf",
+  "Heads": [
+   "coefficients",
+   "R2",
+   "root mean square error"
+  ],
+  "From": {
+   "Name": "Rosane Patricia Ferreira Chaves and others, Plants, 2022 (PMC9824209)",
+   "Address": "https://europepmc.org/article/PMC/PMC9824209",
+   "Licence": "CC BY 4.0"
+  },
+  "Rows": [
+   {
+    "Of": "40 °C | Newton",
+    "Cells": [
+     {
+      "Printed": "k = 0.0043",
+      "Known": false,
+      "Value": 0,
+      "Spread": 0,
+      "Unit": "k per minute; n and a have none"
+     },
+     {
+      "Printed": "0.953",
+      "Known": true,
+      "Value": 0.953,
+      "Spread": 0,
+      "Unit": "none"
+     },
+     {
+      "Printed": "0.08",
+      "Known": true,
+      "Value": 0.08,
+      "Spread": 0,
+      "Unit": "moisture ratio"
+     }
+    ]
+   },
+   {
+    "Of": "40 °C | Modified Page",
+    "Cells": [
+     {
+      "Printed": "k = 0.0041n = 1.54",
+      "Known": false,
+      "Value": 0,
+      "Spread": 0,
+      "Unit": "k per minute; n and a have none"
+     },
+     {
+      "Printed": "0.990",
+      "Known": true,
+      "Value": 0.99,
+      "Spread": 0,
+      "Unit": "none"
+     },
+     {
+      "Printed": "0.04",
+      "Known": true,
+      "Value": 0.04,
+      "Spread": 0,
+      "Unit": "moisture ratio"
+     }
+    ]
+   },
+   {
+    "Of": "40 °C | Henderson and Pabis",
+    "Cells": [
+     {
+      "Printed": "a = 1.10k = 0.0046",
+      "Known": false,
+      "Value": 0,
+      "Spread": 0,
+      "Unit": "k per minute; n and a have none"
+     },
+     {
+      "Printed": "0.960",
+      "Known": true,
+      "Value": 0.96,
+      "Spread": 0,
+      "Unit": "none"
+     },
+     {
+      "Printed": "0.07",
+      "Known": true,
+      "Value": 0.07,
+      "Spread": 0,
+      "Unit": "moisture ratio"
+     }
+    ]
+   },
+   {
+    "Of": "40 °C | Two-term Exponential",
+    "Cells": [
+     {
+      "Printed": "a = 0.0016k = 2.62",
+      "Known": false,
+      "Value": 0,
+      "Spread": 0,
+      "Unit": "k per minute; n and a have none"
+     },
+     {
+      "Printed": "0.953",
+      "Known": true,
+      "Value": 0.953,
+      "Spread": 0,
+      "Unit": "none"
+     },
+     {
+      "Printed": "0.08",
+      "Known": true,
+      "Value": 0.08,
+      "Spread": 0,
+      "Unit": "moisture ratio"
+     }
+    ]
+   },
+   {
+    "Of": "40 °C | Logarithmic",
+    "Cells": [
+     {
+      "Printed": "a = 1.58k = 0.0020c = −0.5687",
+      "Known": false,
+      "Value": 0,
+      "Spread": 0,
+      "Unit": "k per minute; n and a have none"
+     },
+     {
+      "Printed": "0.993",
+      "Known": true,
+      "Value": 0.993,
+      "Spread": 0,
+      "Unit": "none"
+     },
+     {
+      "Printed": "0.03",
+      "Known": true,
+      "Value": 0.03,
+      "Spread": 0,
+      "Unit": "moisture ratio"
+     }
+    ]
+   },
+   {
+    "Of": "40 °C | Diffusion approximation",
+    "Cells": [
+     {
+      "Printed": "a = 6.51k = 0.0006b = 0.7313",
+      "Known": false,
+      "Value": 0,
+      "Spread": 0,
+      "Unit": "k per minute; n and a have none"
+     },
+     {
+      "Printed": "0.993",
+      "Known": true,
+      "Value": 0.993,
+      "Spread": 0,
+      "Unit": "none"
+     },
+     {
+      "Printed": "0.03",
+      "Known": true,
+      "Value": 0.03,
+      "Spread": 0,
+      "Unit": "moisture ratio"
+     }
+    ]
+   },
+   {
+    "Of": "40 °C | Verna",
+    "Cells": [
+     {
+      "Printed": "a = −1.77k = 0.0006g = 0.0015",
+      "Known": false,
+      "Value": 0,
+      "Spread": 0,
+      "Unit": "k per minute; n and a have none"
+     },
+     {
+      "Printed": "0.993",
+      "Known": true,
+      "Value": 0.993,
+      "Spread": 0,
+      "Unit": "none"
+     },
+     {
+      "Printed": "0.03",
+      "Known": true,
+      "Value": 0.03,
+      "Spread": 0,
+      "Unit": "moisture ratio"
+     }
+    ]
+   },
+   {
+    "Of": "40 °C | Two-term",
+    "Cells": [
+     {
+      "Printed": "a = 0.5752ko = 0.0046b = 0.4944k = 0.0046",
+      "Known": false,
+      "Value": 0,
+      "Spread": 0,
+      "Unit": "k per minute; n and a have none"
+     },
+     {
+      "Printed": "0.960",
+      "Known": true,
+      "Value": 0.96,
+      "Spread": 0,
+      "Unit": "none"
+     },
+     {
+      "Printed": "0.07",
+      "Known": true,
+      "Value": 0.07,
+      "Spread": 0,
+      "Unit": "moisture ratio"
+     }
+    ]
+   },
+   {
+    "Of": "50 °C | Newton",
+    "Cells": [
+     {
+      "Printed": "k = 0.0086",
+      "Known": false,
+      "Value": 0,
+      "Spread": 0,
+      "Unit": "k per minute; n and a have none"
+     },
+     {
+      "Printed": "0.972",
+      "Known": true,
+      "Value": 0.972,
+      "Spread": 0,
+      "Unit": "none"
+     },
+     {
+      "Printed": "0.06",
+      "Known": true,
+      "Value": 0.06,
+      "Spread": 0,
+      "Unit": "moisture ratio"
+     }
+    ]
+   },
+   {
+    "Of": "50 °C | Modified Page",
+    "Cells": [
+     {
+      "Printed": "k = 0.0083n = 1.38",
+      "Known": false,
+      "Value": 0,
+      "Spread": 0,
+      "Unit": "k per minute; n and a have none"
+     },
+     {
+      "Printed": "0.993",
+      "Known": true,
+      "Value": 0.993,
+      "Spread": 0,
+      "Unit": "none"
+     },
+     {
+      "Printed": "0.03",
+      "Known": true,
+      "Value": 0.03,
+      "Spread": 0,
+      "Unit": "moisture ratio"
+     }
+    ]
+   },
+   {
+    "Of": "50 °C | Henderson and Pabis",
+    "Cells": [
+     {
+      "Printed": "a = 1.07k = 0.0092",
+      "Known": false,
+      "Value": 0,
+      "Spread": 0,
+      "Unit": "k per minute; n and a have none"
+     },
+     {
+      "Printed": "0.977",
+      "Known": true,
+      "Value": 0.977,
+      "Spread": 0,
+      "Unit": "none"
+     },
+     {
+      "Printed": "0.06",
+      "Known": true,
+      "Value": 0.06,
+      "Spread": 0,
+      "Unit": "moisture ratio"
+     }
+    ]
+   },
+   {
+    "Of": "50 °C | Two-term Exponential",
+    "Cells": [
+     {
+      "Printed": "a = 0.0009k = 8.99",
+      "Known": false,
+      "Value": 0,
+      "Spread": 0,
+      "Unit": "k per minute; n and a have none"
+     },
+     {
+      "Printed": "0.972",
+      "Known": true,
+      "Value": 0.972,
+      "Spread": 0,
+      "Unit": "none"
+     },
+     {
+      "Printed": "0.06",
+      "Known": true,
+      "Value": 0.06,
+      "Spread": 0,
+      "Unit": "moisture ratio"
+     }
+    ]
+   },
+   {
+    "Of": "50 °C | Logarithmic",
+    "Cells": [
+     {
+      "Printed": "a = 1.18k = 0.0067c = −0.1426",
+      "Known": false,
+      "Value": 0,
+      "Spread": 0,
+      "Unit": "k per minute; n and a have none"
+     },
+     {
+      "Printed": "0.990",
+      "Known": true,
+      "Value": 0.99,
+      "Spread": 0,
+      "Unit": "none"
+     },
+     {
+      "Printed": "0.04",
+      "Known": true,
+      "Value": 0.04,
+      "Spread": 0,
+      "Unit": "moisture ratio"
+     }
+    ]
+   },
+   {
+    "Of": "50 °C | Diffusion approximation",
+    "Cells": [
+     {
+      "Printed": "a = −19.16k = 0.0165b = 0.9602",
+      "Known": false,
+      "Value": 0,
+      "Spread": 0,
+      "Unit": "k per minute; n and a have none"
+     },
+     {
+      "Printed": "0.992",
+      "Known": true,
+      "Value": 0.992,
+      "Spread": 0,
+      "Unit": "none"
+     },
+     {
+      "Printed": "0.03",
+      "Known": true,
+      "Value": 0.03,
+      "Spread": 0,
+      "Unit": "moisture ratio"
+     }
+    ]
+   },
+   {
+    "Of": "50 °C | Verna",
+    "Cells": [
+     {
+      "Printed": "a = 11.49k = 0.0156g = 0.0168",
+      "Known": false,
+      "Value": 0,
+      "Spread": 0,
+      "Unit": "k per minute; n and a have none"
+     },
+     {
+      "Printed": "0.992",
+      "Known": true,
+      "Value": 0.992,
+      "Spread": 0,
+      "Unit": "none"
+     },
+     {
+      "Printed": "0.03",
+      "Known": true,
+      "Value": 0.03,
+      "Spread": 0,
+      "Unit": "moisture ratio"
+     }
+    ]
+   },
+   {
+    "Of": "50 °C | Two-term",
+    "Cells": [
+     {
+      "Printed": "a = 0.8759ko = 0.0092b = 0.1901k = 0.0092",
+      "Known": false,
+      "Value": 0,
+      "Spread": 0,
+      "Unit": "k per minute; n and a have none"
+     },
+     {
+      "Printed": "0.977",
+      "Known": true,
+      "Value": 0.977,
+      "Spread": 0,
+      "Unit": "none"
+     },
+     {
+      "Printed": "0.06",
+      "Known": true,
+      "Value": 0.06,
+      "Spread": 0,
+      "Unit": "moisture ratio"
+     }
+    ]
+   },
+   {
+    "Of": "60 °C | Newton",
+    "Cells": [
+     {
+      "Printed": "k = 0.0118",
+      "Known": false,
+      "Value": 0,
+      "Spread": 0,
+      "Unit": "k per minute; n and a have none"
+     },
+     {
+      "Printed": "0.969",
+      "Known": true,
+      "Value": 0.969,
+      "Spread": 0,
+      "Unit": "none"
+     },
+     {
+      "Printed": "0.07",
+      "Known": true,
+      "Value": 0.07,
+      "Spread": 0,
+      "Unit": "moisture ratio"
+     }
+    ]
+   },
+   {
+    "Of": "60 °C | Modified Page",
+    "Cells": [
+     {
+      "Printed": "k = 0.0116n = 1.45",
+      "Known": false,
+      "Value": 0,
+      "Spread": 0,
+      "Unit": "k per minute; n and a have none"
+     },
+     {
+      "Printed": "0.996",
+      "Known": true,
+      "Value": 0.996,
+      "Spread": 0,
+      "Unit": "none"
+     },
+     {
+      "Printed": "0.02",
+      "Known": true,
+      "Value": 0.02,
+      "Spread": 0,
+      "Unit": "moisture ratio"
+     }
+    ]
+   },
+   {
+    "Of": "60 °C | Henderson and Pabis",
+    "Cells": [
+     {
+      "Printed": "a = 1.08k = 0.0128",
+      "Known": false,
+      "Value": 0,
+      "Spread": 0,
+      "Unit": "k per minute; n and a have none"
+     },
+     {
+      "Printed": "0.977",
+      "Known": true,
+      "Value": 0.977,
+      "Spread": 0,
+      "Unit": "none"
+     },
+     {
+      "Printed": "0.06",
+      "Known": true,
+      "Value": 0.06,
+      "Spread": 0,
+      "Unit": "moisture ratio"
+     }
+    ]
+   },
+   {
+    "Of": "60 °C | Two-term Exponential",
+    "Cells": [
+     {
+      "Printed": "a = 0.0012k = 9.49",
+      "Known": false,
+      "Value": 0,
+      "Spread": 0,
+      "Unit": "k per minute; n and a have none"
+     },
+     {
+      "Printed": "0.969",
+      "Known": true,
+      "Value": 0.969,
+      "Spread": 0,
+      "Unit": "none"
+     },
+     {
+      "Printed": "0.07",
+      "Known": true,
+      "Value": 0.07,
+      "Spread": 0,
+      "Unit": "moisture ratio"
+     }
+    ]
+   },
+   {
+    "Of": "60 °C | Logarithmic",
+    "Cells": [
+     {
+      "Printed": "a = 1.17k = 0.0100c = −0.1154",
+      "Known": false,
+      "Value": 0,
+      "Spread": 0,
+      "Unit": "k per minute; n and a have none"
+     },
+     {
+      "Printed": "0.988",
+      "Known": true,
+      "Value": 0.988,
+      "Spread": 0,
+      "Unit": "none"
+     },
+     {
+      "Printed": "0.04",
+      "Known": true,
+      "Value": 0.04,
+      "Spread": 0,
+      "Unit": "moisture ratio"
+     }
+    ]
+   },
+   {
+    "Of": "60 °C | Diffusion approximation",
+    "Cells": [
+     {
+      "Printed": "a = −17.23k = 0.0243b = 0.9518",
+      "Known": false,
+      "Value": 0,
+      "Spread": 0,
+      "Unit": "k per minute; n and a have none"
+     },
+     {
+      "Printed": "0.994",
+      "Known": true,
+      "Value": 0.994,
+      "Spread": 0,
+      "Unit": "none"
+     },
+     {
+      "Printed": "0.03",
+      "Known": true,
+      "Value": 0.03,
+      "Spread": 0,
+      "Unit": "moisture ratio"
+     }
+    ]
+   },
+   {
+    "Of": "60 °C | Verna",
+    "Cells": [
+     {
+      "Printed": "a = −7.36k = 0.0251g = 0.0225",
+      "Known": false,
+      "Value": 0,
+      "Spread": 0,
+      "Unit": "k per minute; n and a have none"
+     },
+     {
+      "Printed": "0.994",
+      "Known": true,
+      "Value": 0.994,
+      "Spread": 0,
+      "Unit": "none"
+     },
+     {
+      "Printed": "0.03",
+      "Known": true,
+      "Value": 0.03,
+      "Spread": 0,
+      "Unit": "moisture ratio"
+     }
+    ]
+   },
+   {
+    "Of": "60 °C | Two-term",
+    "Cells": [
+     {
+      "Printed": "a = 0.2688ko = 0.0128b = 0.8119k = 0.0128",
+      "Known": false,
+      "Value": 0,
+      "Spread": 0,
+      "Unit": "k per minute; n and a have none"
+     },
+     {
+      "Printed": "0.977",
+      "Known": true,
+      "Value": 0.977,
+      "Spread": 0,
+      "Unit": "none"
+     },
+     {
+      "Printed": "0.06",
+      "Known": true,
+      "Value": 0.06,
+      "Spread": 0,
+      "Unit": "moisture ratio"
+     }
+    ]
+   },
+   {
+    "Of": "70 °C | Newton",
+    "Cells": [
+     {
+      "Printed": "k = 0.0159",
+      "Known": false,
+      "Value": 0,
+      "Spread": 0,
+      "Unit": "k per minute; n and a have none"
+     },
+     {
+      "Printed": "0.964",
+      "Known": true,
+      "Value": 0.964,
+      "Spread": 0,
+      "Unit": "none"
+     },
+     {
+      "Printed": "0.07",
+      "Known": true,
+      "Value": 0.07,
+      "Spread": 0,
+      "Unit": "moisture ratio"
+     }
+    ]
+   },
+   {
+    "Of": "70 °C | Modified Page",
+    "Cells": [
+     {
+      "Printed": "k = 0.0161n = 1.56",
+      "Known": false,
+      "Value": 0,
+      "Spread": 0,
+      "Unit": "k per minute; n and a have none"
+     },
+     {
+      "Printed": "0.998",
+      "Known": true,
+      "Value": 0.998,
+      "Spread": 0,
+      "Unit": "none"
+     },
+     {
+      "Printed": "0.02",
+      "Known": true,
+      "Value": 0.02,
+      "Spread": 0,
+      "Unit": "moisture ratio"
+     }
+    ]
+   },
+   {
+    "Of": "70 °C | Henderson and Pabis",
+    "Cells": [
+     {
+      "Printed": "a = 1.09k = 0.0175",
+      "Known": false,
+      "Value": 0,
+      "Spread": 0,
+      "Unit": "k per minute; n and a have none"
+     },
+     {
+      "Printed": "0.974",
+      "Known": true,
+      "Value": 0.974,
+      "Spread": 0,
+      "Unit": "none"
+     },
+     {
+      "Printed": "0.06",
+      "Known": true,
+      "Value": 0.06,
+      "Spread": 0,
+      "Unit": "moisture ratio"
+     }
+    ]
+   },
+   {
+    "Of": "70 °C | Two-term Exponential",
+    "Cells": [
+     {
+      "Printed": "a = 0.0012k = 12.62",
+      "Known": false,
+      "Value": 0,
+      "Spread": 0,
+      "Unit": "k per minute; n and a have none"
+     },
+     {
+      "Printed": "0.964",
+      "Known": true,
+      "Value": 0.964,
+      "Spread": 0,
+      "Unit": "none"
+     },
+     {
+      "Printed": "0.07",
+      "Known": true,
+      "Value": 0.07,
+      "Spread": 0,
+      "Unit": "moisture ratio"
+     }
+    ]
+   },
+   {
+    "Of": "70 °C | Logarithmic",
+    "Cells": [
+     {
+      "Printed": "a = 1.16k = 0.0145c = −0.0907",
+      "Known": false,
+      "Value": 0,
+      "Spread": 0,
+      "Unit": "k per minute; n and a have none"
+     },
+     {
+      "Printed": "0.983",
+      "Known": true,
+      "Value": 0.983,
+      "Spread": 0,
+      "Unit": "none"
+     },
+     {
+      "Printed": "0.05",
+      "Known": true,
+      "Value": 0.05,
+      "Spread": 0,
+      "Unit": "moisture ratio"
+     }
+    ]
+   },
+   {
+    "Of": "70 °C | Diffusion approximation",
+    "Cells": [
+     {
+      "Printed": "a = −29.39k = 0.0351b = 0.9678",
+      "Known": false,
+      "Value": 0,
+      "Spread": 0,
+      "Unit": "k per minute; n and a have none"
+     },
+     {
+      "Printed": "0.995",
+      "Known": true,
+      "Value": 0.995,
+      "Spread": 0,
+      "Unit": "none"
+     },
+     {
+      "Printed": "0.03",
+      "Known": true,
+      "Value": 0.03,
+      "Spread": 0,
+      "Unit": "moisture ratio"
+     }
+    ]
+   },
+   {
+    "Of": "70 °C | Verna",
+    "Cells": [
+     {
+      "Printed": "a = −10.23k = 0.0362g = 0.0330",
+      "Known": false,
+      "Value": 0,
+      "Spread": 0,
+      "Unit": "k per minute; n and a have none"
+     },
+     {
+      "Printed": "0.995",
+      "Known": true,
+      "Value": 0.995,
+      "Spread": 0,
+      "Unit": "none"
+     },
+     {
+      "Printed": "0.03",
+      "Known": true,
+      "Value": 0.03,
+      "Spread": 0,
+      "Unit": "moisture ratio"
+     }
+    ]
+   },
+   {
+    "Of": "70 °C | Two-term",
+    "Cells": [
+     {
+      "Printed": "a = 0.2110ko = 0.0175b = 0.8820k = 0.0175",
+      "Known": false,
+      "Value": 0,
+      "Spread": 0,
+      "Unit": "k per minute; n and a have none"
+     },
+     {
+      "Printed": "0.974",
+      "Known": true,
+      "Value": 0.974,
+      "Spread": 0,
+      "Unit": "none"
+     },
+     {
+      "Printed": "0.06",
+      "Known": true,
+      "Value": 0.06,
+      "Spread": 0,
+      "Unit": "moisture ratio"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "ID": "pmc9824209-t3",
+  "Name": "Colour of basil fresh and dried",
+  "Table": "Table 3",
+  "Basis": "leaf",
+  "Heads": [
+   "a*",
+   "b*",
+   "L*"
+  ],
+  "From": {
+   "Name": "Rosane Patricia Ferreira Chaves and others, Plants, 2022 (PMC9824209)",
+   "Address": "https://europepmc.org/article/PMC/PMC9824209",
+   "Licence": "CC BY 4.0"
+  },
+  "Rows": [
+   {
+    "Of": "In natura",
+    "Cells": [
+     {
+      "Printed": "−13.99 a ± 0.66",
+      "Known": true,
+      "Value": -13.99,
+      "Spread": 0.66,
+      "Unit": "CIELAB"
+     },
+     {
+      "Printed": "21.33 a ± 0.02",
+      "Known": true,
+      "Value": 21.33,
+      "Spread": 0.02,
+      "Unit": "CIELAB"
+     },
+     {
+      "Printed": "34.20 a ± 1.27",
+      "Known": true,
+      "Value": 34.2,
+      "Spread": 1.27,
+      "Unit": "CIELAB"
+     }
+    ]
+   },
+   {
+    "Of": "Dried at 40 °C",
+    "Cells": [
+     {
+      "Printed": "0.24 b ± 0.04",
+      "Known": true,
+      "Value": 0.24,
+      "Spread": 0.04,
+      "Unit": "CIELAB"
+     },
+     {
+      "Printed": "12.35 b ± 0.53",
+      "Known": true,
+      "Value": 12.35,
+      "Spread": 0.53,
+      "Unit": "CIELAB"
+     },
+     {
+      "Printed": "26.55 b ± 0.85",
+      "Known": true,
+      "Value": 26.55,
+      "Spread": 0.85,
+      "Unit": "CIELAB"
+     }
+    ]
+   },
+   {
+    "Of": "Dried at 50 °C",
+    "Cells": [
+     {
+      "Printed": "0.29 b ± 0.08",
+      "Known": true,
+      "Value": 0.29,
+      "Spread": 0.08,
+      "Unit": "CIELAB"
+     },
+     {
+      "Printed": "10.99 bc ± 0.45",
+      "Known": true,
+      "Value": 10.99,
+      "Spread": 0.45,
+      "Unit": "CIELAB"
+     },
+     {
+      "Printed": "23.50 c ± 0.76",
+      "Known": true,
+      "Value": 23.5,
+      "Spread": 0.76,
+      "Unit": "CIELAB"
+     }
+    ]
+   },
+   {
+    "Of": "Dried at 60 °C",
+    "Cells": [
+     {
+      "Printed": "0.07 b ± 0.01",
+      "Known": true,
+      "Value": 0.07,
+      "Spread": 0.01,
+      "Unit": "CIELAB"
+     },
+     {
+      "Printed": "11.33 b ± 0.13",
+      "Known": true,
+      "Value": 11.33,
+      "Spread": 0.13,
+      "Unit": "CIELAB"
+     },
+     {
+      "Printed": "23.68 c ± 0.97",
+      "Known": true,
+      "Value": 23.68,
+      "Spread": 0.97,
+      "Unit": "CIELAB"
+     }
+    ]
+   },
+   {
+    "Of": "Dried at 70 °C",
+    "Cells": [
+     {
+      "Printed": "0.27 b ± 0.04",
+      "Known": true,
+      "Value": 0.27,
+      "Spread": 0.04,
+      "Unit": "CIELAB"
+     },
+     {
+      "Printed": "8.63 c ± 0.19",
+      "Known": true,
+      "Value": 8.63,
+      "Spread": 0.19,
+      "Unit": "CIELAB"
+     },
+     {
+      "Printed": "23.01 c ± 0.77",
+      "Known": true,
+      "Value": 23.01,
+      "Spread": 0.77,
+      "Unit": "CIELAB"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "ID": "pmc9824209-t4",
+  "Name": "Water held by dried basil against the damp of the air",
+  "Table": "Table 4",
+  "Basis": "dry matter, 25 °C",
+  "Heads": [
+   "coefficients",
+   "R2",
+   "root mean square error"
+  ],
+  "From": {
+   "Name": "Rosane Patricia Ferreira Chaves and others, Plants, 2022 (PMC9824209)",
+   "Address": "https://europepmc.org/article/PMC/PMC9824209",
+   "Licence": "CC BY 4.0"
+  },
+  "Rows": [
+   {
+    "Of": "Adsorption | Halsey",
+    "Cells": [
+     {
+      "Printed": "a = 12.01b = 1.47",
+      "Known": false,
+      "Value": 0,
+      "Spread": 0,
+      "Unit": "g water per 100 g dry matter"
+     },
+     {
+      "Printed": "0.996",
+      "Known": true,
+      "Value": 0.996,
+      "Spread": 0,
+      "Unit": "none"
+     },
+     {
+      "Printed": "0.339",
+      "Known": true,
+      "Value": 0.339,
+      "Spread": 0,
+      "Unit": "g/100 g"
+     }
+    ]
+   },
+   {
+    "Of": "Adsorption | Henderson",
+    "Cells": [
+     {
+      "Printed": "a = 7.23b = 0.54",
+      "Known": false,
+      "Value": 0,
+      "Spread": 0,
+      "Unit": "g water per 100 g dry matter"
+     },
+     {
+      "Printed": "0.982",
+      "Known": true,
+      "Value": 0.982,
+      "Spread": 0,
+      "Unit": "none"
+     },
+     {
+      "Printed": "0.715",
+      "Known": true,
+      "Value": 0.715,
+      "Spread": 0,
+      "Unit": "g/100 g"
+     }
+    ]
+   },
+   {
+    "Of": "Adsorption | Oswin",
+    "Cells": [
+     {
+      "Printed": "a = 7.23b = 0.54",
+      "Known": false,
+      "Value": 0,
+      "Spread": 0,
+      "Unit": "g water per 100 g dry matter"
+     },
+     {
+      "Printed": "0.998",
+      "Known": true,
+      "Value": 0.998,
+      "Spread": 0,
+      "Unit": "none"
+     },
+     {
+      "Printed": "0.213",
+      "Known": true,
+      "Value": 0.213,
+      "Spread": 0,
+      "Unit": "g/100 g"
+     }
+    ]
+   },
+   {
+    "Of": "Adsorption | Smith",
+    "Cells": [
+     {
+      "Printed": "a = 1.30b = 8.79",
+      "Known": false,
+      "Value": 0,
+      "Spread": 0,
+      "Unit": "g water per 100 g dry matter"
+     },
+     {
+      "Printed": "0.991",
+      "Known": true,
+      "Value": 0.991,
+      "Spread": 0,
+      "Unit": "none"
+     },
+     {
+      "Printed": "0.501",
+      "Known": true,
+      "Value": 0.501,
+      "Spread": 0,
+      "Unit": "g/100 g"
+     }
+    ]
+   },
+   {
+    "Of": "Adsorption | GAB",
+    "Cells": [
+     {
+      "Printed": "mo = 4.29c = 10.45k = 0.91",
+      "Known": false,
+      "Value": 0,
+      "Spread": 0,
+      "Unit": "g water per 100 g dry matter"
+     },
+     {
+      "Printed": "0.999",
+      "Known": true,
+      "Value": 0.999,
+      "Spread": 0,
+      "Unit": "none"
+     },
+     {
+      "Printed": "0.213",
+      "Known": true,
+      "Value": 0.213,
+      "Spread": 0,
+      "Unit": "g/100 g"
+     }
+    ]
+   },
+   {
+    "Of": "Adsorption | Peleg",
+    "Cells": [
+     {
+      "Printed": "a = 28.25b = 12.15c = 7.88d = 0.76",
+      "Known": false,
+      "Value": 0,
+      "Spread": 0,
+      "Unit": "g water per 100 g dry matter"
+     },
+     {
+      "Printed": "0.999",
+      "Known": true,
+      "Value": 0.999,
+      "Spread": 0,
+      "Unit": "none"
+     },
+     {
+      "Printed": "0.135",
+      "Known": true,
+      "Value": 0.135,
+      "Spread": 0,
+      "Unit": "g/100 g"
+     }
+    ]
+   },
+   {
+    "Of": "Desorption | Halsey",
+    "Cells": [
+     {
+      "Printed": "a = 77.77b = 2.08",
+      "Known": false,
+      "Value": 0,
+      "Spread": 0,
+      "Unit": "g water per 100 g dry matter"
+     },
+     {
+      "Printed": "0.980",
+      "Known": true,
+      "Value": 0.98,
+      "Spread": 0,
+      "Unit": "none"
+     },
+     {
+      "Printed": "0.684",
+      "Known": true,
+      "Value": 0.684,
+      "Spread": 0,
+      "Unit": "g/100 g"
+     }
+    ]
+   },
+   {
+    "Of": "Desorption | Henderson",
+    "Cells": [
+     {
+      "Printed": "a = 0.01b = 1.77",
+      "Known": false,
+      "Value": 0,
+      "Spread": 0,
+      "Unit": "g water per 100 g dry matter"
+     },
+     {
+      "Printed": "0.993",
+      "Known": true,
+      "Value": 0.993,
+      "Spread": 0,
+      "Unit": "none"
+     },
+     {
+      "Printed": "0.396",
+      "Known": true,
+      "Value": 0.396,
+      "Spread": 0,
+      "Unit": "g/100 g"
+     }
+    ]
+   },
+   {
+    "Of": "Desorption | Oswin",
+    "Cells": [
+     {
+      "Printed": "a = 10.08b = 0.37",
+      "Known": false,
+      "Value": 0,
+      "Spread": 0,
+      "Unit": "g water per 100 g dry matter"
+     },
+     {
+      "Printed": "0.997",
+      "Known": true,
+      "Value": 0.997,
+      "Spread": 0,
+      "Unit": "none"
+     },
+     {
+      "Printed": "0.253",
+      "Known": true,
+      "Value": 0.253,
+      "Spread": 0,
+      "Unit": "g/100 g"
+     }
+    ]
+   },
+   {
+    "Of": "Desorption | Smith",
+    "Cells": [
+     {
+      "Printed": "a = 4.26b = 7.94",
+      "Known": false,
+      "Value": 0,
+      "Spread": 0,
+      "Unit": "g water per 100 g dry matter"
+     },
+     {
+      "Printed": "0.989",
+      "Known": true,
+      "Value": 0.989,
+      "Spread": 0,
+      "Unit": "none"
+     },
+     {
+      "Printed": "0.510",
+      "Known": true,
+      "Value": 0.51,
+      "Spread": 0,
+      "Unit": "g/100 g"
+     }
+    ]
+   },
+   {
+    "Of": "Desorption | GAB",
+    "Cells": [
+     {
+      "Printed": "mo = 7.05c = 14.08k = 0.76",
+      "Known": false,
+      "Value": 0,
+      "Spread": 0,
+      "Unit": "g water per 100 g dry matter"
+     },
+     {
+      "Printed": "0.998",
+      "Known": true,
+      "Value": 0.998,
+      "Spread": 0,
+      "Unit": "none"
+     },
+     {
+      "Printed": "0.228",
+      "Known": true,
+      "Value": 0.228,
+      "Spread": 0,
+      "Unit": "g/100 g"
+     }
+    ]
+   },
+   {
+    "Of": "Desorption | Peleg",
+    "Cells": [
+     {
+      "Printed": "a = 15.15b = 15.30c = 6.64d = 0.59",
+      "Known": false,
+      "Value": 0,
+      "Spread": 0,
+      "Unit": "g water per 100 g dry matter"
+     },
+     {
+      "Printed": "0.999",
+      "Known": true,
+      "Value": 0.999,
+      "Spread": 0,
+      "Unit": "none"
+     },
+     {
+      "Printed": "0.147",
+      "Known": true,
+      "Value": 0.147,
+      "Spread": 0,
+      "Unit": "g/100 g"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "ID": "pmc8746197-t2",
+  "Name": "Taste and smell of basil infused at 65, 75, 85 and 100 °C",
+  "Table": "Table 2",
+  "Basis": "infusion of fresh basil",
+  "Heads": [
+   "65 °C",
+   "75 °C",
+   "85 °C",
+   "100 °C, the usual way"
+  ],
+  "From": {
+   "Name": "Artur Głuchowski and others, Molecules, 2021 (PMC8746197)",
+   "Address": "https://europepmc.org/article/PMC/PMC8746197",
+   "Licence": "CC BY 4.0"
+  },
+  "Rows": [
+   {
+    "Of": "Fresh odor",
+    "Cells": [
+     {
+      "Printed": "4.4 ± 0.5 a",
+      "Known": true,
+      "Value": 4.4,
+      "Spread": 0.5,
+      "Unit": "0 to 10"
+     },
+     {
+      "Printed": "4.5 ± 0.5 a",
+      "Known": true,
+      "Value": 4.5,
+      "Spread": 0.5,
+      "Unit": "0 to 10"
+     },
+     {
+      "Printed": "3.7 ± 0.5 a",
+      "Known": true,
+      "Value": 3.7,
+      "Spread": 0.5,
+      "Unit": "0 to 10"
+     },
+     {
+      "Printed": "4.3 ± 0.5 a",
+      "Known": true,
+      "Value": 4.3,
+      "Spread": 0.5,
+      "Unit": "0 to 10"
+     }
+    ]
+   },
+   {
+    "Of": "Natural basil odor",
+    "Cells": [
+     {
+      "Printed": "5.1 a ± 0.5 a",
+      "Known": true,
+      "Value": 5.1,
+      "Spread": 0.5,
+      "Unit": "0 to 10"
+     },
+     {
+      "Printed": "5.2 ± 0.5 a",
+      "Known": true,
+      "Value": 5.2,
+      "Spread": 0.5,
+      "Unit": "0 to 10"
+     },
+     {
+      "Printed": "4.8 ± 0.5 a",
+      "Known": true,
+      "Value": 4.8,
+      "Spread": 0.5,
+      "Unit": "0 to 10"
+     },
+     {
+      "Printed": "4.8 ± 0.5 a",
+      "Known": true,
+      "Value": 4.8,
+      "Spread": 0.5,
+      "Unit": "0 to 10"
+     }
+    ]
+   },
+   {
+    "Of": "Herbal odor",
+    "Cells": [
+     {
+      "Printed": "3.8 a ± 0.5 a",
+      "Known": true,
+      "Value": 3.8,
+      "Spread": 0.5,
+      "Unit": "0 to 10"
+     },
+     {
+      "Printed": "3.7 ± 0.5 a",
+      "Known": true,
+      "Value": 3.7,
+      "Spread": 0.5,
+      "Unit": "0 to 10"
+     },
+     {
+      "Printed": "3.2 ± 0.4 a",
+      "Known": true,
+      "Value": 3.2,
+      "Spread": 0.4,
+      "Unit": "0 to 10"
+     },
+     {
+      "Printed": "3.3 ± 0.5 a",
+      "Known": true,
+      "Value": 3.3,
+      "Spread": 0.5,
+      "Unit": "0 to 10"
+     }
+    ]
+   },
+   {
+    "Of": "Sweet odor",
+    "Cells": [
+     {
+      "Printed": "4.0 a ± 0.6 a",
+      "Known": true,
+      "Value": 4.0,
+      "Spread": 0.6,
+      "Unit": "0 to 10"
+     },
+     {
+      "Printed": "3.2 ± 0.5 a",
+      "Known": true,
+      "Value": 3.2,
+      "Spread": 0.5,
+      "Unit": "0 to 10"
+     },
+     {
+      "Printed": "3.0 ± 0.5 a",
+      "Known": true,
+      "Value": 3.0,
+      "Spread": 0.5,
+      "Unit": "0 to 10"
+     },
+     {
+      "Printed": "3.5 ± 0.4 a",
+      "Known": true,
+      "Value": 3.5,
+      "Spread": 0.4,
+      "Unit": "0 to 10"
+     }
+    ]
+   },
+   {
+    "Of": "Pungent odor",
+    "Cells": [
+     {
+      "Printed": "1.7 a ± 0.4 a",
+      "Known": true,
+      "Value": 1.7,
+      "Spread": 0.4,
+      "Unit": "0 to 10"
+     },
+     {
+      "Printed": "1.9 ± 0.4 a",
+      "Known": true,
+      "Value": 1.9,
+      "Spread": 0.4,
+      "Unit": "0 to 10"
+     },
+     {
+      "Printed": "2.0 ± 0.5 a",
+      "Known": true,
+      "Value": 2.0,
+      "Spread": 0.5,
+      "Unit": "0 to 10"
+     },
+     {
+      "Printed": "1,6 ± 0.5 a",
+      "Known": true,
+      "Value": 16.0,
+      "Spread": 0.5,
+      "Unit": "0 to 10"
+     }
+    ]
+   },
+   {
+    "Of": "Clove odor",
+    "Cells": [
+     {
+      "Printed": "2.3 a ± 0.4 a",
+      "Known": true,
+      "Value": 2.3,
+      "Spread": 0.4,
+      "Unit": "0 to 10"
+     },
+     {
+      "Printed": "2.3 ± 0.3 a",
+      "Known": true,
+      "Value": 2.3,
+      "Spread": 0.3,
+      "Unit": "0 to 10"
+     },
+     {
+      "Printed": "1.6 ± 0.2 a",
+      "Known": true,
+      "Value": 1.6,
+      "Spread": 0.2,
+      "Unit": "0 to 10"
+     },
+     {
+      "Printed": "2.2 ± 0.3 a",
+      "Known": true,
+      "Value": 2.2,
+      "Spread": 0.3,
+      "Unit": "0 to 10"
+     }
+    ]
+   },
+   {
+    "Of": "Anise odor",
+    "Cells": [
+     {
+      "Printed": "2.0 a ± 0.4 a",
+      "Known": true,
+      "Value": 2.0,
+      "Spread": 0.4,
+      "Unit": "0 to 10"
+     },
+     {
+      "Printed": "1.8 ± 0.4 a",
+      "Known": true,
+      "Value": 1.8,
+      "Spread": 0.4,
+      "Unit": "0 to 10"
+     },
+     {
+      "Printed": "1.4 ± 0.3 a",
+      "Known": true,
+      "Value": 1.4,
+      "Spread": 0.3,
+      "Unit": "0 to 10"
+     },
+     {
+      "Printed": "1.6 ± 0.3 a",
+      "Known": true,
+      "Value": 1.6,
+      "Spread": 0.3,
+      "Unit": "0 to 10"
+     }
+    ]
+   },
+   {
+    "Of": "Color intensity",
+    "Cells": [
+     {
+      "Printed": "7.0 ± 0.5 d",
+      "Known": true,
+      "Value": 7.0,
+      "Spread": 0.5,
+      "Unit": "0 to 10"
+     },
+     {
+      "Printed": "6.0 ± 0.4 c",
+      "Known": true,
+      "Value": 6.0,
+      "Spread": 0.4,
+      "Unit": "0 to 10"
+     },
+     {
+      "Printed": "1.2 ± 0.2 a",
+      "Known": true,
+      "Value": 1.2,
+      "Spread": 0.2,
+      "Unit": "0 to 10"
+     },
+     {
+      "Printed": "4.1 ± 0.4 b",
+      "Known": true,
+      "Value": 4.1,
+      "Spread": 0.4,
+      "Unit": "0 to 10"
+     }
+    ]
+   },
+   {
+    "Of": "Natural basil flavor",
+    "Cells": [
+     {
+      "Printed": "5.4 ± 0.4 a",
+      "Known": true,
+      "Value": 5.4,
+      "Spread": 0.4,
+      "Unit": "0 to 10"
+     },
+     {
+      "Printed": "5.0 ± 0.5 a",
+      "Known": true,
+      "Value": 5.0,
+      "Spread": 0.5,
+      "Unit": "0 to 10"
+     },
+     {
+      "Printed": "4.9 ± 0.6 a",
+      "Known": true,
+      "Value": 4.9,
+      "Spread": 0.6,
+      "Unit": "0 to 10"
+     },
+     {
+      "Printed": "4.4 ± 0.6 a",
+      "Known": true,
+      "Value": 4.4,
+      "Spread": 0.6,
+      "Unit": "0 to 10"
+     }
+    ]
+   },
+   {
+    "Of": "Fresh flavor",
+    "Cells": [
+     {
+      "Printed": "4.1 ± 0.8 a",
+      "Known": true,
+      "Value": 4.1,
+      "Spread": 0.8,
+      "Unit": "0 to 10"
+     },
+     {
+      "Printed": "2.9 ± 0.8 a",
+      "Known": true,
+      "Value": 2.9,
+      "Spread": 0.8,
+      "Unit": "0 to 10"
+     },
+     {
+      "Printed": "3.1 ± 0.7 a",
+      "Known": true,
+      "Value": 3.1,
+      "Spread": 0.7,
+      "Unit": "0 to 10"
+     },
+     {
+      "Printed": "3.9 ± 0.6 a",
+      "Known": true,
+      "Value": 3.9,
+      "Spread": 0.6,
+      "Unit": "0 to 10"
+     }
+    ]
+   },
+   {
+    "Of": "Herbal flavor",
+    "Cells": [
+     {
+      "Printed": "3.8 ± 0.6 a",
+      "Known": true,
+      "Value": 3.8,
+      "Spread": 0.6,
+      "Unit": "0 to 10"
+     },
+     {
+      "Printed": "3.7 ± 0.4 a",
+      "Known": true,
+      "Value": 3.7,
+      "Spread": 0.4,
+      "Unit": "0 to 10"
+     },
+     {
+      "Printed": "3.5 ± 0.5 a",
+      "Known": true,
+      "Value": 3.5,
+      "Spread": 0.5,
+      "Unit": "0 to 10"
+     },
+     {
+      "Printed": "3.9 ± 0.5 a",
+      "Known": true,
+      "Value": 3.9,
+      "Spread": 0.5,
+      "Unit": "0 to 10"
+     }
+    ]
+   },
+   {
+    "Of": "Sweet taste",
+    "Cells": [
+     {
+      "Printed": "2.2 ± 0.4 a",
+      "Known": true,
+      "Value": 2.2,
+      "Spread": 0.4,
+      "Unit": "0 to 10"
+     },
+     {
+      "Printed": "1.6 ± 0.3 a",
+      "Known": true,
+      "Value": 1.6,
+      "Spread": 0.3,
+      "Unit": "0 to 10"
+     },
+     {
+      "Printed": "1.8 ± 0.3 a",
+      "Known": true,
+      "Value": 1.8,
+      "Spread": 0.3,
+      "Unit": "0 to 10"
+     },
+     {
+      "Printed": "2.1 ± 0.4 a",
+      "Known": true,
+      "Value": 2.1,
+      "Spread": 0.4,
+      "Unit": "0 to 10"
+     }
+    ]
+   },
+   {
+    "Of": "Bitter taste",
+    "Cells": [
+     {
+      "Printed": "1.3 ± 0.3 a",
+      "Known": true,
+      "Value": 1.3,
+      "Spread": 0.3,
+      "Unit": "0 to 10"
+     },
+     {
+      "Printed": "1. 7 ± 0.3 a",
+      "Known": true,
+      "Value": 1.7,
+      "Spread": 0.3,
+      "Unit": "0 to 10"
+     },
+     {
+      "Printed": "2.0 ± 0.4 a",
+      "Known": true,
+      "Value": 2.0,
+      "Spread": 0.4,
+      "Unit": "0 to 10"
+     },
+     {
+      "Printed": "2.0 ± 0.4 a",
+      "Known": true,
+      "Value": 2.0,
+      "Spread": 0.4,
+      "Unit": "0 to 10"
+     }
+    ]
+   },
+   {
+    "Of": "Astringent sensation",
+    "Cells": [
+     {
+      "Printed": "2.0 ± 0.4 a",
+      "Known": true,
+      "Value": 2.0,
+      "Spread": 0.4,
+      "Unit": "0 to 10"
+     },
+     {
+      "Printed": "2.3 ± 0.4 a",
+      "Known": true,
+      "Value": 2.3,
+      "Spread": 0.4,
+      "Unit": "0 to 10"
+     },
+     {
+      "Printed": "2.4 ± 0.4 a",
+      "Known": true,
+      "Value": 2.4,
+      "Spread": 0.4,
+      "Unit": "0 to 10"
+     },
+     {
+      "Printed": "2.5 ± 0.5 a",
+      "Known": true,
+      "Value": 2.5,
+      "Spread": 0.5,
+      "Unit": "0 to 10"
+     }
+    ]
+   },
+   {
+    "Of": "Aftertaste",
+    "Cells": [
+     {
+      "Printed": "3.8 ± 0.6 a",
+      "Known": true,
+      "Value": 3.8,
+      "Spread": 0.6,
+      "Unit": "0 to 10"
+     },
+     {
+      "Printed": "3.7 ± 0.5 a",
+      "Known": true,
+      "Value": 3.7,
+      "Spread": 0.5,
+      "Unit": "0 to 10"
+     },
+     {
+      "Printed": "3.6 ± 0.6 a",
+      "Known": true,
+      "Value": 3.6,
+      "Spread": 0.6,
+      "Unit": "0 to 10"
+     },
+     {
+      "Printed": "3.5 ± 0.5 a",
+      "Known": true,
+      "Value": 3.5,
+      "Spread": 0.5,
+      "Unit": "0 to 10"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "ID": "pmc8746197-t3",
+  "Name": "Colour of basil infusions, fresh and after two hours",
+  "Table": "Table 3",
+  "Basis": "infusion, and the leaf left",
+  "Heads": [
+   "fresh leaf",
+   "65 °C",
+   "75 °C",
+   "85 °C",
+   "100 °C, the usual way"
+  ],
+  "From": {
+   "Name": "Artur Głuchowski and others, Molecules, 2021 (PMC8746197)",
+   "Address": "https://europepmc.org/article/PMC/PMC8746197",
+   "Licence": "CC BY 4.0"
+  },
+  "Rows": [
+   {
+    "Of": "Color of infusion after preparation | L",
+    "Cells": [
+     {
+      "Printed": "-",
+      "Known": false,
+      "Value": 0,
+      "Spread": 0,
+      "Unit": "CIELAB"
+     },
+     {
+      "Printed": "26.79 ± 0.83 a,A",
+      "Known": true,
+      "Value": 26.79,
+      "Spread": 0.83,
+      "Unit": "CIELAB"
+     },
+     {
+      "Printed": "30.25 ± 1.20 b,A",
+      "Known": true,
+      "Value": 30.25,
+      "Spread": 1.2,
+      "Unit": "CIELAB"
+     },
+     {
+      "Printed": "36.77 ± 0.94 c,A",
+      "Known": true,
+      "Value": 36.77,
+      "Spread": 0.94,
+      "Unit": "CIELAB"
+     },
+     {
+      "Printed": "32.82 ± 0.77 b,A",
+      "Known": true,
+      "Value": 32.82,
+      "Spread": 0.77,
+      "Unit": "CIELAB"
+     }
+    ]
+   },
+   {
+    "Of": "Color of infusion after preparation | a",
+    "Cells": [
+     {
+      "Printed": "-",
+      "Known": false,
+      "Value": 0,
+      "Spread": 0,
+      "Unit": "CIELAB"
+     },
+     {
+      "Printed": "8.24 ± 0.74 c,A",
+      "Known": true,
+      "Value": 8.24,
+      "Spread": 0.74,
+      "Unit": "CIELAB"
+     },
+     {
+      "Printed": "4.48 ± 0.75 b,A",
+      "Known": true,
+      "Value": 4.48,
+      "Spread": 0.75,
+      "Unit": "CIELAB"
+     },
+     {
+      "Printed": "0.01 ± 0.31 a,A",
+      "Known": true,
+      "Value": 0.01,
+      "Spread": 0.31,
+      "Unit": "CIELAB"
+     },
+     {
+      "Printed": "5.46 ± 0.44 b,A",
+      "Known": true,
+      "Value": 5.46,
+      "Spread": 0.44,
+      "Unit": "CIELAB"
+     }
+    ]
+   },
+   {
+    "Of": "Color of infusion after preparation | b",
+    "Cells": [
+     {
+      "Printed": "-",
+      "Known": false,
+      "Value": 0,
+      "Spread": 0,
+      "Unit": "CIELAB"
+     },
+     {
+      "Printed": "26.97 ± 0.88 c,A",
+      "Known": true,
+      "Value": 26.97,
+      "Spread": 0.88,
+      "Unit": "CIELAB"
+     },
+     {
+      "Printed": "21.91± 1.05 b,A",
+      "Known": true,
+      "Value": 21.91,
+      "Spread": 1.05,
+      "Unit": "CIELAB"
+     },
+     {
+      "Printed": "15.49 ± 0.52 a,A",
+      "Known": true,
+      "Value": 15.49,
+      "Spread": 0.52,
+      "Unit": "CIELAB"
+     },
+     {
+      "Printed": "17.43 ± 0.48 a,A",
+      "Known": true,
+      "Value": 17.43,
+      "Spread": 0.48,
+      "Unit": "CIELAB"
+     }
+    ]
+   },
+   {
+    "Of": "Color of infusion after 2h | L",
+    "Cells": [
+     {
+      "Printed": "-",
+      "Known": false,
+      "Value": 0,
+      "Spread": 0,
+      "Unit": "CIELAB"
+     },
+     {
+      "Printed": "16.51 ± 0.46 a,B",
+      "Known": true,
+      "Value": 16.51,
+      "Spread": 0.46,
+      "Unit": "CIELAB"
+     },
+     {
+      "Printed": "16.97 ±0.26 a,B",
+      "Known": true,
+      "Value": 16.97,
+      "Spread": 0.26,
+      "Unit": "CIELAB"
+     },
+     {
+      "Printed": "36.24 ± 0.46 c,A",
+      "Known": true,
+      "Value": 36.24,
+      "Spread": 0.46,
+      "Unit": "CIELAB"
+     },
+     {
+      "Printed": "25.60± 0.62 b,B",
+      "Known": true,
+      "Value": 25.6,
+      "Spread": 0.62,
+      "Unit": "CIELAB"
+     }
+    ]
+   },
+   {
+    "Of": "Color of infusion after 2h | a",
+    "Cells": [
+     {
+      "Printed": "-",
+      "Known": false,
+      "Value": 0,
+      "Spread": 0,
+      "Unit": "CIELAB"
+     },
+     {
+      "Printed": "17.11 ± 0.31 c,B",
+      "Known": true,
+      "Value": 17.11,
+      "Spread": 0.31,
+      "Unit": "CIELAB"
+     },
+     {
+      "Printed": "16.59 ± 0.18 c,B",
+      "Known": true,
+      "Value": 16.59,
+      "Spread": 0.18,
+      "Unit": "CIELAB"
+     },
+     {
+      "Printed": "0.22 ± 0.31 a,A",
+      "Known": true,
+      "Value": 0.22,
+      "Spread": 0.31,
+      "Unit": "CIELAB"
+     },
+     {
+      "Printed": "10.08 ± 0.17 b,B",
+      "Known": true,
+      "Value": 10.08,
+      "Spread": 0.17,
+      "Unit": "CIELAB"
+     }
+    ]
+   },
+   {
+    "Of": "Color of infusion after 2h | b",
+    "Cells": [
+     {
+      "Printed": "-",
+      "Known": false,
+      "Value": 0,
+      "Spread": 0,
+      "Unit": "CIELAB"
+     },
+     {
+      "Printed": "23.24 ± 0.46 b,B",
+      "Known": true,
+      "Value": 23.24,
+      "Spread": 0.46,
+      "Unit": "CIELAB"
+     },
+     {
+      "Printed": "24.02 ± 0.53 b,A",
+      "Known": true,
+      "Value": 24.02,
+      "Spread": 0.53,
+      "Unit": "CIELAB"
+     },
+     {
+      "Printed": "15.30 ± 0.46 a,A",
+      "Known": true,
+      "Value": 15.3,
+      "Spread": 0.46,
+      "Unit": "CIELAB"
+     },
+     {
+      "Printed": "24.08 ± 0.23 b,B",
+      "Known": true,
+      "Value": 24.08,
+      "Spread": 0.23,
+      "Unit": "CIELAB"
+     }
+    ]
+   },
+   {
+    "Of": "Color of leaves | L",
+    "Cells": [
+     {
+      "Printed": "34.89 c ± 0.83",
+      "Known": true,
+      "Value": 34.89,
+      "Spread": 0.83,
+      "Unit": "CIELAB"
+     },
+     {
+      "Printed": "9.8 ± 1.00 a",
+      "Known": true,
+      "Value": 9.8,
+      "Spread": 1.0,
+      "Unit": "CIELAB"
+     },
+     {
+      "Printed": "9.6 ± 1.41 a",
+      "Known": true,
+      "Value": 9.6,
+      "Spread": 1.41,
+      "Unit": "CIELAB"
+     },
+     {
+      "Printed": "8.4 a ± 0.69 a",
+      "Known": true,
+      "Value": 8.4,
+      "Spread": 0.69,
+      "Unit": "CIELAB"
+     },
+     {
+      "Printed": "18.8 ± 0.88 b",
+      "Known": true,
+      "Value": 18.8,
+      "Spread": 0.88,
+      "Unit": "CIELAB"
+     }
+    ]
+   },
+   {
+    "Of": "Color of leaves | a",
+    "Cells": [
+     {
+      "Printed": "−13.95 d ± 1.57",
+      "Known": true,
+      "Value": -13.95,
+      "Spread": 1.57,
+      "Unit": "CIELAB"
+     },
+     {
+      "Printed": "−5.6 ± 1.01 a",
+      "Known": true,
+      "Value": -5.6,
+      "Spread": 1.01,
+      "Unit": "CIELAB"
+     },
+     {
+      "Printed": "−3.8 ± 0.51 b",
+      "Known": true,
+      "Value": -3.8,
+      "Spread": 0.51,
+      "Unit": "CIELAB"
+     },
+     {
+      "Printed": "−0.3 ± 0.32 c",
+      "Known": true,
+      "Value": -0.3,
+      "Spread": 0.32,
+      "Unit": "CIELAB"
+     },
+     {
+      "Printed": "−11.7 ± 0.75 d",
+      "Known": true,
+      "Value": -11.7,
+      "Spread": 0.75,
+      "Unit": "CIELAB"
+     }
+    ]
+   },
+   {
+    "Of": "Color of leaves | b",
+    "Cells": [
+     {
+      "Printed": "45.14 c ± 1.62",
+      "Known": true,
+      "Value": 45.14,
+      "Spread": 1.62,
+      "Unit": "CIELAB"
+     },
+     {
+      "Printed": "16.6 ± 1.70 a",
+      "Known": true,
+      "Value": 16.6,
+      "Spread": 1.7,
+      "Unit": "CIELAB"
+     },
+     {
+      "Printed": "15.4 ± 2.77 a",
+      "Known": true,
+      "Value": 15.4,
+      "Spread": 2.77,
+      "Unit": "CIELAB"
+     },
+     {
+      "Printed": "14.2 a ± 1.18 a",
+      "Known": true,
+      "Value": 14.2,
+      "Spread": 1.18,
+      "Unit": "CIELAB"
+     },
+     {
+      "Printed": "31.6 ± 1.49 b",
+      "Known": true,
+      "Value": 31.6,
+      "Spread": 1.49,
+      "Unit": "CIELAB"
+     }
+    ]
+   },
+   {
+    "Of": "Color of leaves | C",
+    "Cells": [
+     {
+      "Printed": "46.99",
+      "Known": true,
+      "Value": 46.99,
+      "Spread": 0,
+      "Unit": "CIELAB"
+     },
+     {
+      "Printed": "17.48",
+      "Known": true,
+      "Value": 17.48,
+      "Spread": 0,
+      "Unit": "CIELAB"
+     },
+     {
+      "Printed": "15.90",
+      "Known": true,
+      "Value": 15.9,
+      "Spread": 0,
+      "Unit": "CIELAB"
+     },
+     {
+      "Printed": "13.87",
+      "Known": true,
+      "Value": 13.87,
+      "Spread": 0,
+      "Unit": "CIELAB"
+     },
+     {
+      "Printed": "34.03",
+      "Known": true,
+      "Value": 34.03,
+      "Spread": 0,
+      "Unit": "CIELAB"
+     }
+    ]
+   },
+   {
+    "Of": "Color of leaves | ΔC",
+    "Cells": [
+     {
+      "Printed": "-",
+      "Known": false,
+      "Value": 0,
+      "Spread": 0,
+      "Unit": "CIELAB"
+     },
+     {
+      "Printed": "29.54",
+      "Known": true,
+      "Value": 29.54,
+      "Spread": 0,
+      "Unit": "CIELAB"
+     },
+     {
+      "Printed": "31.11",
+      "Known": true,
+      "Value": 31.11,
+      "Spread": 0,
+      "Unit": "CIELAB"
+     },
+     {
+      "Printed": "33.80",
+      "Known": true,
+      "Value": 33.8,
+      "Spread": 0,
+      "Unit": "CIELAB"
+     },
+     {
+      "Printed": "13.20",
+      "Known": true,
+      "Value": 13.2,
+      "Spread": 0,
+      "Unit": "CIELAB"
+     }
+    ]
+   },
+   {
+    "Of": "Color of leaves | ΔE",
+    "Cells": [
+     {
+      "Printed": "-",
+      "Known": false,
+      "Value": 0,
+      "Spread": 0,
+      "Unit": "CIELAB"
+     },
+     {
+      "Printed": "38.56",
+      "Known": true,
+      "Value": 38.56,
+      "Spread": 0,
+      "Unit": "CIELAB"
+     },
+     {
+      "Printed": "39.92",
+      "Known": true,
+      "Value": 39.92,
+      "Spread": 0,
+      "Unit": "CIELAB"
+     },
+     {
+      "Printed": "42.88",
+      "Known": true,
+      "Value": 42.88,
+      "Spread": 0,
+      "Unit": "CIELAB"
+     },
+     {
+      "Printed": "20.42",
+      "Known": true,
+      "Value": 20.42,
+      "Spread": 0,
+      "Unit": "CIELAB"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "ID": "pmc5302349-t2",
+  "Name": "Oil of fresh dill leaf",
+  "Table": "Table 2",
+  "Basis": "fresh weight",
+  "Heads": [
+   "80 days from sowing",
+   "174 days"
+  ],
+  "From": {
+   "Name": "Hussein El-Zaeddi and others, Foods, 2016 (PMC5302349)",
+   "Address": "https://europepmc.org/article/PMC/PMC5302349",
+   "Licence": "CC BY 4.0"
+  },
+  "Rows": [
+   {
+    "Of": "trans-2-Hexenal",
+    "Cells": [
+     {
+      "Printed": "0.18 b ¥",
+      "Known": true,
+      "Value": 0.18,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "1.81 a",
+      "Known": true,
+      "Value": 1.81,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "α-Thujene",
+    "Cells": [
+     {
+      "Printed": "1.35 b",
+      "Known": true,
+      "Value": 1.35,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "1.81 a",
+      "Known": true,
+      "Value": 1.81,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "α-Pinene",
+    "Cells": [
+     {
+      "Printed": "7.84 b",
+      "Known": true,
+      "Value": 7.84,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "8.70 a",
+      "Known": true,
+      "Value": 8.7,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "Sabinene",
+    "Cells": [
+     {
+      "Printed": "0.35 b",
+      "Known": true,
+      "Value": 0.35,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "0.51 a",
+      "Known": true,
+      "Value": 0.51,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "Myrcene",
+    "Cells": [
+     {
+      "Printed": "2.41 b",
+      "Known": true,
+      "Value": 2.41,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "3.20 a",
+      "Known": true,
+      "Value": 3.2,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "β-Pinene",
+    "Cells": [
+     {
+      "Printed": "0.66 a",
+      "Known": true,
+      "Value": 0.66,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "0.31 b",
+      "Known": true,
+      "Value": 0.31,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "α-Phellandrene",
+    "Cells": [
+     {
+      "Printed": "342 b",
+      "Known": true,
+      "Value": 342.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "474 a",
+      "Known": true,
+      "Value": 474.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "p-Cymene",
+    "Cells": [
+     {
+      "Printed": "12.5 a",
+      "Known": true,
+      "Value": 12.5,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "3.92 b",
+      "Known": true,
+      "Value": 3.92,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "Limonene",
+    "Cells": [
+     {
+      "Printed": "17.6 b",
+      "Known": true,
+      "Value": 17.6,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "21.4 a",
+      "Known": true,
+      "Value": 21.4,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "β-Phellandrene",
+    "Cells": [
+     {
+      "Printed": "46.0 b",
+      "Known": true,
+      "Value": 46.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "60.0 a",
+      "Known": true,
+      "Value": 60.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "trans-β-Ocimene",
+    "Cells": [
+     {
+      "Printed": "5.13 b",
+      "Known": true,
+      "Value": 5.13,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "7.50 a",
+      "Known": true,
+      "Value": 7.5,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "Terpinolene",
+    "Cells": [
+     {
+      "Printed": "2.53 a",
+      "Known": true,
+      "Value": 2.53,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "0.33 b",
+      "Known": true,
+      "Value": 0.33,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "Undecane",
+    "Cells": [
+     {
+      "Printed": "4.38 a",
+      "Known": true,
+      "Value": 4.38,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "1.11 b",
+      "Known": true,
+      "Value": 1.11,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "Dill ether",
+    "Cells": [
+     {
+      "Printed": "46.2 b",
+      "Known": true,
+      "Value": 46.2,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "62.9 a",
+      "Known": true,
+      "Value": 62.9,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "Carvone",
+    "Cells": [
+     {
+      "Printed": "0.02 a",
+      "Known": true,
+      "Value": 0.02,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "0.02 a",
+      "Known": true,
+      "Value": 0.02,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "Tridecane",
+    "Cells": [
+     {
+      "Printed": "0.56 a",
+      "Known": true,
+      "Value": 0.56,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "0.20 b",
+      "Known": true,
+      "Value": 0.2,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "Germacrene-D",
+    "Cells": [
+     {
+      "Printed": "4.19 a",
+      "Known": true,
+      "Value": 4.19,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "1.38 b",
+      "Known": true,
+      "Value": 1.38,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "Myristicin",
+    "Cells": [
+     {
+      "Printed": "13.8 a",
+      "Known": true,
+      "Value": 13.8,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "0.02 b",
+      "Known": true,
+      "Value": 0.02,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "TOTAL",
+    "Cells": [
+     {
+      "Printed": "508 b",
+      "Known": true,
+      "Value": 508.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "649 a",
+      "Known": true,
+      "Value": 649.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "ID": "pmc5302349-t3",
+  "Name": "Oil of fresh parsley",
+  "Table": "Table 3",
+  "Basis": "fresh weight",
+  "Heads": [
+   "78 days from sowing",
+   "144 days",
+   "175 days"
+  ],
+  "From": {
+   "Name": "Hussein El-Zaeddi and others, Foods, 2016 (PMC5302349)",
+   "Address": "https://europepmc.org/article/PMC/PMC5302349",
+   "Licence": "CC BY 4.0"
+  },
+  "Rows": [
+   {
+    "Of": "α-Pinene",
+    "Cells": [
+     {
+      "Printed": "7.07 c ¥",
+      "Known": true,
+      "Value": 7.07,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "8.53 b",
+      "Known": true,
+      "Value": 8.53,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "9.65 a",
+      "Known": true,
+      "Value": 9.65,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "Sabinene",
+    "Cells": [
+     {
+      "Printed": "0.30 b",
+      "Known": true,
+      "Value": 0.3,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "0.38 b",
+      "Known": true,
+      "Value": 0.38,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "0.55 a",
+      "Known": true,
+      "Value": 0.55,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "Myrcene",
+    "Cells": [
+     {
+      "Printed": "27.0 a",
+      "Known": true,
+      "Value": 27.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "27.1 a",
+      "Known": true,
+      "Value": 27.1,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "24.3 b",
+      "Known": true,
+      "Value": 24.3,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "β-Pinene",
+    "Cells": [
+     {
+      "Printed": "2.47 c",
+      "Known": true,
+      "Value": 2.47,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "4.14 a",
+      "Known": true,
+      "Value": 4.14,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "3.64 b",
+      "Known": true,
+      "Value": 3.64,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "cis-3-Hexenyl acetate",
+    "Cells": [
+     {
+      "Printed": "1.73 a",
+      "Known": true,
+      "Value": 1.73,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "0.35 b",
+      "Known": true,
+      "Value": 0.35,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "0.33 b",
+      "Known": true,
+      "Value": 0.33,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "α-Phellandrene",
+    "Cells": [
+     {
+      "Printed": "6.46 c",
+      "Known": true,
+      "Value": 6.46,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "11.0 a",
+      "Known": true,
+      "Value": 11.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "8.63 b",
+      "Known": true,
+      "Value": 8.63,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "p-Cymene",
+    "Cells": [
+     {
+      "Printed": "1.40 b",
+      "Known": true,
+      "Value": 1.4,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "1.41 b",
+      "Known": true,
+      "Value": 1.41,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "1.83 a",
+      "Known": true,
+      "Value": 1.83,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "Limonene",
+    "Cells": [
+     {
+      "Printed": "12.5 b",
+      "Known": true,
+      "Value": 12.5,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "11.3 b",
+      "Known": true,
+      "Value": 11.3,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "13.7 a",
+      "Known": true,
+      "Value": 13.7,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "β-Phellandrene",
+    "Cells": [
+     {
+      "Printed": "101 c",
+      "Known": true,
+      "Value": 101.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "122 a",
+      "Known": true,
+      "Value": 122.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "110 b",
+      "Known": true,
+      "Value": 110.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "Trans-β-Ocimene",
+    "Cells": [
+     {
+      "Printed": "2.89 b",
+      "Known": true,
+      "Value": 2.89,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "2.33 c",
+      "Known": true,
+      "Value": 2.33,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "3.69 a",
+      "Known": true,
+      "Value": 3.69,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "γ-Terpinene",
+    "Cells": [
+     {
+      "Printed": "0.45 a",
+      "Known": true,
+      "Value": 0.45,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "0.29 b",
+      "Known": true,
+      "Value": 0.29,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "0.31 b",
+      "Known": true,
+      "Value": 0.31,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "Terpinolene",
+    "Cells": [
+     {
+      "Printed": "22.8 a",
+      "Known": true,
+      "Value": 22.8,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "17.2 b",
+      "Known": true,
+      "Value": 17.2,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "18.5 b",
+      "Known": true,
+      "Value": 18.5,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "1,3,8-p-Menthatriene",
+    "Cells": [
+     {
+      "Printed": "222 a",
+      "Known": true,
+      "Value": 222.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "159 c",
+      "Known": true,
+      "Value": 159.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "192 b",
+      "Known": true,
+      "Value": 192.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "α-Terpineol",
+    "Cells": [
+     {
+      "Printed": "0.26 c",
+      "Known": true,
+      "Value": 0.26,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "0.40 b",
+      "Known": true,
+      "Value": 0.4,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "0.82 a",
+      "Known": true,
+      "Value": 0.82,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "trans-β-Caryophyllene",
+    "Cells": [
+     {
+      "Printed": "0.61 c",
+      "Known": true,
+      "Value": 0.61,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "1.64 b",
+      "Known": true,
+      "Value": 1.64,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "2.15 a",
+      "Known": true,
+      "Value": 2.15,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "Germacrene-D",
+    "Cells": [
+     {
+      "Printed": "0.96 c",
+      "Known": true,
+      "Value": 0.96,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "1.63 a",
+      "Known": true,
+      "Value": 1.63,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "1.39 b",
+      "Known": true,
+      "Value": 1.39,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "Nerolidol",
+    "Cells": [
+     {
+      "Printed": "0.15 b",
+      "Known": true,
+      "Value": 0.15,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "0.07 c",
+      "Known": true,
+      "Value": 0.07,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "0.23 a",
+      "Known": true,
+      "Value": 0.23,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "Myristcin",
+    "Cells": [
+     {
+      "Printed": "45.1 a",
+      "Known": true,
+      "Value": 45.1,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "45.9 a",
+      "Known": true,
+      "Value": 45.9,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "25.9 b",
+      "Known": true,
+      "Value": 25.9,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "TOTAL",
+    "Cells": [
+     {
+      "Printed": "455 a",
+      "Known": true,
+      "Value": 455.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "414 b",
+      "Known": true,
+      "Value": 414.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "418 b",
+      "Known": true,
+      "Value": 418.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "ID": "pmc5302349-t4",
+  "Name": "Oil of fresh coriander leaf",
+  "Table": "Table 4",
+  "Basis": "fresh weight",
+  "Heads": [
+   "first cut",
+   "second cut",
+   "third cut"
+  ],
+  "From": {
+   "Name": "Hussein El-Zaeddi and others, Foods, 2016 (PMC5302349)",
+   "Address": "https://europepmc.org/article/PMC/PMC5302349",
+   "Licence": "CC BY 4.0"
+  },
+  "Rows": [
+   {
+    "Of": "Octane",
+    "Cells": [
+     {
+      "Printed": "16.9 c ¥",
+      "Known": true,
+      "Value": 16.9,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "20.7 a",
+      "Known": true,
+      "Value": 20.7,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "18.2 b",
+      "Known": true,
+      "Value": 18.2,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "cis-3-Hexenyl acetate",
+    "Cells": [
+     {
+      "Printed": "0.64 b",
+      "Known": true,
+      "Value": 0.64,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "1.17 a",
+      "Known": true,
+      "Value": 1.17,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "1.11 a",
+      "Known": true,
+      "Value": 1.11,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "Limonene",
+    "Cells": [
+     {
+      "Printed": "1.06 a",
+      "Known": true,
+      "Value": 1.06,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "0.18 b",
+      "Known": true,
+      "Value": 0.18,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "0.00 c",
+      "Known": true,
+      "Value": 0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "β-Phellandrene",
+    "Cells": [
+     {
+      "Printed": "0.04 c",
+      "Known": true,
+      "Value": 0.04,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "0.14 b",
+      "Known": true,
+      "Value": 0.14,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "1.39 a",
+      "Known": true,
+      "Value": 1.39,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "Undecane",
+    "Cells": [
+     {
+      "Printed": "0.45 b",
+      "Known": true,
+      "Value": 0.45,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "1.09 a",
+      "Known": true,
+      "Value": 1.09,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "0.36 b",
+      "Known": true,
+      "Value": 0.36,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "Linalool",
+    "Cells": [
+     {
+      "Printed": "0.06 a",
+      "Known": true,
+      "Value": 0.06,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "0.14 a",
+      "Known": true,
+      "Value": 0.14,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "0.05 a",
+      "Known": true,
+      "Value": 0.05,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "Nonanal",
+    "Cells": [
+     {
+      "Printed": "0.01 c",
+      "Known": true,
+      "Value": 0.01,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "0.92 a",
+      "Known": true,
+      "Value": 0.92,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "0.22 b",
+      "Known": true,
+      "Value": 0.22,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "Decanal",
+    "Cells": [
+     {
+      "Printed": "30.3 b",
+      "Known": true,
+      "Value": 30.3,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "25.5 c",
+      "Known": true,
+      "Value": 25.5,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "36.4 a",
+      "Known": true,
+      "Value": 36.4,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "Carvone",
+    "Cells": [
+     {
+      "Printed": "3.06 a",
+      "Known": true,
+      "Value": 3.06,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "0.01 c",
+      "Known": true,
+      "Value": 0.01,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "0.37 b",
+      "Known": true,
+      "Value": 0.37,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "E-2-Decenal",
+    "Cells": [
+     {
+      "Printed": "0.27 b",
+      "Known": true,
+      "Value": 0.27,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "0.39 b",
+      "Known": true,
+      "Value": 0.39,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "1.47 a",
+      "Known": true,
+      "Value": 1.47,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "1-Decanol",
+    "Cells": [
+     {
+      "Printed": "3.70 c",
+      "Known": true,
+      "Value": 3.7,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "5.05 b",
+      "Known": true,
+      "Value": 5.05,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "6.64 a",
+      "Known": true,
+      "Value": 6.64,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "Undecanal",
+    "Cells": [
+     {
+      "Printed": "2.23 c",
+      "Known": true,
+      "Value": 2.23,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "3.93 b",
+      "Known": true,
+      "Value": 3.93,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "6.70 a",
+      "Known": true,
+      "Value": 6.7,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "E-2-Undecenal",
+    "Cells": [
+     {
+      "Printed": "0.01 c",
+      "Known": true,
+      "Value": 0.01,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "0.44 b",
+      "Known": true,
+      "Value": 0.44,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "0.75 a",
+      "Known": true,
+      "Value": 0.75,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "1-Undecanol",
+    "Cells": [
+     {
+      "Printed": "0.05 b",
+      "Known": true,
+      "Value": 0.05,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "0.11 a",
+      "Known": true,
+      "Value": 0.11,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "0.05 b",
+      "Known": true,
+      "Value": 0.05,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "Decyl acetate",
+    "Cells": [
+     {
+      "Printed": "0.01 a",
+      "Known": true,
+      "Value": 0.01,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "0.03 a",
+      "Known": true,
+      "Value": 0.03,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "0.00 a",
+      "Known": true,
+      "Value": 0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "Dodecanal",
+    "Cells": [
+     {
+      "Printed": "24.1 a",
+      "Known": true,
+      "Value": 24.1,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "24.4 a",
+      "Known": true,
+      "Value": 24.4,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "17.6 b",
+      "Known": true,
+      "Value": 17.6,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "Z-2-Dodecenal",
+    "Cells": [
+     {
+      "Printed": "0.12 b",
+      "Known": true,
+      "Value": 0.12,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "0.26 a",
+      "Known": true,
+      "Value": 0.26,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "0.10 b",
+      "Known": true,
+      "Value": 0.1,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "E-2-Dodecenal",
+    "Cells": [
+     {
+      "Printed": "15.0 c",
+      "Known": true,
+      "Value": 15.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "39.9 a",
+      "Known": true,
+      "Value": 39.9,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "25.7 b",
+      "Known": true,
+      "Value": 25.7,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "E-2-Dodecen-1-ol",
+    "Cells": [
+     {
+      "Printed": "1.90 a",
+      "Known": true,
+      "Value": 1.9,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "1.00 b",
+      "Known": true,
+      "Value": 1.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "0.04 c",
+      "Known": true,
+      "Value": 0.04,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "1-Dodecanol",
+    "Cells": [
+     {
+      "Printed": "1.80 a",
+      "Known": true,
+      "Value": 1.8,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "0.21 b",
+      "Known": true,
+      "Value": 0.21,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "0.01 c",
+      "Known": true,
+      "Value": 0.01,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "Tridecanal",
+    "Cells": [
+     {
+      "Printed": "1.90 a",
+      "Known": true,
+      "Value": 1.9,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "1.18 b",
+      "Known": true,
+      "Value": 1.18,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "1.22 b",
+      "Known": true,
+      "Value": 1.22,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "E-2-Tridecenal",
+    "Cells": [
+     {
+      "Printed": "1.33 b",
+      "Known": true,
+      "Value": 1.33,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "4.69 a",
+      "Known": true,
+      "Value": 4.69,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "4.59 a",
+      "Known": true,
+      "Value": 4.59,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "1-Tetradecanol",
+    "Cells": [
+     {
+      "Printed": "0.12 b",
+      "Known": true,
+      "Value": 0.12,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "0.27 a",
+      "Known": true,
+      "Value": 0.27,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "0.08 b",
+      "Known": true,
+      "Value": 0.08,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "Tetradecanal",
+    "Cells": [
+     {
+      "Printed": "1.61 b",
+      "Known": true,
+      "Value": 1.61,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "1.98 a",
+      "Known": true,
+      "Value": 1.98,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "0.88 c",
+      "Known": true,
+      "Value": 0.88,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "TOTAL",
+    "Cells": [
+     {
+      "Printed": "107 c",
+      "Known": true,
+      "Value": 107.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "134 a",
+      "Known": true,
+      "Value": 134.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "124 b",
+      "Known": true,
+      "Value": 124.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "ID": "pmc5302349-t5",
+  "Name": "Oil of fresh mint",
+  "Table": "Table 5",
+  "Basis": "fresh weight",
+  "Heads": [
+   "133 days from sowing",
+   "189 days"
+  ],
+  "From": {
+   "Name": "Hussein El-Zaeddi and others, Foods, 2016 (PMC5302349)",
+   "Address": "https://europepmc.org/article/PMC/PMC5302349",
+   "Licence": "CC BY 4.0"
+  },
+  "Rows": [
+   {
+    "Of": "Santene",
+    "Cells": [
+     {
+      "Printed": "22.5 a ¥",
+      "Known": true,
+      "Value": 22.5,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "24.05 a",
+      "Known": true,
+      "Value": 24.05,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "Camphene",
+    "Cells": [
+     {
+      "Printed": "2.17 b",
+      "Known": true,
+      "Value": 2.17,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "3.50 a",
+      "Known": true,
+      "Value": 3.5,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "β-Pinene",
+    "Cells": [
+     {
+      "Printed": "12.3 a",
+      "Known": true,
+      "Value": 12.3,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "13.1 a",
+      "Known": true,
+      "Value": 13.1,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "Myrcene",
+    "Cells": [
+     {
+      "Printed": "23.6 b",
+      "Known": true,
+      "Value": 23.6,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "28.3 a",
+      "Known": true,
+      "Value": 28.3,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "cis-3-Hexenyl acetate",
+    "Cells": [
+     {
+      "Printed": "0.56 a",
+      "Known": true,
+      "Value": 0.56,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "0.62 a",
+      "Known": true,
+      "Value": 0.62,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "p-Cymene",
+    "Cells": [
+     {
+      "Printed": "1.29 b",
+      "Known": true,
+      "Value": 1.29,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "2.55 a",
+      "Known": true,
+      "Value": 2.55,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "α-Terpinene",
+    "Cells": [
+     {
+      "Printed": "0.54 b",
+      "Known": true,
+      "Value": 0.54,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "2.90 a",
+      "Known": true,
+      "Value": 2.9,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "Limonene",
+    "Cells": [
+     {
+      "Printed": "590 b",
+      "Known": true,
+      "Value": 590.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "735 a",
+      "Known": true,
+      "Value": 735.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "trans-β-Ocimene",
+    "Cells": [
+     {
+      "Printed": "19.1 a",
+      "Known": true,
+      "Value": 19.1,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "18.2 a",
+      "Known": true,
+      "Value": 18.2,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "γ-Terpinene",
+    "Cells": [
+     {
+      "Printed": "1.31 b",
+      "Known": true,
+      "Value": 1.31,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "5.17 a",
+      "Known": true,
+      "Value": 5.17,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "trans-Sabinene hydrate",
+    "Cells": [
+     {
+      "Printed": "34.3 b",
+      "Known": true,
+      "Value": 34.3,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "73.6 a",
+      "Known": true,
+      "Value": 73.6,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "Nonanal",
+    "Cells": [
+     {
+      "Printed": "10.6 a",
+      "Known": true,
+      "Value": 10.6,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "12.0 a",
+      "Known": true,
+      "Value": 12.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "Linalool",
+    "Cells": [
+     {
+      "Printed": "1.29 b",
+      "Known": true,
+      "Value": 1.29,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "2.23 a",
+      "Known": true,
+      "Value": 2.23,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "cis-Limonene oxide",
+    "Cells": [
+     {
+      "Printed": "1.28 a",
+      "Known": true,
+      "Value": 1.28,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "1.23 a",
+      "Known": true,
+      "Value": 1.23,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "trans-Limonene oxide",
+    "Cells": [
+     {
+      "Printed": "2.84 a",
+      "Known": true,
+      "Value": 2.84,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "1.79 b",
+      "Known": true,
+      "Value": 1.79,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "cis-p-Mentha-2,8-dien-1-ol",
+    "Cells": [
+     {
+      "Printed": "6.43 a",
+      "Known": true,
+      "Value": 6.43,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "6.39 a",
+      "Known": true,
+      "Value": 6.39,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "trans-p-Mentha-2,8-dien-1-ol",
+    "Cells": [
+     {
+      "Printed": "4.45 b",
+      "Known": true,
+      "Value": 4.45,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "11.4 a",
+      "Known": true,
+      "Value": 11.4,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "cis-Carveol",
+    "Cells": [
+     {
+      "Printed": "65.3 b",
+      "Known": true,
+      "Value": 65.3,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "85.8 a",
+      "Known": true,
+      "Value": 85.8,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "trans-Carveol",
+    "Cells": [
+     {
+      "Printed": "8.12 a",
+      "Known": true,
+      "Value": 8.12,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "9.73 a",
+      "Known": true,
+      "Value": 9.73,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "Carvone",
+    "Cells": [
+     {
+      "Printed": "2462 a",
+      "Known": true,
+      "Value": 2462.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "1854 b",
+      "Known": true,
+      "Value": 1854.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "Bornyl acetate",
+    "Cells": [
+     {
+      "Printed": "0.51 a",
+      "Known": true,
+      "Value": 0.51,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "0.43 a",
+      "Known": true,
+      "Value": 0.43,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "Carvomenthyl acetate",
+    "Cells": [
+     {
+      "Printed": "12.0 b",
+      "Known": true,
+      "Value": 12.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "14.7 a",
+      "Known": true,
+      "Value": 14.7,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "β-Bourbonene",
+    "Cells": [
+     {
+      "Printed": "14.6 a",
+      "Known": true,
+      "Value": 14.6,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "14.0 a",
+      "Known": true,
+      "Value": 14.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "β-Caryophyllene",
+    "Cells": [
+     {
+      "Printed": "2.30 b",
+      "Known": true,
+      "Value": 2.3,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "3.59 a",
+      "Known": true,
+      "Value": 3.59,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "trans-Caryophyllene",
+    "Cells": [
+     {
+      "Printed": "22.1 b",
+      "Known": true,
+      "Value": 22.1,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "35.5 a",
+      "Known": true,
+      "Value": 35.5,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "Alloaromadendrene",
+    "Cells": [
+     {
+      "Printed": "1.74 b",
+      "Known": true,
+      "Value": 1.74,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "2.57 a",
+      "Known": true,
+      "Value": 2.57,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "α-Humulene",
+    "Cells": [
+     {
+      "Printed": "3.58 b",
+      "Known": true,
+      "Value": 3.58,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "5.11 a",
+      "Known": true,
+      "Value": 5.11,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   },
+   {
+    "Of": "TOTAL",
+    "Cells": [
+     {
+      "Printed": "3326 a",
+      "Known": true,
+      "Value": 3326.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     },
+     {
+      "Printed": "2968 b",
+      "Known": true,
+      "Value": 2968.0,
+      "Spread": 0,
+      "Unit": "mg/kg"
+     }
+    ]
+   }
+  ]
+ }
+]

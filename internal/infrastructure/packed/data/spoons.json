@@ -1,0 +1,272 @@
+[
+ {
+  "Food": "Allspice, ground",
+  "Form": "",
+  "Of": "allspice",
+  "Grams": 1.9
+ },
+ {
+  "Food": "Anise seed",
+  "Form": "whole",
+  "Of": "anise",
+  "Grams": 2.1
+ },
+ {
+  "Food": "Basil, dried",
+  "Form": "ground",
+  "Of": "basil",
+  "Grams": 1.4
+ },
+ {
+  "Food": "Basil, dried",
+  "Form": "leaves",
+  "Of": "basil",
+  "Grams": 0.7
+ },
+ {
+  "Food": "Bay leaf",
+  "Form": "crumbled",
+  "Of": "bay-leaf",
+  "Grams": 0.6
+ },
+ {
+  "Food": "Black pepper",
+  "Form": "ground",
+  "Of": "black-pepper",
+  "Grams": 2.3
+ },
+ {
+  "Food": "Black pepper",
+  "Form": "whole",
+  "Of": "black-pepper",
+  "Grams": 2.9
+ },
+ {
+  "Food": "Caraway seed",
+  "Form": "",
+  "Of": "caraway",
+  "Grams": 2.1
+ },
+ {
+  "Food": "Cardamom",
+  "Form": "ground",
+  "Of": "cardamom",
+  "Grams": 2.0
+ },
+ {
+  "Food": "Cayenne",
+  "Form": "",
+  "Of": "",
+  "Grams": 1.8
+ },
+ {
+  "Food": "Celery seed",
+  "Form": "",
+  "Of": "celery-seed",
+  "Grams": 2.0
+ },
+ {
+  "Food": "Chervil, dried",
+  "Form": "",
+  "Of": "chervil",
+  "Grams": 0.6
+ },
+ {
+  "Food": "Chili powder",
+  "Form": "",
+  "Of": "",
+  "Grams": 2.7
+ },
+ {
+  "Food": "Cinnamon, ground",
+  "Form": "",
+  "Of": "",
+  "Grams": 2.6
+ },
+ {
+  "Food": "Cloves, ground",
+  "Form": "",
+  "Of": "clove",
+  "Grams": 2.1
+ },
+ {
+  "Food": "Coriander leaf, dried",
+  "Form": "",
+  "Of": "coriander-leaf",
+  "Grams": 0.6
+ },
+ {
+  "Food": "Coriander seed",
+  "Form": "",
+  "Of": "coriander-seed",
+  "Grams": 1.8
+ },
+ {
+  "Food": "Cumin seed",
+  "Form": "whole",
+  "Of": "cumin",
+  "Grams": 2.1
+ },
+ {
+  "Food": "Curry powder",
+  "Form": "",
+  "Of": "",
+  "Grams": 2.0
+ },
+ {
+  "Food": "Dill seed",
+  "Form": "",
+  "Of": "dill-seed",
+  "Grams": 2.1
+ },
+ {
+  "Food": "Dill weed, dried",
+  "Form": "",
+  "Of": "dill-leaf",
+  "Grams": 1.0
+ },
+ {
+  "Food": "Fennel seed",
+  "Form": "whole",
+  "Of": "fennel",
+  "Grams": 2.0
+ },
+ {
+  "Food": "Fenugreek seed",
+  "Form": "",
+  "Of": "fenugreek",
+  "Grams": 3.7
+ },
+ {
+  "Food": "Garlic powder",
+  "Form": "",
+  "Of": "",
+  "Grams": 3.1
+ },
+ {
+  "Food": "Ginger, ground",
+  "Form": "",
+  "Of": "ginger",
+  "Grams": 1.8
+ },
+ {
+  "Food": "Mace, ground",
+  "Form": "",
+  "Of": "mace",
+  "Grams": 1.7
+ },
+ {
+  "Food": "Marjoram, dried",
+  "Form": "",
+  "Of": "marjoram",
+  "Grams": 0.6
+ },
+ {
+  "Food": "Mustard seed, ground",
+  "Form": "",
+  "Of": "",
+  "Grams": 2.0
+ },
+ {
+  "Food": "Nutmeg, ground",
+  "Form": "",
+  "Of": "nutmeg",
+  "Grams": 2.2
+ },
+ {
+  "Food": "Onion powder",
+  "Form": "",
+  "Of": "",
+  "Grams": 2.4
+ },
+ {
+  "Food": "Oregano, dried",
+  "Form": "ground",
+  "Of": "oregano",
+  "Grams": 1.8
+ },
+ {
+  "Food": "Oregano, dried",
+  "Form": "leaves",
+  "Of": "oregano",
+  "Grams": 1.0
+ },
+ {
+  "Food": "Paprika",
+  "Form": "",
+  "Of": "paprika",
+  "Grams": 2.3
+ },
+ {
+  "Food": "Parsley, dried",
+  "Form": "",
+  "Of": "parsley",
+  "Grams": 0.5
+ },
+ {
+  "Food": "Poppy seed",
+  "Form": "",
+  "Of": "poppy-seed",
+  "Grams": 2.8
+ },
+ {
+  "Food": "Rosemary, dried",
+  "Form": "",
+  "Of": "rosemary",
+  "Grams": 1.2
+ },
+ {
+  "Food": "Saffron",
+  "Form": "",
+  "Of": "saffron",
+  "Grams": 0.7
+ },
+ {
+  "Food": "Sage, ground",
+  "Form": "",
+  "Of": "sage",
+  "Grams": 0.7
+ },
+ {
+  "Food": "Savory, ground",
+  "Form": "",
+  "Of": "",
+  "Grams": 1.4
+ },
+ {
+  "Food": "Tarragon, dried",
+  "Form": "ground",
+  "Of": "tarragon",
+  "Grams": 1.6
+ },
+ {
+  "Food": "Tarragon, dried",
+  "Form": "leaves",
+  "Of": "tarragon",
+  "Grams": 0.6
+ },
+ {
+  "Food": "Thyme, dried",
+  "Form": "ground",
+  "Of": "thyme",
+  "Grams": 1.4
+ },
+ {
+  "Food": "Thyme, dried",
+  "Form": "leaves",
+  "Of": "thyme",
+  "Grams": 1.0
+ },
+ {
+  "Food": "Turmeric, ground",
+  "Form": "",
+  "Of": "turmeric",
+  "Grams": 3.0
+ },
+ {
+  "Food": "White pepper",
+  "Form": "ground",
+  "Of": "black-pepper",
+  "Grams": 2.4
+ }
+]

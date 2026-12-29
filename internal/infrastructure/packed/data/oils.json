@@ -1,0 +1,722 @@
+[
+ {
+  "Plant": "clove",
+  "Molecule": "eugenol",
+  "Value": 87.39,
+  "Unit": "% of peak area",
+  "Of": "Clove oil from whole buds",
+  "From": {
+   "Name": "Dorsaf Ben Hassine and others, BioMed Research International, 2021 (PMC8352679)",
+   "Address": "https://europepmc.org/article/PMC/PMC8352679",
+   "Licence": "CC BY 4.0"
+  }
+ },
+ {
+  "Plant": "dill-leaf",
+  "Molecule": "alpha-pinene",
+  "Value": 7.84,
+  "Unit": "mg/kg",
+  "Of": "Oil of fresh dill leaf, 80 days from sowing",
+  "From": {
+   "Name": "Hussein El-Zaeddi and others, Foods, 2016 (PMC5302349)",
+   "Address": "https://europepmc.org/article/PMC/PMC5302349",
+   "Licence": "CC BY 4.0"
+  }
+ },
+ {
+  "Plant": "dill-leaf",
+  "Molecule": "p-cymene",
+  "Value": 12.5,
+  "Unit": "mg/kg",
+  "Of": "Oil of fresh dill leaf, 80 days from sowing",
+  "From": {
+   "Name": "Hussein El-Zaeddi and others, Foods, 2016 (PMC5302349)",
+   "Address": "https://europepmc.org/article/PMC/PMC5302349",
+   "Licence": "CC BY 4.0"
+  }
+ },
+ {
+  "Plant": "dill-leaf",
+  "Molecule": "plus-limonene",
+  "Value": 17.6,
+  "Unit": "mg/kg",
+  "Of": "Oil of fresh dill leaf, 80 days from sowing",
+  "From": {
+   "Name": "Hussein El-Zaeddi and others, Foods, 2016 (PMC5302349)",
+   "Address": "https://europepmc.org/article/PMC/PMC5302349",
+   "Licence": "CC BY 4.0"
+  }
+ },
+ {
+  "Plant": "dill-leaf",
+  "Molecule": "myristicin",
+  "Value": 13.8,
+  "Unit": "mg/kg",
+  "Of": "Oil of fresh dill leaf, 80 days from sowing",
+  "From": {
+   "Name": "Hussein El-Zaeddi and others, Foods, 2016 (PMC5302349)",
+   "Address": "https://europepmc.org/article/PMC/PMC5302349",
+   "Licence": "CC BY 4.0"
+  }
+ },
+ {
+  "Plant": "parsley",
+  "Molecule": "alpha-pinene",
+  "Value": 7.07,
+  "Unit": "mg/kg",
+  "Of": "Oil of fresh parsley, 78 days from sowing",
+  "From": {
+   "Name": "Hussein El-Zaeddi and others, Foods, 2016 (PMC5302349)",
+   "Address": "https://europepmc.org/article/PMC/PMC5302349",
+   "Licence": "CC BY 4.0"
+  }
+ },
+ {
+  "Plant": "parsley",
+  "Molecule": "p-cymene",
+  "Value": 1.4,
+  "Unit": "mg/kg",
+  "Of": "Oil of fresh parsley, 78 days from sowing",
+  "From": {
+   "Name": "Hussein El-Zaeddi and others, Foods, 2016 (PMC5302349)",
+   "Address": "https://europepmc.org/article/PMC/PMC5302349",
+   "Licence": "CC BY 4.0"
+  }
+ },
+ {
+  "Plant": "parsley",
+  "Molecule": "plus-limonene",
+  "Value": 12.5,
+  "Unit": "mg/kg",
+  "Of": "Oil of fresh parsley, 78 days from sowing",
+  "From": {
+   "Name": "Hussein El-Zaeddi and others, Foods, 2016 (PMC5302349)",
+   "Address": "https://europepmc.org/article/PMC/PMC5302349",
+   "Licence": "CC BY 4.0"
+  }
+ },
+ {
+  "Plant": "parsley",
+  "Molecule": "p-mentha-1-3-8-triene",
+  "Value": 222.0,
+  "Unit": "mg/kg",
+  "Of": "Oil of fresh parsley, 78 days from sowing",
+  "From": {
+   "Name": "Hussein El-Zaeddi and others, Foods, 2016 (PMC5302349)",
+   "Address": "https://europepmc.org/article/PMC/PMC5302349",
+   "Licence": "CC BY 4.0"
+  }
+ },
+ {
+  "Plant": "parsley",
+  "Molecule": "beta-caryophyllene",
+  "Value": 0.61,
+  "Unit": "mg/kg",
+  "Of": "Oil of fresh parsley, 78 days from sowing",
+  "From": {
+   "Name": "Hussein El-Zaeddi and others, Foods, 2016 (PMC5302349)",
+   "Address": "https://europepmc.org/article/PMC/PMC5302349",
+   "Licence": "CC BY 4.0"
+  }
+ },
+ {
+  "Plant": "parsley",
+  "Molecule": "myristicin",
+  "Value": 45.1,
+  "Unit": "mg/kg",
+  "Of": "Oil of fresh parsley, 78 days from sowing",
+  "From": {
+   "Name": "Hussein El-Zaeddi and others, Foods, 2016 (PMC5302349)",
+   "Address": "https://europepmc.org/article/PMC/PMC5302349",
+   "Licence": "CC BY 4.0"
+  }
+ },
+ {
+  "Plant": "coriander-leaf",
+  "Molecule": "plus-limonene",
+  "Value": 1.06,
+  "Unit": "mg/kg",
+  "Of": "Oil of fresh coriander leaf, first cut",
+  "From": {
+   "Name": "Hussein El-Zaeddi and others, Foods, 2016 (PMC5302349)",
+   "Address": "https://europepmc.org/article/PMC/PMC5302349",
+   "Licence": "CC BY 4.0"
+  }
+ },
+ {
+  "Plant": "coriander-leaf",
+  "Molecule": "linalool",
+  "Value": 0.06,
+  "Unit": "mg/kg",
+  "Of": "Oil of fresh coriander leaf, first cut",
+  "From": {
+   "Name": "Hussein El-Zaeddi and others, Foods, 2016 (PMC5302349)",
+   "Address": "https://europepmc.org/article/PMC/PMC5302349",
+   "Licence": "CC BY 4.0"
+  }
+ },
+ {
+  "Plant": "coriander-leaf",
+  "Molecule": "e-2-decenal",
+  "Value": 0.27,
+  "Unit": "mg/kg",
+  "Of": "Oil of fresh coriander leaf, first cut",
+  "From": {
+   "Name": "Hussein El-Zaeddi and others, Foods, 2016 (PMC5302349)",
+   "Address": "https://europepmc.org/article/PMC/PMC5302349",
+   "Licence": "CC BY 4.0"
+  }
+ },
+ {
+  "Plant": "spearmint",
+  "Molecule": "p-cymene",
+  "Value": 1.29,
+  "Unit": "mg/kg",
+  "Of": "Oil of fresh mint, 133 days from sowing",
+  "From": {
+   "Name": "Hussein El-Zaeddi and others, Foods, 2016 (PMC5302349)",
+   "Address": "https://europepmc.org/article/PMC/PMC5302349",
+   "Licence": "CC BY 4.0"
+  }
+ },
+ {
+  "Plant": "spearmint",
+  "Molecule": "plus-limonene",
+  "Value": 590.0,
+  "Unit": "mg/kg",
+  "Of": "Oil of fresh mint, 133 days from sowing",
+  "From": {
+   "Name": "Hussein El-Zaeddi and others, Foods, 2016 (PMC5302349)",
+   "Address": "https://europepmc.org/article/PMC/PMC5302349",
+   "Licence": "CC BY 4.0"
+  }
+ },
+ {
+  "Plant": "spearmint",
+  "Molecule": "linalool",
+  "Value": 1.29,
+  "Unit": "mg/kg",
+  "Of": "Oil of fresh mint, 133 days from sowing",
+  "From": {
+   "Name": "Hussein El-Zaeddi and others, Foods, 2016 (PMC5302349)",
+   "Address": "https://europepmc.org/article/PMC/PMC5302349",
+   "Licence": "CC BY 4.0"
+  }
+ },
+ {
+  "Plant": "spearmint",
+  "Molecule": "minus-carvone",
+  "Value": 2462.0,
+  "Unit": "mg/kg",
+  "Of": "Oil of fresh mint, 133 days from sowing",
+  "From": {
+   "Name": "Hussein El-Zaeddi and others, Foods, 2016 (PMC5302349)",
+   "Address": "https://europepmc.org/article/PMC/PMC5302349",
+   "Licence": "CC BY 4.0"
+  }
+ },
+ {
+  "Plant": "spearmint",
+  "Molecule": "beta-caryophyllene",
+  "Value": 2.3,
+  "Unit": "mg/kg",
+  "Of": "Oil of fresh mint, 133 days from sowing",
+  "From": {
+   "Name": "Hussein El-Zaeddi and others, Foods, 2016 (PMC5302349)",
+   "Address": "https://europepmc.org/article/PMC/PMC5302349",
+   "Licence": "CC BY 4.0"
+  }
+ },
+ {
+  "Plant": "cardamom",
+  "Molecule": "alpha-pinene",
+  "Value": 1.3,
+  "Unit": "% of peak area",
+  "Of": "Oils of cardamom, cumin and dill weed",
+  "From": {
+   "Name": "Aysegul Mutlu-Ingok and Funda Karbancioglu-Guler, Molecules : A Journal of Synthetic Chemistry and Natural Product Chemistry, 2017 (PMC6152346)",
+   "Address": "https://europepmc.org/article/PMC/PMC6152346",
+   "Licence": "CC BY 4.0"
+  }
+ },
+ {
+  "Plant": "cumin",
+  "Molecule": "alpha-pinene",
+  "Value": 0.7,
+  "Unit": "% of peak area",
+  "Of": "Oils of cardamom, cumin and dill weed",
+  "From": {
+   "Name": "Aysegul Mutlu-Ingok and Funda Karbancioglu-Guler, Molecules : A Journal of Synthetic Chemistry and Natural Product Chemistry, 2017 (PMC6152346)",
+   "Address": "https://europepmc.org/article/PMC/PMC6152346",
+   "Licence": "CC BY 4.0"
+  }
+ },
+ {
+  "Plant": "dill-leaf",
+  "Molecule": "alpha-pinene",
+  "Value": 1.0,
+  "Unit": "% of peak area",
+  "Of": "Oils of cardamom, cumin and dill weed",
+  "From": {
+   "Name": "Aysegul Mutlu-Ingok and Funda Karbancioglu-Guler, Molecules : A Journal of Synthetic Chemistry and Natural Product Chemistry, 2017 (PMC6152346)",
+   "Address": "https://europepmc.org/article/PMC/PMC6152346",
+   "Licence": "CC BY 4.0"
+  }
+ },
+ {
+  "Plant": "cardamom",
+  "Molecule": "plus-limonene",
+  "Value": 2.1,
+  "Unit": "% of peak area",
+  "Of": "Oils of cardamom, cumin and dill weed",
+  "From": {
+   "Name": "Aysegul Mutlu-Ingok and Funda Karbancioglu-Guler, Molecules : A Journal of Synthetic Chemistry and Natural Product Chemistry, 2017 (PMC6152346)",
+   "Address": "https://europepmc.org/article/PMC/PMC6152346",
+   "Licence": "CC BY 4.0"
+  }
+ },
+ {
+  "Plant": "dill-leaf",
+  "Molecule": "plus-limonene",
+  "Value": 27.4,
+  "Unit": "% of peak area",
+  "Of": "Oils of cardamom, cumin and dill weed",
+  "From": {
+   "Name": "Aysegul Mutlu-Ingok and Funda Karbancioglu-Guler, Molecules : A Journal of Synthetic Chemistry and Natural Product Chemistry, 2017 (PMC6152346)",
+   "Address": "https://europepmc.org/article/PMC/PMC6152346",
+   "Licence": "CC BY 4.0"
+  }
+ },
+ {
+  "Plant": "cardamom",
+  "Molecule": "1-8-cineole",
+  "Value": 29.2,
+  "Unit": "% of peak area",
+  "Of": "Oils of cardamom, cumin and dill weed",
+  "From": {
+   "Name": "Aysegul Mutlu-Ingok and Funda Karbancioglu-Guler, Molecules : A Journal of Synthetic Chemistry and Natural Product Chemistry, 2017 (PMC6152346)",
+   "Address": "https://europepmc.org/article/PMC/PMC6152346",
+   "Licence": "CC BY 4.0"
+  }
+ },
+ {
+  "Plant": "cumin",
+  "Molecule": "p-cymene",
+  "Value": 8.3,
+  "Unit": "% of peak area",
+  "Of": "Oils of cardamom, cumin and dill weed",
+  "From": {
+   "Name": "Aysegul Mutlu-Ingok and Funda Karbancioglu-Guler, Molecules : A Journal of Synthetic Chemistry and Natural Product Chemistry, 2017 (PMC6152346)",
+   "Address": "https://europepmc.org/article/PMC/PMC6152346",
+   "Licence": "CC BY 4.0"
+  }
+ },
+ {
+  "Plant": "dill-leaf",
+  "Molecule": "p-cymene",
+  "Value": 4.7,
+  "Unit": "% of peak area",
+  "Of": "Oils of cardamom, cumin and dill weed",
+  "From": {
+   "Name": "Aysegul Mutlu-Ingok and Funda Karbancioglu-Guler, Molecules : A Journal of Synthetic Chemistry and Natural Product Chemistry, 2017 (PMC6152346)",
+   "Address": "https://europepmc.org/article/PMC/PMC6152346",
+   "Licence": "CC BY 4.0"
+  }
+ },
+ {
+  "Plant": "cardamom",
+  "Molecule": "linalool",
+  "Value": 3.6,
+  "Unit": "% of peak area",
+  "Of": "Oils of cardamom, cumin and dill weed",
+  "From": {
+   "Name": "Aysegul Mutlu-Ingok and Funda Karbancioglu-Guler, Molecules : A Journal of Synthetic Chemistry and Natural Product Chemistry, 2017 (PMC6152346)",
+   "Address": "https://europepmc.org/article/PMC/PMC6152346",
+   "Licence": "CC BY 4.0"
+  }
+ },
+ {
+  "Plant": "cardamom",
+  "Molecule": "terpinen-4-ol",
+  "Value": 0.6,
+  "Unit": "% of peak area",
+  "Of": "Oils of cardamom, cumin and dill weed",
+  "From": {
+   "Name": "Aysegul Mutlu-Ingok and Funda Karbancioglu-Guler, Molecules : A Journal of Synthetic Chemistry and Natural Product Chemistry, 2017 (PMC6152346)",
+   "Address": "https://europepmc.org/article/PMC/PMC6152346",
+   "Licence": "CC BY 4.0"
+  }
+ },
+ {
+  "Plant": "cumin",
+  "Molecule": "cuminaldehyde",
+  "Value": 24.1,
+  "Unit": "% of peak area",
+  "Of": "Oils of cardamom, cumin and dill weed",
+  "From": {
+   "Name": "Aysegul Mutlu-Ingok and Funda Karbancioglu-Guler, Molecules : A Journal of Synthetic Chemistry and Natural Product Chemistry, 2017 (PMC6152346)",
+   "Address": "https://europepmc.org/article/PMC/PMC6152346",
+   "Licence": "CC BY 4.0"
+  }
+ },
+ {
+  "Plant": "cardamom",
+  "Molecule": "alpha-pinene",
+  "Value": 0.7,
+  "Unit": "% of oil",
+  "Of": "Oils of green, Ethiopian and black cardamom",
+  "From": {
+   "Name": "Emira Noumi and others, Molecules, 2018 (PMC6278479)",
+   "Address": "https://europepmc.org/article/PMC/PMC6278479",
+   "Licence": "CC BY 4.0"
+  }
+ },
+ {
+  "Plant": "korarima",
+  "Molecule": "alpha-pinene",
+  "Value": 1.4,
+  "Unit": "% of oil",
+  "Of": "Oils of green, Ethiopian and black cardamom",
+  "From": {
+   "Name": "Emira Noumi and others, Molecules, 2018 (PMC6278479)",
+   "Address": "https://europepmc.org/article/PMC/PMC6278479",
+   "Licence": "CC BY 4.0"
+  }
+ },
+ {
+  "Plant": "black-cardamom",
+  "Molecule": "alpha-pinene",
+  "Value": 1.3,
+  "Unit": "% of oil",
+  "Of": "Oils of green, Ethiopian and black cardamom",
+  "From": {
+   "Name": "Emira Noumi and others, Molecules, 2018 (PMC6278479)",
+   "Address": "https://europepmc.org/article/PMC/PMC6278479",
+   "Licence": "CC BY 4.0"
+  }
+ },
+ {
+  "Plant": "cardamom",
+  "Molecule": "p-cymene",
+  "Value": 1.1,
+  "Unit": "% of oil",
+  "Of": "Oils of green, Ethiopian and black cardamom",
+  "From": {
+   "Name": "Emira Noumi and others, Molecules, 2018 (PMC6278479)",
+   "Address": "https://europepmc.org/article/PMC/PMC6278479",
+   "Licence": "CC BY 4.0"
+  }
+ },
+ {
+  "Plant": "korarima",
+  "Molecule": "p-cymene",
+  "Value": 4.5,
+  "Unit": "% of oil",
+  "Of": "Oils of green, Ethiopian and black cardamom",
+  "From": {
+   "Name": "Emira Noumi and others, Molecules, 2018 (PMC6278479)",
+   "Address": "https://europepmc.org/article/PMC/PMC6278479",
+   "Licence": "CC BY 4.0"
+  }
+ },
+ {
+  "Plant": "black-cardamom",
+  "Molecule": "p-cymene",
+  "Value": 2.6,
+  "Unit": "% of oil",
+  "Of": "Oils of green, Ethiopian and black cardamom",
+  "From": {
+   "Name": "Emira Noumi and others, Molecules, 2018 (PMC6278479)",
+   "Address": "https://europepmc.org/article/PMC/PMC6278479",
+   "Licence": "CC BY 4.0"
+  }
+ },
+ {
+  "Plant": "cardamom",
+  "Molecule": "plus-limonene",
+  "Value": 2.5,
+  "Unit": "% of oil",
+  "Of": "Oils of green, Ethiopian and black cardamom",
+  "From": {
+   "Name": "Emira Noumi and others, Molecules, 2018 (PMC6278479)",
+   "Address": "https://europepmc.org/article/PMC/PMC6278479",
+   "Licence": "CC BY 4.0"
+  }
+ },
+ {
+  "Plant": "korarima",
+  "Molecule": "plus-limonene",
+  "Value": 5.4,
+  "Unit": "% of oil",
+  "Of": "Oils of green, Ethiopian and black cardamom",
+  "From": {
+   "Name": "Emira Noumi and others, Molecules, 2018 (PMC6278479)",
+   "Address": "https://europepmc.org/article/PMC/PMC6278479",
+   "Licence": "CC BY 4.0"
+  }
+ },
+ {
+  "Plant": "black-cardamom",
+  "Molecule": "plus-limonene",
+  "Value": 2.4,
+  "Unit": "% of oil",
+  "Of": "Oils of green, Ethiopian and black cardamom",
+  "From": {
+   "Name": "Emira Noumi and others, Molecules, 2018 (PMC6278479)",
+   "Address": "https://europepmc.org/article/PMC/PMC6278479",
+   "Licence": "CC BY 4.0"
+  }
+ },
+ {
+  "Plant": "cardamom",
+  "Molecule": "1-8-cineole",
+  "Value": 55.4,
+  "Unit": "% of oil",
+  "Of": "Oils of green, Ethiopian and black cardamom",
+  "From": {
+   "Name": "Emira Noumi and others, Molecules, 2018 (PMC6278479)",
+   "Address": "https://europepmc.org/article/PMC/PMC6278479",
+   "Licence": "CC BY 4.0"
+  }
+ },
+ {
+  "Plant": "korarima",
+  "Molecule": "1-8-cineole",
+  "Value": 51.8,
+  "Unit": "% of oil",
+  "Of": "Oils of green, Ethiopian and black cardamom",
+  "From": {
+   "Name": "Emira Noumi and others, Molecules, 2018 (PMC6278479)",
+   "Address": "https://europepmc.org/article/PMC/PMC6278479",
+   "Licence": "CC BY 4.0"
+  }
+ },
+ {
+  "Plant": "black-cardamom",
+  "Molecule": "1-8-cineole",
+  "Value": 41.7,
+  "Unit": "% of oil",
+  "Of": "Oils of green, Ethiopian and black cardamom",
+  "From": {
+   "Name": "Emira Noumi and others, Molecules, 2018 (PMC6278479)",
+   "Address": "https://europepmc.org/article/PMC/PMC6278479",
+   "Licence": "CC BY 4.0"
+  }
+ },
+ {
+  "Plant": "cardamom",
+  "Molecule": "linalool",
+  "Value": 0.9,
+  "Unit": "% of oil",
+  "Of": "Oils of green, Ethiopian and black cardamom",
+  "From": {
+   "Name": "Emira Noumi and others, Molecules, 2018 (PMC6278479)",
+   "Address": "https://europepmc.org/article/PMC/PMC6278479",
+   "Licence": "CC BY 4.0"
+  }
+ },
+ {
+  "Plant": "korarima",
+  "Molecule": "linalool",
+  "Value": 0.6,
+  "Unit": "% of oil",
+  "Of": "Oils of green, Ethiopian and black cardamom",
+  "From": {
+   "Name": "Emira Noumi and others, Molecules, 2018 (PMC6278479)",
+   "Address": "https://europepmc.org/article/PMC/PMC6278479",
+   "Licence": "CC BY 4.0"
+  }
+ },
+ {
+  "Plant": "black-cardamom",
+  "Molecule": "linalool",
+  "Value": 3.0,
+  "Unit": "% of oil",
+  "Of": "Oils of green, Ethiopian and black cardamom",
+  "From": {
+   "Name": "Emira Noumi and others, Molecules, 2018 (PMC6278479)",
+   "Address": "https://europepmc.org/article/PMC/PMC6278479",
+   "Licence": "CC BY 4.0"
+  }
+ },
+ {
+  "Plant": "cardamom",
+  "Molecule": "terpinen-4-ol",
+  "Value": 3.3,
+  "Unit": "% of oil",
+  "Of": "Oils of green, Ethiopian and black cardamom",
+  "From": {
+   "Name": "Emira Noumi and others, Molecules, 2018 (PMC6278479)",
+   "Address": "https://europepmc.org/article/PMC/PMC6278479",
+   "Licence": "CC BY 4.0"
+  }
+ },
+ {
+  "Plant": "korarima",
+  "Molecule": "terpinen-4-ol",
+  "Value": 10.4,
+  "Unit": "% of oil",
+  "Of": "Oils of green, Ethiopian and black cardamom",
+  "From": {
+   "Name": "Emira Noumi and others, Molecules, 2018 (PMC6278479)",
+   "Address": "https://europepmc.org/article/PMC/PMC6278479",
+   "Licence": "CC BY 4.0"
+  }
+ },
+ {
+  "Plant": "black-cardamom",
+  "Molecule": "terpinen-4-ol",
+  "Value": 1.7,
+  "Unit": "% of oil",
+  "Of": "Oils of green, Ethiopian and black cardamom",
+  "From": {
+   "Name": "Emira Noumi and others, Molecules, 2018 (PMC6278479)",
+   "Address": "https://europepmc.org/article/PMC/PMC6278479",
+   "Licence": "CC BY 4.0"
+  }
+ },
+ {
+  "Plant": "black-cardamom",
+  "Molecule": "neral",
+  "Value": 0.9,
+  "Unit": "% of oil",
+  "Of": "Oils of green, Ethiopian and black cardamom",
+  "From": {
+   "Name": "Emira Noumi and others, Molecules, 2018 (PMC6278479)",
+   "Address": "https://europepmc.org/article/PMC/PMC6278479",
+   "Licence": "CC BY 4.0"
+  }
+ },
+ {
+  "Plant": "black-cardamom",
+  "Molecule": "e-2-decenal",
+  "Value": 0.7,
+  "Unit": "% of oil",
+  "Of": "Oils of green, Ethiopian and black cardamom",
+  "From": {
+   "Name": "Emira Noumi and others, Molecules, 2018 (PMC6278479)",
+   "Address": "https://europepmc.org/article/PMC/PMC6278479",
+   "Licence": "CC BY 4.0"
+  }
+ },
+ {
+  "Plant": "black-cardamom",
+  "Molecule": "thymol",
+  "Value": 0.3,
+  "Unit": "% of oil",
+  "Of": "Oils of green, Ethiopian and black cardamom",
+  "From": {
+   "Name": "Emira Noumi and others, Molecules, 2018 (PMC6278479)",
+   "Address": "https://europepmc.org/article/PMC/PMC6278479",
+   "Licence": "CC BY 4.0"
+  }
+ },
+ {
+  "Plant": "sage",
+  "Molecule": "alpha-pinene",
+  "Value": 5.0,
+  "Unit": "% of oil",
+  "Of": "Sage oil from Albania",
+  "From": {
+   "Name": "Jonathan D. Craft and others, Medicines, 2017 (PMC5622382)",
+   "Address": "https://europepmc.org/article/PMC/PMC5622382",
+   "Licence": "CC BY 4.0"
+  }
+ },
+ {
+  "Plant": "sage",
+  "Molecule": "p-cymene",
+  "Value": 0.6,
+  "Unit": "% of oil",
+  "Of": "Sage oil from Albania",
+  "From": {
+   "Name": "Jonathan D. Craft and others, Medicines, 2017 (PMC5622382)",
+   "Address": "https://europepmc.org/article/PMC/PMC5622382",
+   "Licence": "CC BY 4.0"
+  }
+ },
+ {
+  "Plant": "sage",
+  "Molecule": "plus-limonene",
+  "Value": 1.5,
+  "Unit": "% of oil",
+  "Of": "Sage oil from Albania",
+  "From": {
+   "Name": "Jonathan D. Craft and others, Medicines, 2017 (PMC5622382)",
+   "Address": "https://europepmc.org/article/PMC/PMC5622382",
+   "Licence": "CC BY 4.0"
+  }
+ },
+ {
+  "Plant": "sage",
+  "Molecule": "1-8-cineole",
+  "Value": 26.9,
+  "Unit": "% of oil",
+  "Of": "Sage oil from Albania",
+  "From": {
+   "Name": "Jonathan D. Craft and others, Medicines, 2017 (PMC5622382)",
+   "Address": "https://europepmc.org/article/PMC/PMC5622382",
+   "Licence": "CC BY 4.0"
+  }
+ },
+ {
+  "Plant": "sage",
+  "Molecule": "linalool",
+  "Value": 0.3,
+  "Unit": "% of oil",
+  "Of": "Sage oil from Albania",
+  "From": {
+   "Name": "Jonathan D. Craft and others, Medicines, 2017 (PMC5622382)",
+   "Address": "https://europepmc.org/article/PMC/PMC5622382",
+   "Licence": "CC BY 4.0"
+  }
+ },
+ {
+  "Plant": "sage",
+  "Molecule": "alpha-thujone",
+  "Value": 17.2,
+  "Unit": "% of oil",
+  "Of": "Sage oil from Albania",
+  "From": {
+   "Name": "Jonathan D. Craft and others, Medicines, 2017 (PMC5622382)",
+   "Address": "https://europepmc.org/article/PMC/PMC5622382",
+   "Licence": "CC BY 4.0"
+  }
+ },
+ {
+  "Plant": "sage",
+  "Molecule": "camphor",
+  "Value": 12.8,
+  "Unit": "% of oil",
+  "Of": "Sage oil from Albania",
+  "From": {
+   "Name": "Jonathan D. Craft and others, Medicines, 2017 (PMC5622382)",
+   "Address": "https://europepmc.org/article/PMC/PMC5622382",
+   "Licence": "CC BY 4.0"
+  }
+ },
+ {
+  "Plant": "sage",
+  "Molecule": "terpinen-4-ol",
+  "Value": 0.5,
+  "Unit": "% of oil",
+  "Of": "Sage oil from Albania",
+  "From": {
+   "Name": "Jonathan D. Craft and others, Medicines, 2017 (PMC5622382)",
+   "Address": "https://europepmc.org/article/PMC/PMC5622382",
+   "Licence": "CC BY 4.0"
+  }
+ },
+ {
+  "Plant": "sage",
+  "Molecule": "beta-caryophyllene",
+  "Value": 4.9,
+  "Unit": "% of oil",
+  "Of": "Sage oil from Albania",
+  "From": {
+   "Name": "Jonathan D. Craft and others, Medicines, 2017 (PMC5622382)",
+   "Address": "https://europepmc.org/article/PMC/PMC5622382",
+   "Licence": "CC BY 4.0"
+  }
+ }
+]
