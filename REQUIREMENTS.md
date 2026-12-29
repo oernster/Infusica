@@ -39,7 +39,7 @@ Out of scope (decided, not deferred):
 
 - Remedies, doses, essential oils to swallow, health advice, how much to eat.
 - Gathering in the wild: no page tells a plant for picking.
-- Prices, shops, brands and orders of quality.
+- Prices of shops, shops, brands and orders of quality. The reader may write down prices of their own (FR-104).
 - One heat for one name of a chilli.
 - Saying that anything is free of an allergen; saying how long a thing keeps, unless a food safety authority says it.
 - Which goes with which, worked out from shared molecules.
@@ -55,7 +55,7 @@ Out of scope (decided, not deferred):
 | Tablet | The reMarkable Paper Pro this runs on |
 | AppLoad | Community xovi extension that adds application launchers to the tablet's interface |
 | Subject | One part of the app, with a tile of its own on the front page |
-| Label | What stands behind what is showing: Sources (words and figures of a named source), Measured (values a named study printed), Worked out (the app's own arithmetic) or Schematic (a drawing that explains, not to scale) |
+| Label | What stands behind what is showing: Sources (words and figures of a named source), Measured (values a named study printed), Worked out (the app's own arithmetic), Schematic (a drawing that explains, not to scale) or Yours (what the reader wrote down) |
 | Entry | One herb or one spice as a cook knows it. Two entries may come of one plant |
 | Herb | An entry of which the leaf, the stem or the whole green top is eaten, with lavender the one flower among them. A rule of this app's own |
 | Spice | Every other entry: fruit, seed, bark, root, bud, stigma, bulb, resin and one lichen. The same rule |
@@ -164,7 +164,7 @@ Words in quotation marks are the words on a button.
 **FR-001 Front page** (Must, phase 1)
 Infusica shall show a front page with one tile for each subject in that release; a tap on a tile opens its subject. Herbs and
 Spices shall have one tile each, of one size, side by side.
-Acceptance: 1.0.0 shows twelve tiles; 1.1.0 shows My herbs and spices as well; the number under each tile equals the one a test counts in the data.
+Acceptance: 1.0.0 shows twelve tiles; 1.1.0 shows My herbs and spices as well, which says "yours to write"; the number under each other tile equals the one a test counts in the data.
 
 **FR-002 Label of a page** (Must, phase 1)
 Infusica shall show on every subject's page the word Sources, Measured, Worked out or Schematic for what is showing.
@@ -548,23 +548,26 @@ Each page is drawn in both layouts for the user's approval before it is built. F
 
 **FR-100 My blends** (Must, phase 2)
 When the reader starts a blend or takes a copy of one built in, Infusica shall keep it apart from those built in, with its parts by mass, its trials and how each came out, by hand first and by keys where wanted.
-Acceptance: changing the blend later leaves an earlier trial as it was.
+A copy has the weights where every part of the recipe has one and never a guessed one.
+Acceptance: changing the blend later leaves an earlier trial as it was; 40 g of 94 g is 42.6%.
 
 **FR-101 My shelf** (Must, phase 2)
 When the reader enters a jar, Infusica shall keep what it is, whole or ground, where it came from, the day it was opened and what is left.
-Acceptance: an update of the app leaves it as it was; the app says of no jar that it is still good.
+Infusica shall set the jars beside the blends built in and name what each lacks. A jar counts as the herb or spice whose name it bears; an empty jar counts for nothing; plain "cinnamon" in a blend means any.
+Blends of which the source names fewer than three parts are left out and the page says so.
+Acceptance: an update of the app leaves it as it was; the app says of no jar that it is still good; with every part of a blend on the shelf it says so and with those jars empty it does not; a jar that has no page here is named as not counted.
 
 **FR-102 My garden** (Must, phase 2)
 When the reader writes down a sowing or a picking, Infusica shall keep it with its day, its plant and its notes.
-Acceptance: the days are the reader's own; the app adds no reminder of its own.
+Acceptance: the days are the reader's own; the app adds no reminder of its own; a plant with a day on 1 January or on 31 December keeps its name in sight.
 
 **FR-103 Tastings and comparing** (Must, phase 2)
-When the reader writes down a tasting, Infusica shall keep it and show two or three side by side; words offered for taste are the app's own; what one lacks reads "not written down".
-Acceptance: a test with an entry that has only a name.
+When the reader writes down a tasting, Infusica shall keep it and show two or three side by side; words offered for taste are 24 of the app's own and the page says that they are no standard; what one lacks reads "not written down". Blends stand beside one another too, by the shares of their parts.
+Acceptance: a test with an entry that has only a name; a blend with nothing weighed is said to have no bar.
 
 **FR-104 What a blend cost** (Should, phase 2)
 When the reader enters what a part cost, Infusica shall show the cost of the blend; an unknown cost is named, never left out silently.
-Acceptance: 0.5 kg at 12.00 a kg adds 6.00.
+Acceptance: 40 g at 9.00 a kg add 0.36; with the price of clove missing the page names clove and says that the blend cost more.
 
 **FR-105 A copy out and in** (Must, phase 2)
 When the reader asks for a copy, Infusica shall write all entries as JSON and as CSV into one folder on the tablet and name it; when the
@@ -672,7 +675,7 @@ food by its picture: no page helps to know a wild plant. The next is an allergen
 | Pairing foods by shared molecules | Left out | No source in hand shows that shared molecules make a good pair |
 | A flavour wheel | Left out | Others' wheels are not free |
 | Infusing as minutes for a cup or a pot | Grind and surface, oil and water | The research holds ideal curves only: no minutes could be promised |
-| Fourteen sections | Twelve tiles; Find, Bookmarks and About these figures from every page | As the other apps |
+| Fourteen sections | Twelve tiles, thirteen with My herbs and spices; Find, Bookmarks and About these figures from every page | As the other apps |
 | Coloured papers and muted greens | Pure colours on white | Muted shades read as grey on this panel |
 | Original summaries | Sentences of the sources, unchanged | No text written by AI |
 
@@ -686,8 +689,6 @@ food by its picture: no page helps to know a wild plant. The next is an allergen
 | Q-4 | Does the microscope page stay if its small pictures are not clear on the panel? | The user, on the tablet | Open: see A-2. Recommended: keep it, one picture larger to a page |
 
 ## Appendix C: Traceability
-
-FR-100 to FR-108 are of the second release and have no test yet.
 
 | Requirement | The test that fails when it breaks |
 |---|---|
@@ -777,6 +778,15 @@ FR-100 to FR-108 are of the second release and have no test yet.
 | FR-095 | `application`: `TestHotWithMild`; `domain/heat`: `TestMixed` |
 | FR-096 | `application`: `TestHotWithMild`; `domain/heat`: `TestTakes` |
 | FR-097 | `application`: `TestOilAndWater`; `domain/workings`: `TestInOil` |
+| FR-100 | `application`: `TestABlendIsWrittenDown`, `TestATrialKeepsItsBlend`, `TestATapKeepsWhatThePenWrote`, `TestALongBlend`, `TestABlendIsCopied`; `domain/own`: `TestTheSharesOfABlend`, `TestWhatChangedSince`, `TestAnotherForm`; `tests/fit`: `TestEveryCopyOfAHeldBlendFits` |
+| FR-101 | `application`: `TestAJarIsPutOnTheShelf`, `TestTheShelfIsSorted`, `TestWhatTheShelfCanMake`, `TestPartsAndJarsKnowOfEachOther`; `domain/blends`: `TestBlendsBesideAShelf`; `TestEntriesAfterARestart` in the shared `infrastructure/records` |
+| FR-102 | `application`: `TestADayInTheGarden`; `domain/own`: `TestADayThroughItsYear`; `tests/fit`: `TestEveryPageOfMineFits` |
+| FR-103 | `application`: `TestATasting`, `TestTheTastingsAreSorted`, `TestSideBySide`; `domain/own`: `TestBlendsTogether` |
+| FR-104 | `application`: `TestWhatABlendCosts` |
+| FR-105 | `application`: `TestACopyOutAndIn`; `TestCopies` in the shared `infrastructure/records` |
+| FR-106 | `application`: `TestACopyOutAndIn`; `TestCopiesThatAreBroken` in the shared `infrastructure/records` |
+| FR-107 | `application`: `TestDeletingAJar`; `TestDeleting` in the shared `application/diary` |
+| FR-108 | `application`: `TestWhatCouldNotBeRead`; `TestASaveThatFails` in the shared `application/diary` |
 | NFR-SPEED-001 | `tests/speed`, run on the tablet |
 | NFR-START-001 | by hand on the tablet |
 | NFR-ACCURATE-001 | `cmd/packinfusica` against the sources themselves |
@@ -787,16 +797,16 @@ FR-100 to FR-108 are of the second release and have no test yet.
 | NFR-COLOUR-002 | the `ui/theme` tests, in reMarkablePro-common |
 | NFR-COLOUR-003 | the `qtfb` tests, in reMarkablePro-common |
 | NFR-COLOUR-004 | the golden images of `cmd/screenshot`, each looked at beside its drawing |
-| NFR-LEGIBLE-001 | `tests/fit`: `TestEveryPageFits` |
+| NFR-LEGIBLE-001 | `tests/fit`: `TestEveryPageFits`, `TestEveryPageOfMineFits` |
 | NFR-NET-001 | the `ui/atlas/loop` tests, in reMarkablePro-common |
 | NFR-AWAKE-001 | the `awake` tests, in reMarkablePro-common |
-| NFR-DATA-001 | the `statefile` and `notebooks` tests, in reMarkablePro-common |
+| NFR-DATA-001 | the `statefile`, `notebooks` and `records` tests, in reMarkablePro-common |
 | NFR-PRIV-001 | `.`: `TestTheAppNamesItselfAndItsPage` |
 | NFR-LOG-001 | the `runtime` tests, in reMarkablePro-common |
 
 ### Page by requirement
 
-Every page drawn for 1.0.0, in reading order. FR-002, FR-003, FR-008 and the quality requirements hold for all of them.
+Every page drawn, in reading order; those from `MINE` on came with 1.1.0. FR-002, FR-003, FR-008 and the quality requirements hold for all of them.
 
 | Page | Shows | Requirements |
 |---|---|---|
@@ -833,6 +843,17 @@ Every page drawn for 1.0.0, in reading order. FR-002, FR-003, FR-008 and the qua
 | `OILWATER` | Oil and water | FR-097 |
 | `FIND`, `FIND-NONE` | What "cur" finds; nothing found | FR-014, FR-015 |
 | `ABOUT` | About these figures | FR-004 |
+| `MINE` | The shelf, the garden, the blends and the tastings at a glance; what it says while nothing is written | FR-100 to FR-103 |
+| `SHELF`, `JAR` | The jars by name or by what is left; one of them | FR-101 |
+| `PANTRY` | Which blends the shelf has the parts for | FR-101 |
+| `MYBLENDS`, `MYBLEND`, `PART`, `TOCOPY` | The list; one with its jar; one part; the recipes to copy | FR-100 |
+| `TRIALS`, `TRIAL` | All trials; one beside the blend of today | FR-100 |
+| `YEAR`, `INGARDEN` | The garden's year; one day of it | FR-102 |
+| `TASTINGS`, `TASTING`, `WORDS` | The list; one with its sprig; the words to choose from | FR-103 |
+| `PICK`, `BESIDE` | What to set side by side; blends or tastings beside one another | FR-103 |
+| `COST` | What a blend or a trial cost | FR-104 |
+| `COPY`, `COMING` | A copy out; a copy in | FR-105, FR-106 |
+| `DELETE`, `UNSAVED` | Asking before an entry goes; what could not be saved | FR-107, FR-108 |
 
 No drawing of their own, since the shared code of the sister apps shows them as it does there: FR-005 to FR-007, FR-010, FR-013, FR-017. FR-011, FR-018 and FR-021 are held by tests over all pages.
 FR-028 (the map of one plant), FR-076 (one fault), a person's page and a custom's page follow pages drawn here: `PLACE`, `METHOD` and `MOMENT`.

@@ -23,7 +23,7 @@ func TestTheScreensMatchTheirGoldens(t *testing.T) {
 		t.Fatal(err)
 	}
 	about.Subtitle, about.Version, about.Credits = application.Motto, "1.0.0", look.Credits // a version that stays
-	shots, err := shot.Draw(testkit.Held(), testkit.Now, about, atlas.Pictures{Read: commonkit.Picture, Log: &commonkit.Log{}}, &commonkit.Log{})
+	shots, err := shot.Draw(testkit.Held(), testkit.Now, about, atlas.Pictures{Read: commonkit.Picture, Log: &commonkit.Log{}}, &commonkit.Log{}, nil)
 	if err != nil {
 		t.Fatal(err)
 	}

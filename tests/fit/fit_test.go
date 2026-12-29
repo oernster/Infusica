@@ -4,6 +4,7 @@ package fit
 import (
 	"testing"
 
+	"remarkablepro-common/application/diary"
 	"remarkablepro-common/domain/dials"
 	"remarkablepro-common/domain/surface"
 	commonkit "remarkablepro-common/testkit"
@@ -25,7 +26,7 @@ const leastPages = 1000
 // FR-005, FR-021, NFR-LEGIBLE-001: every page in both layouts holds its words, none is a dead end and
 // nothing leads to nowhere.
 func TestEveryPageFits(t *testing.T) {
-	leafkit.Crawl{Book: testkit.Book(), Name: application.Name, Motto: application.Motto, Kinds: []string{"Sources", "Measured", "Worked out", "Schematic"}, Least: leastPages, Fronts: testkit.Fronts(), Single: true}.Everywhere(t)
+	leafkit.Crawl{Book: testkit.Book(), Name: application.Name, Motto: application.Motto, Kinds: []string{"Sources", "Measured", "Worked out", "Schematic", diary.Yours}, Least: leastPages, Fronts: testkit.Fronts(), Single: true}.Everywhere(t)
 }
 
 // FR-014, FR-015: every line that Find shows is whole in both layouts, as is what it says when it finds nothing.

@@ -4,12 +4,15 @@ import (
 	"slices"
 	"strconv"
 	"strings"
+	"unicode"
+	"unicode/utf8"
 
 	"remarkablepro-common/application/compendium"
 	"remarkablepro-common/application/leaves"
 	"remarkablepro-common/domain/almanac"
 	"remarkablepro-common/domain/cited"
 	"remarkablepro-common/domain/dials"
+	"remarkablepro-common/domain/text"
 	"remarkablepro-common/domain/told"
 )
 
@@ -81,7 +84,54 @@ func figure(n int) string { return strconv.Itoa(n) }
 
 func count(n int, what string) string { return figure(n) + " " + what }
 
-func capital(s string) string { return strings.ToUpper(s[:1]) + s[1:] }
+// capital is some words with a capital letter at their head.
+var capital = text.Capital
+
+// shortName is a name of the reader's for show within a sentence or on a button, where one of any length has no room. What
+// is kept is always the whole of it.
+func shortName(name string) string {
+	const most = 28 // letters
+	fits := func(s string) bool { return utf8.RuneCountInString(s) <= most }
+	if out := text.FitWords(name, fits); out != text.Ellipsis {
+		return out
+	}
+	return string([]rune(name)[:most]) + text.Ellipsis // one word longer than that
+}
+
+// fewOf are some names in a sentence, the first few of many: so many words at most, the last of them says how many more.
+func fewOf(names []string, most int) string {
+	if len(names) > most {
+		names = append(slices.Clone(names[:most-1]), count(len(names)-most+1, "more"))
+	}
+	return leaves.Joined(names)
+}
+
+// small is a name with a small letter at its head; one that is written in capitals stays so.
+func small(name string) string {
+	first, size := utf8.DecodeRuneInString(name)
+	if next, _ := utf8.DecodeRuneInString(name[size:]); unicode.IsUpper(next) {
+		return name
+	}
+	return strings.ToLower(string(first)) + name[size:]
+}
+
+// within are names of the reader's within a sentence: short, with a small letter at the head of each.
+func within(names []string) string {
+	const most = 4
+	all := make([]string, len(names))
+	for i, n := range names {
+		all[i] = shortName(small(n))
+	}
+	return fewOf(all, most)
+}
+
+// stopped is the end of a sentence with its full stop; a name that was cut short ends in dots of its own.
+func stopped(s string) string {
+	if strings.HasSuffix(s, text.Ellipsis) {
+		return s
+	}
+	return s + "."
+}
 
 // factOf is a fact of a thing by its name; empty where it has none.
 func factOf(t *almanac.Thing, name string) string {

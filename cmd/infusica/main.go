@@ -11,11 +11,13 @@ import (
 	"time"
 
 	worded "remarkablepro-common/application/atlas"
+	"remarkablepro-common/application/diary"
 	"remarkablepro-common/application/leaves"
 	"remarkablepro-common/infrastructure/awake"
 	"remarkablepro-common/infrastructure/clock"
 	"remarkablepro-common/infrastructure/launch"
 	"remarkablepro-common/infrastructure/notebooks"
+	"remarkablepro-common/infrastructure/records"
 	"remarkablepro-common/infrastructure/shelf"
 	"remarkablepro-common/infrastructure/statefile"
 	"remarkablepro-common/ui/atlas"
@@ -35,6 +37,9 @@ const (
 	stateFile = "state.json"
 	dialsFile = "dials.json"
 	notesDir  = "notes"
+	// journalFile has what the reader writes down; copiesDir is where copies of it are, in the home folder.
+	journalFile = "journal.json"
+	copiesDir   = "infusica-journal"
 	// stateFormat versions the state file and that of the dials.
 	stateFormat = 1
 )
@@ -70,8 +75,17 @@ func run() int {
 		log.Printf("%v", err)
 		return 1
 	}
-	desk := leaves.Open(application.New(held, clock.Today), statefile.New[application.Settings](filepath.Join(session.Config, dialsFile), stateFormat),
-		statefile.New[worded.State[leaves.Page]](filepath.Join(session.Config, stateFile), stateFormat), notebooks.In(filepath.Join(session.Config, notesDir), log), log)
+	home, err := os.UserHomeDir()
+	if err != nil {
+		log.Printf("the home folder: %v", err)
+	}
+	notes := notebooks.In(filepath.Join(session.Config, notesDir), log)
+	book := application.New(held, diary.Deps{
+		Store: records.At(filepath.Join(session.Config, journalFile)), Books: notes, Copies: records.CopiesIn(filepath.Join(home, copiesDir), application.Name, log), Today: clock.Today, Log: log,
+	})
+	desk := leaves.Open(book, statefile.New[application.Settings](filepath.Join(session.Config, dialsFile), stateFormat),
+		statefile.New[worded.State[leaves.Page]](filepath.Join(session.Config, stateFile), stateFormat), notes, log)
+	book.Unwrites(desk.Unwrite)
 
 	ctx, stop := signal.NotifyContext(context.Background(), syscall.SIGTERM, os.Interrupt)
 	defer stop()

@@ -100,6 +100,8 @@ which hands it over through the `QTFB_KEY` variable. On the tablet it keeps:
 | The bookmarks | `/home/root/.config/infusica/state.json` |
 | The settings of the tools and the choices on the pages | `/home/root/.config/infusica/dials.json` |
 | The notes, one file for each thing written about | `/home/root/.config/infusica/notes/` |
+| My herbs and spices: blends, trials, jars, garden and tastings | `/home/root/.config/infusica/journal.json` |
+| The copies the reader makes, a folder for each day | `/home/root/infusica-journal/` |
 
 ```powershell
 ssh root@<tablet address> "tail -n 40 /home/root/.cache/infusica/infusica.log"
@@ -112,6 +114,7 @@ go run ./cmd/screenshot -out build
 ```
 
 With `-day 2026-12-28` they are drawn as on that day, so the herb and the spice of the day stay the same from one drawing to the next.
+`-only front,mine-blend` draws those screens alone. The entries in My herbs and spices are made up in `internal/ui/shot/samples.go`.
 
 ## Changing the data
 
@@ -134,8 +137,8 @@ go run ./cmd/packinfusica -only photographs
 
 ## Removing it
 
-These delete the app, then everything it kept, bookmarks and notes included. They cannot
-be undone.
+These delete the app, then everything it kept: bookmarks, notes and My herbs and spices included. They cannot
+be undone. The copies in `/home/root/infusica-journal` stay.
 
 ```powershell
 ssh root@<tablet address> "rm -r /home/root/xovi/exthome/appload/infusica"

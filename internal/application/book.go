@@ -1,5 +1,5 @@
-// Package application is what Infusica tells: a book of twelve subjects over what is built in, each subject in
-// files of its own.
+// Package application is what Infusica tells: a book of thirteen subjects over what is built in and what the
+// reader writes down, each subject in files of its own.
 package application
 
 import (
@@ -8,6 +8,7 @@ import (
 	"strings"
 
 	"remarkablepro-common/application/compendium"
+	"remarkablepro-common/application/diary"
 	"remarkablepro-common/application/leaves"
 	"remarkablepro-common/domain/almanac"
 	"remarkablepro-common/domain/cited"
@@ -46,6 +47,7 @@ const (
 	History
 	Compare
 	Laboratory
+	Mine
 )
 
 // The sorts of the things.
@@ -122,6 +124,7 @@ type Book struct {
 	pages   compendium.Pages
 	history *compendium.History
 	lab     *compendium.Laboratory
+	mine    *diary.Diary
 	today   func() dates.Date
 	rack    dials.Rack
 	inOrder map[string][]*almanac.Thing // the things of each sort by their names
@@ -134,9 +137,9 @@ type Book struct {
 	ofMoment map[told.Ref][]told.Ref
 }
 
-// New is the app over what is built in; today is the day it is.
-func New(held Held, today func() dates.Date) *Book {
-	b := &Book{Held: held, today: today}
+// New is the app over what is built in; keeps is what the reader's own pages work with, the day it is among them.
+func New(held Held, keeps diary.Deps) *Book {
+	b := &Book{Held: held, today: keeps.Today}
 	b.pages = compendium.Pages{Of: held.Almanac, Rooms: rooms}
 	h := b.told()
 	b.pages.Homes = h.Stands()
@@ -158,6 +161,7 @@ func New(held Held, today func() dates.Date) *Book {
 	b.compareRack(b.rack)
 	b.toolsRack(b.rack)
 	b.lab.Rack(b.rack)
+	b.mine = b.diary(keeps)
 	return b
 }
 
@@ -213,10 +217,10 @@ var homes = map[string]compendium.Home{
 	almanac.RecipeSort: home("the recipe", Kitchen, recipeView, "Recipes", leaves.At(Kitchen, recipesView, "")),
 }
 
-var subjects = []string{"Herbs", "Spices", "Two names", "Blends", "Chillies", "Smell and science", "The herb garden", "The world", "The kitchen", "History", "Compare", "Laboratory"}
+var subjects = []string{"Herbs", "Spices", "Two names", "Blends", "Chillies", "Smell and science", "The herb garden", "The world", "The kitchen", "History", "Compare", "Laboratory", "My herbs and spices"}
 
 // shortly are the same as the way back along the foot of a page says them.
-var shortly = []string{"Herbs", "Spices", "Two names", "Blends", "Chillies", "Science", "Garden", "World", "Kitchen", "History", "Compare", "Laboratory"}
+var shortly = []string{"Herbs", "Spices", "Two names", "Blends", "Chillies", "Science", "Garden", "World", "Kitchen", "History", "Compare", "Laboratory", "Mine"}
 
 // Subjects are the names of the subjects.
 func (*Book) Subjects() []string { return subjects }
@@ -230,7 +234,7 @@ func (b *Book) Settled(set dials.Set, turned string) dials.Set {
 	return toolsSettled(r, b.lab.Settled(r, set, turned), turned)
 }
 
-// Leaf is a page, whose ways on can be told apart (FR-001 to FR-097).
+// Leaf is a page, whose ways on can be told apart (FR-001 to FR-108).
 func (b *Book) Leaf(at leaves.Link, set dials.Set) (leaves.Leaf, bool) {
 	of, has := b.leaf(at, leaves.Reckoner{Rack: b.Rack(), Set: set})
 	if !has {
@@ -266,6 +270,8 @@ func (b *Book) leaf(at leaves.Link, d leaves.Reckoner) (leaves.Leaf, bool) {
 		return b.compare(at, d)
 	case Laboratory:
 		return b.laboratory(at, d)
+	case Mine:
+		return b.ours(at)
 	}
 	return leaves.Leaf{}, false
 }

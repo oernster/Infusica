@@ -53,10 +53,27 @@ var severals = map[string]string{
 	"dry blend": "Dry blends", "paste or sauce": "Pastes and sauces", "salad or dish": "Salads and dishes", "drink": "Drinks", "bake": "Bakes", "mulling mix": "Mulling mixes", "vinegar": "Vinegars", "butter": "Butters",
 }
 
-// fromWhere is whose the recipes are.
-func (b *Book) fromWhere() string {
-	open := len(b.Almanac.Recipes.Where(func(r *almanac.Recipe) bool { return strings.HasPrefix(r.Book, oldSource) }))
-	return count(open, "from the ") + cookbook + "; " + count(len(b.Almanac.Recipes.All())-open, "from old public-domain books.")
+// fromWhere is whose the recipes of a list are; a source that none of them is from is not named.
+func fromWhere(of []*almanac.Recipe) string {
+	open := 0
+	for _, r := range of {
+		if strings.HasPrefix(r.Book, oldSource) {
+			open++
+		}
+	}
+	var from []string
+	if open > 0 {
+		from = append(from, count(open, "from the ")+cookbook)
+	}
+	if old := len(of) - open; old > 0 {
+		from = append(from, count(old, "from old public-domain books"))
+	}
+	return strings.Join(from, "; ") + "."
+}
+
+// fromAnywhere is whose all the recipes are.
+func (b *Book) fromAnywhere() string {
+	return fromWhere(b.Almanac.Recipes.Where(func(*almanac.Recipe) bool { return true }))
 }
 
 func (b *Book) recipeRow(r *almanac.Recipe) leaves.Item {
@@ -90,7 +107,7 @@ func (b *Book) recipes(at leaves.Link) (leaves.Leaf, bool) {
 	say := says("Every recipe is whole, as its source has it. One that keeps or serves garlic or herbs in oil carries the CDC's warning on its page.")
 	left, right, kind := column("Led by herbs", herbs), column("Led by spices", spices), bar("By kind", "")
 	return leaves.Leaf{
-		Title: "Recipes", Kind: compendium.Sourced, Credit: b.fromWhere(), Middle: back(Kitchen), Listing: leaves.Listing{Rows: most, Wide: ledEach, Tall: ledEach},
+		Title: "Recipes", Kind: compendium.Sourced, Credit: b.fromAnywhere(), Middle: back(Kitchen), Listing: leaves.Listing{Rows: most, Wide: ledEach, Tall: ledEach},
 		Wide: []leaves.Column{{Share: 1, Blocks: left}, {Share: 1, Blocks: right}, {Share: .8, Blocks: []leaves.Block{kind, all, say}}},
 		Tall: []leaves.Block{pair(1, left, right), kind, pair(1, []leaves.Block{half}, []leaves.Block{kinds}), say},
 		Foot: []leaves.Button{{Label: "Led by", On: true}, way("By kind", Kitchen, kindsView, "")},
@@ -99,7 +116,7 @@ func (b *Book) recipes(at leaves.Link) (leaves.Leaf, bool) {
 
 // recipeKinds are the kinds of recipes as a list.
 func (b *Book) recipeKinds() leaves.Leaf {
-	l := compendium.List{Title: "Recipes by kind", Credit: b.fromWhere(), Middle: back(Kitchen), Foot: []leaves.Button{way("Led by", Kitchen, recipesView, ""), {Label: "By kind", On: true}}}
+	l := compendium.List{Title: "Recipes by kind", Credit: b.fromAnywhere(), Middle: back(Kitchen), Foot: []leaves.Button{way("Led by", Kitchen, recipesView, ""), {Label: "By kind", On: true}}}
 	names, many := b.groups()
 	for _, n := range names {
 		l.Rows = append(l.Rows, leaves.Item{Name: severals[n], End: count(many[n], "recipes"), Act: leaves.To(leaves.At(Kitchen, recipesView, n))})
@@ -109,7 +126,7 @@ func (b *Book) recipeKinds() leaves.Leaf {
 
 // someRecipes are those of a kind, those with the warning on oil or those of curry powder.
 func (b *Book) someRecipes(at leaves.Link) (leaves.Leaf, bool) {
-	l := compendium.List{Title: severals[at.ID], Credit: b.fromWhere(), Middle: way("Recipes", Kitchen, recipesView, ""), Foot: []leaves.Button{way("By kind", Kitchen, kindsView, "")}}
+	l := compendium.List{Title: severals[at.ID], Middle: way("Recipes", Kitchen, recipesView, ""), Foot: []leaves.Button{way("By kind", Kitchen, kindsView, "")}}
 	is := func(r *almanac.Recipe) bool { return r.Group == at.ID }
 	switch at.ID {
 	case withOil:
@@ -122,7 +139,9 @@ func (b *Book) someRecipes(at leaves.Link) (leaves.Leaf, bool) {
 		l.Middle = way("Five powders", Blends, curryView, "")
 		is = func(r *almanac.Recipe) bool { return r.Of == "blend/curry-powder" }
 	}
-	for _, r := range b.Almanac.Recipes.Where(is) {
+	listed := b.Almanac.Recipes.Where(is)
+	l.Credit = fromWhere(listed)
+	for _, r := range listed {
 		row := b.recipeRow(r)
 		row.Under, row.End = r.Book, b.led(r.ID).Led
 		l.Rows = append(l.Rows, row)

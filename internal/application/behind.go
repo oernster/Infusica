@@ -24,10 +24,11 @@ var sources = [][]string{
 	{wiki},
 	{wiki, kew, usda, papers},
 	{usda, pubchem, papers, cookbook, oldBooks},
+	{"What you wrote and measured yourself", "The blends to copy: " + cookbook, "How the old books grow a plant: " + usdaBook + ", public domain"},
 }
 
 // left is what every subject leaves out and when its sources were read.
-const left = "Left out everywhere: remedies, doses, picking in the wild and prices. The sources were read in December 2026."
+const left = "Left out everywhere: remedies, doses, picking in the wild and what shops charge. The sources were read in December 2026."
 
 // holds is what the list of a subject has and what it leaves out, counted from the data.
 func (b *Book) holds(of leaves.Subject) string {
@@ -54,6 +55,8 @@ func (b *Book) holds(of leaves.Subject) string {
 		return fmt.Sprintf("%d recipes, whole, from the Wikibooks Cookbook and old books. None was cooked for this app.", len(a.Recipes.All()))
 	case History:
 		return fmt.Sprintf("%d moments, %d people and %d customs, in the sentences of Wikipedia. It writes far more of spices than of herbs.", len(a.Moments.All()), len(a.People.All()), n(custom))
+	case Mine:
+		return "What you write down is yours. It stays on this tablet until you delete it, through every update. Infusica works out shares and costs from your figures; it checks none of them and says of no jar that it is still good."
 	case Compare:
 		return "Two herbs or spices side by side, with what the sources give for both. What one of them lacks is not known."
 	}

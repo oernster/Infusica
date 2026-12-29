@@ -2,14 +2,14 @@
 
 A companion to herbs and spices, for the eInk reMarkable Paper Pro device
 
-![The front page in landscape: a herb and a spice of the day beside the twelve subjects](docs/infusica-front-landscape.png)
+![The front page in landscape: a herb and a spice of the day beside the thirteen subjects](docs/infusica-front-landscape.png)
 
 *The app's own screens, drawn by `cmd/screenshot`. Held the other way round, the
 tablet shows the [portrait page](docs/screens/infusica-front-portrait.png).*
 
 It goes from a leaf or a seed to its plant, to the place it comes from, to the blends it goes into and to the molecule that
 makes its smell. It shows why one plant stands on the shelf under two names, how far a measured chilli can lie from the heat
-quoted for it and what five curry powders of the nineteenth century held. What is built in needs no network; the full
+quoted for it and what five curry powders of the nineteenth century held. My herbs and spices is for your own jars, blends, garden and tastings. What is built in needs no network; the full
 articles are fetched when you ask for one.
 
 > **Commercial licences available.** Infusica is free and open source under
@@ -29,6 +29,10 @@ from the garden.
 
 *Each measured sample is a mark of its own; the range usually quoted for the name is a hatched bar. The two are never made into one.*
 
+![A blend of one's own in landscape: a jar filled in seven layers with the weight and the share of each part, how it is made by hand and two trials](docs/screens/infusica-mine-blend-landscape.png)
+
+*My herbs and spices, with entries made up for the picture.*
+
 ## Who it is not for
 
 - An unmodified tablet.
@@ -36,7 +40,7 @@ from the garden.
 - Anyone who wants to pick plants in the wild: no page helps to know one.
 - Anyone who needs to know that a food is safe to keep or without an allergen: the app shows the words of the authorities and
   says no more.
-- Anyone who wants to choose what to buy: it has no prices, no shops, no brands and no order of quality.
+- Anyone who wants to choose what to buy: it has no shops, no brands and no order of quality. The only prices are those you write down yourself.
 
 ## What it does
 
@@ -55,6 +59,10 @@ from the garden.
 - **History:** 110 dated moments, 25 people and 34 customs. War, slavery and killing are told plainly.
 - **Compare:** any two herbs or spices side by side.
 - **Laboratory:** 7 tools: a blend by weight, fresh for dried, spoons and grams, grind and surface, heat units, hot with mild, oil and water.
+- **My herbs and spices:** your own, by hand or by keys. Jars with what is in them, where it came from and how much is left; which of the blends held here
+  they have the parts for; blends by weight, your own or copied from a recipe held here, with trials that keep the blend as it was on the day; what you sowed,
+  planted and picked along the year; tastings in 24 words of the app's own list. Set two or three blends or tastings side by side and see what a blend costs by your own prices.
+  One button writes a copy of it all on the tablet; it can be brought in again.
 - **A herb and a spice of the day** on the front page.
 - **Find** any of them by name, by Latin name or by what another language calls it, accents or not. What is not here can be looked
   for on Wikipedia, which needs Wi-Fi.
@@ -70,6 +78,9 @@ written "not known". A study's figures are those of its own plants or jars, not 
 Infusica does not hold every herb, spice, blend, chilli or recipe. That green parts are herbs and everything else is a spice is a
 rule of its own, told on a page: garlic, onion and shallot stand with the spices by it. The names in other languages come
 from Wikidata; no speaker has checked them. None of the recipes was cooked for the app. FAO has no row for saffron, for turmeric or for any leafy herb but mint.
+
+What you write in My herbs and spices is kept until you delete it. Infusica does not check it and says of no jar that it is still good.
+It does not run while it is closed, so it reminds you of nothing. Its 24 words for taste are no standard. A copy holds no page of Notes.
 
 It asks for no account and uses no AI. Nothing leaves the tablet but the
 requests for an article you ask to read. Each names the app, its version and
@@ -141,6 +152,12 @@ After a reMarkable software update, AppLoad has to be
 ./test.sh
 ```
 
+## More screens
+
+- [Your shelf](docs/screens/infusica-mine-shelf-landscape.png)
+- [Your garden's year](docs/screens/infusica-mine-year-landscape.png)
+- [A tasting](docs/screens/infusica-mine-tasting-portrait.png)
+
 ## Documents
 
 - [REQUIREMENTS.md](REQUIREMENTS.md): what it does and the test behind each rule
@@ -151,11 +168,11 @@ After a reMarkable software update, AppLoad has to be
 
 ## Room on the tablet
 
-Infusica takes about 90 MB, most of it photographs. InkFoundry keeps the old copy until an update is in place, so an update needs about twice that for a moment.
+Infusica takes about 91 MB, most of it photographs. InkFoundry keeps the old copy until an update is in place, so an update needs about twice that for a moment.
 
 Each Wikipedia article you open is kept with its pictures and is not in that figure. The few measured across these apps took 0.5 to 4 MB each. Nothing kept is removed by itself, so it grows as you read. The app does not watch the room left. On a full tablet a new article does not open; nor can what you write be saved. If you mean to read a lot, about 500 MB free is a sensible amount: room for more than a hundred at the larger size.
 
-To clear only the saved articles, open InkFoundry 1.13.0 or later, press More beside the app, then Clear what it saved; the button shows once there is enough to be worth it. Your handwritten notes, bookmarks and settings stay. Reading an article again then needs Wi-Fi, since it is fetched afresh.
+To clear only the saved articles, open InkFoundry 1.13.0 or later, press More beside the app, then Clear what it saved; the button shows once there is enough to be worth it. Your handwritten notes, My herbs and spices, bookmarks and settings stay. Reading an article again then needs Wi-Fi, since it is fetched afresh.
 
 ## Supporting the project
 

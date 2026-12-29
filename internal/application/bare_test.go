@@ -31,7 +31,7 @@ func TestWhatIsLacking(t *testing.T) {
 	bare(t, at(application.Laboratory, "units"), noShots, "Hutson")
 	h := testkit.Fresh()
 	noShots(&h)
-	front := application.New(h, testkit.Now).Front()
+	front := application.New(h, testkit.Keeps(testkit.Now)).Front()
 	if front.Name != "" || front.Second.Name != "" || !strings.Contains(front.Heading, "of the day") {
 		t.Errorf("without photographs the day is %q and %q", front.Name, front.Second.Name)
 	}

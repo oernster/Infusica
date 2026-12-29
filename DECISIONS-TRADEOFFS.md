@@ -14,7 +14,7 @@ question many readers bring to a herb, what it is good for, is left unanswered.
 pages about growing whose words they are and gives nobody a way to tell a plant from one like it. A forager has to
 look elsewhere.
 
-**No price, no shop, no brand and no order of quality.** The app helps nobody to sell or to choose. Names a reader sees in every
+**No shop's price, no shop, no brand and no order of quality.** The app helps nobody to sell or to choose; the only prices are the reader's own. Names a reader sees in every
 shop are missing from it.
 
 **Nothing is said to be without an allergen.** Only a food safety authority's own words are shown. The
@@ -104,6 +104,31 @@ filled. A cook with scales alone has to do that work.
 **A recipe that keeps or serves garlic or herbs in oil carries an authority's warning.** Whatever is in doubt has it too, salads among them. A loaf
 with rosemary in its dough has none: a warning on every page would soon be read on none. That line was drawn by reading each recipe; nobody
 in food safety has checked it.
+
+## What the reader writes
+
+**A section marked as the reader's own.** What is written there is not checked and never mixed with what the app holds. The app will not point out a slip.
+
+**A trial keeps the blend as it was on the day.** Changing the blend later does not change what was tried. The same parts are stored again with each trial.
+
+**A jar counts by its name.** A herb or a spice under a name the app does not know counts for no blend, though it may be the right one; the page names it. Whole and ground count alike, so the reader may have
+to grind.
+
+**Blends of which little is told are left out of what can be made.** With one or two parts named, any shelf would seem to have them. The page says so; a reader who looks for one of them has to go to its own page.
+
+**No jar is said to be good or past it.** The app shows the day a jar was opened and how full it is. Whoever hoped to be told what to throw away is not told.
+
+**How full a jar is, not what it weighs.** A tap is enough and nobody has to fetch the scales. The app cannot say whether the jar will do for a blend.
+
+**Words for taste of the app's own.** They are few and no standard; the pen is there for the rest. Two readers will not mean the same by one of them.
+
+**The garden keeps days and gives none.** Nothing is said to be early or late, nor does the app remind anyone to sow. It does not run while it is closed.
+
+**What a blend cost waits for no price.** The sum of what is known is shown beside the names of what is missing. The figure is then too low; the page says that as well.
+
+**Side by side without a verdict.** Shares and words stand next to one another and the reader decides. The plain answer a cook hopes for is not there.
+
+**A copy brought in adds only what is new.** Nothing on the tablet is replaced; an entry that has changed since comes in beside the one here. The reader is left with two to sort out. Pages of notes are not part of a copy.
 
 ## Size and the network
 

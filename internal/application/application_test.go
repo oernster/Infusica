@@ -27,15 +27,15 @@ func TestEveryPageIsThere(t *testing.T) {
 	leafkit.Walk{Book: testkit.Book(), Least: leastPages, Single: true}.Everywhere(t)
 }
 
-// FR-001, NFR-EQUAL-001: a herb and a spice of the day over twelve subjects, whose numbers are those of the data.
+// FR-001, NFR-EQUAL-001: a herb and a spice of the day over the subjects, whose numbers are those of the data.
 func TestTheFrontPage(t *testing.T) {
 	t.Parallel()
 	front := testkit.Book().Front()
-	if len(front.Tiles) != 12 || len(testkit.Book().Subjects()) != 12 {
+	if len(front.Tiles) != 13 || len(testkit.Book().Subjects()) != 13 {
 		t.Errorf("%d tiles", len(front.Tiles))
 	}
 	h := testkit.Held()
-	counts := []int{len(ids("herb")), len(ids("spice")), len(h.Pairs), len(ids("blend")), len(ids("chilli")), len(ids("molecule")), len(h.Garden.Plants()), len(ids("place")), len(h.Almanac.Recipes.All()), len(h.Almanac.Moments.All()), 0, 7}
+	counts := []int{len(ids("herb")), len(ids("spice")), len(h.Pairs), len(ids("blend")), len(ids("chilli")), len(ids("molecule")), len(h.Garden.Plants()), len(ids("place")), len(h.Almanac.Recipes.All()), len(h.Almanac.Moments.All()), 0, 7, 0}
 	for i, tile := range front.Tiles {
 		if tile.Name != testkit.Book().Subjects()[i] || tile.Count == "" || tile.Draw == nil {
 			t.Errorf("the tile %d is %q, %q", i, tile.Name, tile.Count)
@@ -43,6 +43,10 @@ func TestTheFrontPage(t *testing.T) {
 		if counts[i] > 0 && !strings.HasPrefix(tile.Count, leaves.Num(float64(counts[i]))+" ") {
 			t.Errorf("%s has %d of them and says %q", tile.Name, counts[i], tile.Count)
 		}
+	}
+	const wide, high, least = 1500, 60, 9
+	if marks := front.Tiles[12].Draw(leafkit.Room(wide, high)); len(marks) < least*2 {
+		t.Errorf("a wide strip has only %d marks of the jars", len(marks))
 	}
 	holds(t, leafkit.Of(front), "Herb of the day", "Spice of the day", "All these pages are built in. A full article is fetched from Wikipedia only when you ask for one.")
 }
@@ -237,7 +241,7 @@ func TestWhatNoPageSays(t *testing.T) {
 						t.Errorf("%v says %q: %.200s", e.Link, never, word)
 					}
 				}
-				for _, dash := range "–—" {
+				for _, dash := range "\u2013\u2014" {
 					if utf8.RuneCountInString(word) < 40 && strings.ContainsRune(word, dash) && strings.Contains(word, " "+string(dash)+" ") {
 						t.Errorf("%v has a dash: %q", e.Link, word)
 					}

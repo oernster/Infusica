@@ -179,11 +179,14 @@ func (b *Book) byWeight(d leaves.Reckoner) leaves.Leaf {
 
 // weighedBlends are the recipes to choose from: those of which every part has a weight.
 func (b *Book) weighedBlends() leaves.Leaf {
-	l := compendium.List{Title: "Another blend", Credit: b.fromWhere(), Middle: way("The tool", Laboratory, sharesView, ""), Over: []leaves.Block{says("Those whose parts all have a weight, in the recipe itself or by the American table of what a spoon weighs. The rest name a leaf, a pinch or a handful.")}}
+	l := compendium.List{Title: "Another blend", Middle: way("The tool", Laboratory, sharesView, ""), Over: []leaves.Block{says("Those whose parts all have a weight, in the recipe itself or by the American table of what a spoon weighs. The rest name a leaf, a pinch or a handful.")}}
+	var listed []*almanac.Recipe
 	for i, a := range b.whole {
 		r := b.Almanac.Recipes.One(a.Recipe)
+		listed = append(listed, r)
 		l.Rows = append(l.Rows, leaves.Item{Name: r.Name, Under: r.Book, End: count(len(a.Rows), "parts"), Act: leaves.To(leaves.At(Laboratory, sharesView, ""), leaves.Preset{Dial: blendDial, To: i})})
 	}
+	l.Credit = fromWhere(listed)
 	return l.Leaf(0)
 }
 

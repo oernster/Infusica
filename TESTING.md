@@ -46,20 +46,22 @@ passed.
 ## What each suite proves
 
 `internal/domain/workings` and `heat`: every tool against cases worked out in two ways apart from the app; each refuses what it has no
-answer for, in words of its own. `plants`: two names, families, pairs. `blends`: what goes into which. `growing`: a bed for each book. `measured`: a figure that is
+answer for, in words of its own. `plants`: two names, families, pairs. `blends`: what goes into which and what a shelf lacks for each. `own`: the shares of a blend of the reader's, what changed since a trial and where in its year a day stands. `growing`: a bed for each book. `measured`: a figure that is
 not there is not known, which is not the same as nothing. `world`: the last year of a harvest.
 
 `internal/application`: every page that a tap leads to is there; the counts on the front page are those of the data; every sentence has its
 source; the warning on oil stands on every recipe that needs it; each other with oil and a herb has its reason; what was measured of a chilli stands apart from what is quoted; the tools with their limits
 and refusals; herbs and spices stand as equals; no page speaks of remedies, of picking in the wild or of a food as free of an allergen; the herb and the spice of the day,
-each of them once before any comes again.
+each of them once before any comes again. For My herbs and spices it taps, writes and types as a reader would: a blend with its trials, a copy of one held here, jars and what they can make, a year in the garden,
+tastings in words, blends side by side, what one costs, a deletion and a copy out and in.
 
 `internal/infrastructure/packed`: what is built in reads back whole and as many of each as there should be; every
 photograph is there in both sizes; damaged data is refused, each kind of damage by a planted fault.
 
 `tests/fit` starts at the front page of every day and goes everywhere a tap leads, in both layouts: nothing may be cut or
 lie on anything else, the fonts must hold every letter, every button must be large enough for a finger and must lead
-somewhere, no two ways on a page may go by one name and Back must be there. Find is tried with every letter. What the loop does for every such app is
+somewhere, no two ways on a page may go by one name and Back must be there. Find is tried with every letter. The pages of My herbs and spices are walked with nothing written, with one of each, with a made-up year, with very long names, with
+one unbroken word and with handwriting alone; every recipe for a blend is copied and tried; all pages are drawn at the same time as well. What the loop does for every such app is
 tested in reMarkablePro-common.
 
 `cmd/screenshot` compares the screens in both layouts with their golden images. Plain

@@ -24,15 +24,20 @@ are the golden images in `cmd/screenshot/testdata`, one for each layout.
 | I-14 | What was measured of a chilli and what is quoted for it are never one figure | `domain/heat` keeps them apart; `TestTheHeatOfChillies` in `internal/application` |
 | I-15 | A recipe that keeps or serves garlic or a herb in oil carries the words of the Centers for Disease Control and Prevention; one that has both apart has its reason in the data | `TestTheWarningOnOil` in `internal/application`, which reads every recipe |
 | I-16 | Neither herbs nor spices are put first by the app's own choice | `TestHerbsAndSpicesAsEquals` in `internal/application` |
+| I-17 | What the reader writes down is kept until the reader deletes it; what cannot be saved stays on the page and is said to be unsaved | the shared `application/diary` tests (`TestDeleting`, `TestASaveThatFails`); `TestEntriesAfterARestart` in the shared `infrastructure/records` |
+| I-18 | A trial keeps the blend as it was on the day, the form of each part too | `TestATrialKeepsItsBlend` in `internal/application` |
+| I-19 | A name of the reader's is kept whole; it is made shorter for show alone | `TestATrialKeepsItsBlend`, `TestPartsAndJarsKnowOfEachOther` in `internal/application` |
+| I-20 | Pages may be drawn at the same time: no drawing keeps anything between two of them | `TestPagesAreDrawnAtOnce` in `tests/fit` |
 
 ## 2. Layers
 
 ```
 internal/domain/
-  blends                    what goes into each blend; which blends share it
+  blends                    what goes into each blend; which blends share it; what each lacks beside a shelf
   growing                   what two old books say of growing: beds, heights, seeds
   heat                      how hot chillies were found to be, what is quoted of them and two reckonings of heat
   measured                  the tables of the open papers, as printed
+  own                       the shares of a blend of the reader's, what changed in it since a trial, where in its year a day is
   plants                    the plant behind each entry: its two names, its family, the lands it is wild in
   workings                  the arithmetic of the laboratory
   world                     places, harvests, protected names, the lists that laws give
@@ -90,19 +95,31 @@ The settings are the shared `domain/dials`. `application/weighing.go`, `spoons.g
 reckoning is a function of `domain/workings` or `domain/heat` that answers a figure or says that it has none. What is refused
 is told in words on the page.
 
-### 3.6 The loop
+### 3.6 My herbs and spices
+
+What the reader writes down is a `record.Entry` of the shared module: a kind, a number never given again, its fields and its parts. `application/mine.go` says
+which kinds Infusica keeps, a blend, a trial, a jar, a day in the garden and a tasting, with the fields of each; the shared `application/diary` writes, changes, deletes and copies them.
+The pages that only Infusica has are in files of their own: `myhome.go`, `myblend.go`, `mytrial.go`, `mycost.go`, `myshelf.go`, `mypantry.go`, `mygarden.go` and `mytasting.go`, with `jars.go`
+and `bars.go` for what they draw.
+
+A trial takes the parts of its blend with it, so a later change of the blend leaves it alone. Whether a jar has what a blend asks for goes by its name alone; a jar with a name that has no
+page is told on the page and counted for nothing. A tap that changes an entry is a `leaves.Write`; one that only leads on is a `leaves.To`, so the walk through every page changes nothing.
+
+### 3.7 The loop
 
 One goroutine, the shared `ui/atlas/loop`, owns the desk and the screen. A page records the
 places on it that answer a tap as it draws them, so what is drawn and what answers cannot
 differ. An act on a page is a link to another place, a setting changed or both; no subject has code of its own for a tap.
 
-### 3.7 What is kept
+### 3.8 What is kept
 
 | File | Holds |
 |---|---|
 | `~/.config/infusica/state.json` | the bookmarks, the order of the notes, the pens as they were last left |
 | `~/.config/infusica/dials.json` | the settings of the tools and the choices on the pages |
 | `~/.config/infusica/notes/` | one file for each thing written about |
+| `~/.config/infusica/journal.json` | the reader's own entries, handwriting included |
+| `~/infusica-journal/` | a folder for each day's copy: `entries.json`, `blends.csv`, `trials.csv`, `jars.csv`, `garden.csv` and `tastings.csv` |
 | `~/.cache/infusica/articles/` | one file an article, with an index |
 | `~/.cache/infusica/pictures/` | each picture as fetched |
 
@@ -118,6 +135,7 @@ cannot be read are moved aside and kept.
 | `domain/almanac`, `infrastructure/compendium`, `application/compendium` | things, moments, people, recipes and warnings: held, read, held to their sources and shown |
 | `domain/harvests`, `domain/molecules` | a crop's years with their flags; the atoms and joins of a molecule |
 | `domain/dials` | the settings of a tool and their limits |
+| `domain/record`, `domain/ink`, `application/diary`, `infrastructure/records` | the reader's own entries: what one holds, its handwriting, its pages, its file and its copies |
 | `application/leaves`, `ui/leaf` | pages as data; the one painter of them; the desk over them |
 | `infrastructure/sources`, `infrastructure/pinned` | holding the data to its sources and making the photographs |
 | `application/atlas`, `ui/atlas`, `ui/atlas/loop` | bookmarks, notes, moves, the head and foot of a page, the search with its way to Wikipedia, the run loop |
@@ -143,6 +161,9 @@ cannot be read are moved aside and kept.
 | Where trees were taken | lines from place to place | the way the ships went | no source gives the way |
 | The two growing books | a bed for each, with its year | one bed from both | they differ; an average is nobody's advice |
 | The law | its own words with the day it was read | a summary | a summary of a law is a claim about it |
+| What the shelf can make | by the name on each jar, whole or ground alike | a form that has to match | a recipe seldom says which it means and the reader can grind |
+| A level in a jar | six steps to tap | a weight | nobody weighs a jar to write it down |
+| Words for a tasting | 24 of the app's own beside boxes for the pen | a published wheel | others' wheels are not free |
 | The counts on the front page | counted from the data | written down | a herb added would make them wrong |
 | What has no photograph | a page laid out without one | an empty box or a picture of something else | a picture of something else is a wrong statement |
 | The settings of the tools | a file of their own | the bookmarks' file | they outlive the app's run, whatever page it was left on |

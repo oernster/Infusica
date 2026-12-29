@@ -19,7 +19,7 @@ var finds = map[leaves.Subject][]string{
 var alone = map[leaves.Subject][]string{
 	Herbs: {ruleView}, Names: {changedView, howNamedView}, Blends: {holdsView, curryView}, Chillies: {heatsView, howHotView, feelView},
 	Science: {smellView, moleculesView, mirrorView, greenView, oilweekView, insideView, fakeView}, Garden: {seedsView}, World: {islandsView, harvestView, protectedView, wordsView},
-	Kitchen: {safetyView, lawsView, recipesView}, History: {herbsView, slaveryView}, Laboratory: {sharesView, freshView, spoonView, grindView, unitsView, hotmixView, waterView, ownView, weighView}, Compare: {""},
+	Kitchen: {safetyView, lawsView, recipesView}, History: {herbsView, slaveryView}, Laboratory: {sharesView, freshView, spoonView, grindView, unitsView, hotmixView, waterView, ownView, weighView}, Compare: {""}, Mine: {"", mixesView, shelfView, pantryView, yearView, tastedView},
 }
 
 // called is what Find says a thing is; a recipe says so already.
@@ -31,6 +31,9 @@ var called = map[string]string{
 // Entries are what Find finds under a subject (FR-014).
 func (b *Book) Entries(of leaves.Subject) []leaves.Entry {
 	out := leaves.PagesOf(b, of, alone[of]...)
+	if of == Mine {
+		return append(out, b.mine.Entries()...)
+	}
 	if of == Garden {
 		out = append(out, b.bedEntries()...)
 	}

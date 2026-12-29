@@ -3,7 +3,7 @@
 //
 //	go run ./cmd/screenshot -out docs
 //
-// The folder must exist.
+// The folder must exist. -only draws some of them by their names: -only mine,shelf.
 package main
 
 import (
@@ -12,6 +12,8 @@ import (
 	"log"
 	"os"
 	"path/filepath"
+	"slices"
+	"strings"
 
 	"remarkablepro-common/infrastructure/clock"
 	"remarkablepro-common/infrastructure/pngfile"
@@ -28,14 +30,15 @@ import (
 func main() {
 	out := flag.String("out", ".", "the folder the pictures are written to")
 	day := flag.String("day", "", "the day they are drawn as on, such as 2026-12-28; today without one")
+	only := flag.String("only", "", "the names of the screens to draw, with commas between them; all without one")
 	flag.Parse()
-	if err := run(*out, *day); err != nil {
+	if err := run(*out, *day, *only); err != nil {
 		fmt.Fprintln(os.Stderr, err)
 		os.Exit(1)
 	}
 }
 
-func run(out, day string) error {
+func run(out, day, only string) error {
 	today, err := clock.On(day)
 	if err != nil {
 		return err
@@ -51,7 +54,9 @@ func run(out, day string) error {
 	if err != nil {
 		return err
 	}
-	shots, err := shot.Draw(held, today, info.About, atlas.Pictures{Read: packed.Picture, Log: log.Default()}, log.Default())
+	names := strings.Split(only, ",")
+	wanted := func(name string) bool { return only == "" || slices.Contains(names, name) }
+	shots, err := shot.Draw(held, today, info.About, atlas.Pictures{Read: packed.Picture, Log: log.Default()}, log.Default(), wanted)
 	if err != nil {
 		return err
 	}

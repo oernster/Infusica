@@ -131,7 +131,7 @@ func changed(t *testing.T, change func(*application.Held), at leaves.Link) leafk
 	t.Helper()
 	h := testkit.Fresh()
 	change(&h)
-	of, has := application.New(h, testkit.Now).Leaf(at, nil)
+	of, has := application.New(h, testkit.Keeps(testkit.Now)).Leaf(at, nil)
 	if !has {
 		t.Fatalf("there is no page at %v", at)
 	}

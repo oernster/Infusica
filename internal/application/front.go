@@ -10,7 +10,8 @@ import (
 // frontNote is what the foot of the front page says of the network (NFR-NET-001).
 const frontNote = "All these pages are built in. A full article is fetched from Wikipedia only when you ask for one."
 
-// Front is a herb and a spice of the day over the twelve subjects (FR-001, FR-019).
+// Front is a herb and a spice of the day over the subjects, the reader's own under the other twelve
+// (FR-001, FR-019).
 func (b *Book) Front() leaves.Front {
 	of := func(id string) leaves.Drawing { return b.pages.Beside(id) }
 	pairs := over(b.pages.Picture(corianderLeaf), b.pages.Picture(corianderSeed))
@@ -23,7 +24,7 @@ func (b *Book) Front() leaves.Front {
 	}{
 		{b.many(herb, "herbs"), of("basil")}, {b.many(spice, "spices"), of("sesame")}, {count(len(b.Pairs), "pairs"), pairs}, {b.many(blend, "blends"), of("blend-panch-phoron")},
 		{b.many(chilli, "names"), of("chilli-trinidad-moruga-scorpion")}, {b.many(molecule, "molecules"), of("sage")}, {count(len(b.Garden.Plants()), "plants to grow"), of("chives")}, {b.many(place, "places"), b.miniWorld},
-		{count(len(b.Almanac.Recipes.All()), "recipes"), of("mortar")}, {count(len(b.Almanac.Moments.All()), "moments"), of("place-akrotiri-prehistoric-city")}, {"any two side by side", over(b.pages.Picture("rosemary"), b.pages.Picture("thyme"))}, {"7 tools", fourTools},
+		{count(len(b.Almanac.Recipes.All()), "recipes"), of("mortar")}, {count(len(b.Almanac.Moments.All()), "moments"), of("place-akrotiri-prehistoric-city")}, {"any two side by side", over(b.pages.Picture("rosemary"), b.pages.Picture("thyme"))}, {"7 tools", fourTools}, {"yours to write", someJars},
 	} {
 		f.Tiles = append(f.Tiles, leaves.Tile{Name: subjects[i], Count: d.count, Draw: d.draw})
 	}
@@ -76,6 +77,25 @@ func fourTools(r leaves.Room) (out []leaves.Mark) {
 	for i := range 5 {
 		n := float64(i)
 		out = append(out, leaves.Box(r.W*(.8+n*.042), r.H*(.86-.08*n), r.W*.032, r.H*(.05+.08*n), red, 3))
+	}
+	return out
+}
+
+// someJars are a row of jars, some fuller than others: what stands for the reader's own pages.
+func someJars(r leaves.Room) (out []leaves.Mark) {
+	const board, slim, apart = 8, .8, .28
+	high := r.H - board
+	wide := high * slim
+	step := wide * (1 + apart)
+	many := int(r.W / step)
+	left := (r.W - step*float64(many) + wide*apart) / 2
+	out = append(out, leaves.Box(0, high, r.W, board, black, 0))
+	for i := range many {
+		fill := herbFill
+		if i%2 == 1 {
+			fill = spiceFill
+		}
+		out = append(out, glass{x: left + step*float64(i), y: 0, w: wide, h: high}.filled(fill, levels[i%(len(levels)-1)].part, true)...)
 	}
 	return out
 }
